@@ -2,18 +2,22 @@
 layout: post-layout
 title: "AMD prints record data-center quarter as MI400 ramp tests Nvidia's grip on the AI buildout"
 date: 2026-05-05 15:00:00 -0500
-lastUpdated: 2026-05-05 15:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, earnings, semiconductors, index]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
 excerpt: "Advanced Micro Devices posted record data-center revenue and lifted full-year guidance after the close Tuesday, citing MI400 accelerator shipments to three of the four largest U.S. cloud providers and a backlog stretching into the back half of 2027."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 SANTA CLARA, Calif. — Advanced Micro Devices on Tuesday reported the largest data-center quarter in its history and lifted full-year guidance, telling investors that its newest MI400-series accelerators were now shipping in volume to three of the four largest U.S. cloud providers and that its order book extended into the back half of 2027.
 
 Revenue for the quarter ended March 28 came in at $9.84 billion, up 51 percent year over year and ahead of the $9.41 billion analyst consensus compiled by FactSet. Data-center segment revenue more than doubled to $5.62 billion, eclipsing the client and gaming businesses combined for the first time. Adjusted earnings per share landed at $1.74, eight cents above estimates. Shares rose roughly 7 percent in after-hours trading.
 
-The print landed at the tail end of a megacap earnings cycle that has been defined by accelerating artificial intelligence capital spending. Hyperscalers including Microsoft, Alphabet, Amazon and Meta have collectively guided to more than $400 billion of capex this year, a figure that has reshaped expectations across the semiconductor supply chain even after last month's collapse of the federal AI training moratorium and the opening of state-level fights in California and New York.
+The print landed at the tail end of a megacap earnings cycle that has been defined by accelerating artificial intelligence capital spending. Hyperscalers including Microsoft, Alphabet, Amazon and Meta have collectively guided to more than $400 billion of capex this year, a figure that has reshaped expectations across the semiconductor supply chain even as state-level fights open in California and New York.
 
 Chief Executive Lisa Su told analysts on a post-close call that customer demand for the MI400 line, which began commercial shipments in February, was "well in excess" of what AMD could supply through the third quarter, and that the company had "committed allocation through year-end across our top ten customers."
 

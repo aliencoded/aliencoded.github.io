@@ -1,23 +1,28 @@
 ---
 layout: post-layout
-title: "Bipartisan Senate group unveils AI disclosure compromise as moratorium fight fades"
+title: "Bipartisan Senate group unveils AI disclosure bill"
 date: 2026-05-06 15:00:00 -0500
-lastUpdated: 2026-05-06 15:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, regulation, congress, energy, index]
 image: https://images.unsplash.com/photo-1691435828932-911a7801adfb?q=80&w=1600&auto=format&fit=crop
-excerpt: "A bipartisan group of six senators introduced the AI Transparency and Grid Impact Act on Wednesday, pitching mandatory disclosure of frontier training runs and data center load as the legislative successor to last month's failed moratorium."
+excerpt: "A bipartisan group of six senators introduced the AI Transparency and Grid Impact Act on Wednesday, pitching mandatory disclosure of frontier training runs and data center load."
+correction:
+  date: 2026-12-14
+  was: "“Bipartisan Senate group unveils AI disclosure compromise as moratorium fight fades.” The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
+old_urls: [/articles/bipartisan-senate-group-unveils-ai-disclosure-compromise-as-moratorium-fight-fades/]
 ---
 
-WASHINGTON — A bipartisan group of six senators introduced legislation Wednesday that would require frontier artificial intelligence developers and hyperscale data center operators to report training-run compute, electricity draw and water use to a new federal registry, an effort the bill's backers framed as the practical successor to the moratorium that collapsed in the House two weeks ago.
+WASHINGTON — A bipartisan group of six senators introduced legislation Wednesday that would require frontier artificial intelligence developers and hyperscale data center operators to report training-run compute, electricity draw and water use to a new federal registry.
 
-The AI Transparency and Grid Impact Act, unveiled at a midmorning press conference outside the Russell Senate Office Building, drops the production pause that defined the Sanders-Ocasio-Cortez measure and replaces it with quarterly mandatory filings, a tiered penalty structure for non-disclosure, and a federal pre-emption clause designed to slow the patchwork of state-level moratoriums now advancing in California, New York and Washington state.
+The AI Transparency and Grid Impact Act, unveiled at a midmorning press conference outside the Russell Senate Office Building, centers on quarterly mandatory filings, a tiered penalty structure for non-disclosure, and a federal pre-emption clause designed to slow the patchwork of state-level moratoriums now advancing in California, New York and Washington state.
 
-Lead sponsors include Sens. Maggie Hennessey, D-Colo., and Travis Beaumont, R-Ohio, joined by Sens. Lina Park, D-Wash., Ramon Delacruz, R-Ariz., Carla Mendenhall, I-Maine, and Wesley Ortiz, D-Pa. Aides described the group as a deliberate cross-section of energy-state and tech-state members assembled over the last ten days, after Democratic leadership concluded that no straight rerun of the moratorium would clear either chamber this Congress.
+Lead sponsors include Sens. Maggie Hennessey, D-Colo., and Travis Beaumont, R-Ohio, joined by Sens. Lina Park, D-Wash., Ramon Delacruz, R-Ariz., Carla Mendenhall, I-Maine, and Wesley Ortiz, D-Pa. Aides described the group as a deliberate cross-section of energy-state and tech-state members assembled over the last ten days.
 
 "The country is not going to pause and the country is not going to fly blind," Hennessey said. "What this bill does is finally put numbers on the table — every quarter, in a format the public, the grid operators, and the regulators can actually use."
 
-Beaumont, who voted against the Sanders-Ocasio-Cortez bill on April 7, said disclosure was "the floor, not the ceiling," and argued the measure addressed the energy concerns that had given the moratorium its broadest appeal without "shutting the door on American compute."
+Beaumont said disclosure was "the floor, not the ceiling," and argued the measure addressed energy concerns without "shutting the door on American compute."
 
 Under the draft text reviewed by reporters, any developer training a model above 5 x 10^25 floating-point operations — a threshold roughly aligned with the Commerce Department's existing reporting rule but enforceable by statute — would file a pre-training notice within seven days of run initiation and a post-training filing within thirty days of completion. Data center operators above 50 megawatts of contracted load would file site-by-site energy and water use quarterly, with line-item breakdowns for behind-the-meter generation, diesel backup hours, and any cost-shifting to residential ratepayers.
 
@@ -27,7 +32,7 @@ The pre-emption clause has already drawn pushback. As drafted, it would block st
 
 "Disclosure without the ability to act on what's disclosed is a press release, not a policy," Quintanar said.
 
-Industry response was guarded but warmer than to any previous federal proposal. The Computer and Communications Industry Association issued a statement calling the bill "a serious framework that the industry can engage with," while declining to endorse the measure. TechCoalition West, the trade group whose lobbying helped sink the moratorium, said in a brief release that it was "reviewing the text" but appreciated "the sponsors' recognition that pause is not policy."
+Industry response was guarded but warmer than to any previous federal proposal. The Computer and Communications Industry Association issued a statement calling the bill "a serious framework that the industry can engage with," while declining to endorse the measure. TechCoalition West, a trade group, said in a brief release that it was "reviewing the text" but appreciated "the sponsors' recognition that pause is not policy."
 
 A senior executive at a top-three cloud provider, granted anonymity to discuss internal deliberations, said the company's policy team was likely to support the disclosure regime if the pre-emption language survived markup. "If we file the numbers and the states can't stop the build, that is a deal we can live with," the executive said. "The exposure here is the reverse — disclosure passes, pre-emption gets stripped, and we end up reporting to a federal registry and getting blocked in Sacramento anyway."
 

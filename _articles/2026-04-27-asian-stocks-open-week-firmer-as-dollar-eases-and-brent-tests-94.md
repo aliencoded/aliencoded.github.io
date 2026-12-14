@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Asian stocks open week firmer as dollar eases and Brent tests $94"
 date: 2026-04-27 09:00:00 -0500
-lastUpdated: 2026-04-27 09:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
 excerpt: "Global equities advanced and crude slipped to a five-week low at Monday's open as investors moved past the Iran war premium and lined up for results from Microsoft, Apple and Nvidia in the busiest stretch of earnings season."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Global stocks opened the final week of April on firmer footing and Brent crude tested $94 a barrel on Monday, as traders unwound more of the war premium accumulated through March and prepared for results from three of the largest American technology companies in the heaviest five-day stretch of the first-quarter earnings calendar.
@@ -23,7 +27,7 @@ Attention on trading floors has shifted decisively from the geopolitical risk th
 
 "This is the week where the market either confirms that the worst of the war shock is behind it or it doesn't," said John Reilly, a senior equity strategist at Citi. "If the hyperscalers reiterate capital spending plans north of $200 billion this year, the rally has room. If even one of them trims, you'll see a reset across the AI complex."
 
-Investors will also watch for commentary on the AI moratorium debate, which has shifted from federal to state legislatures after the House Ways and Means Committee killed the Sanders-Ocasio-Cortez bill on April 22. New York and California have both introduced their own versions in the past 10 days, and several large operators have privately signaled that any patchwork of state rules could complicate data-center siting more than a single federal regime.
+Investors will also watch for commentary on state-level data-center moratorium proposals. New York and California have both introduced moratorium bills in the past 10 days, and several large operators have privately signaled that any patchwork of state rules could complicate data-center siting more than a single federal regime.
 
 In Europe, the Stoxx 600 was indicated 0.5 percent higher at the open after closing Friday at its highest level since February. The euro held at $1.094 against the dollar, helped by stronger-than-expected German Ifo business climate readings released over the weekend. Sterling firmed to $1.272 ahead of a Bank of England Monetary Policy Committee meeting Thursday that economists overwhelmingly expect to leave rates unchanged.
 

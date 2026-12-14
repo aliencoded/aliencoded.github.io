@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Brent Slides Toward $95 as Equities Extend Post-Ceasefire Rally"
 date: 2026-04-22 09:15:00 -0500
-lastUpdated: 2026-04-22 09:15:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
 excerpt: "Brent crude drifted closer to $95 a barrel on Wednesday as the Iran-Israel ceasefire held into its second week, while Wall Street futures pointed to fresh gains ahead of marquee tech earnings."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Brent crude drifted closer to $95 a barrel on Wednesday as the Iran-Israel ceasefire held into its second week, while Wall Street futures pointed to fresh gains ahead of marquee tech earnings that traders hope will confirm a broader recovery from last month's war shock.
@@ -25,7 +29,7 @@ U.S. stock futures pointed to a higher open. S&P 500 e-minis were up 0.4 percent
 
 "Earnings season is going to do the heavy lifting from here," said Priya Venkatesan, head of U.S. equity strategy at Jefferies. "Investors have largely accepted that the geopolitical tail risk has shrunk. The question now is whether enterprise AI spend held up through the quarter when CFOs were watching cable news and rerunning their cost models."
 
-The S&P 500 closed Tuesday at 5,184, recovering nearly all of the 4.3 percent drop it suffered in late March. The Nasdaq Composite, which had lagged on fears that the moratorium bill working its way through Congress would crimp data center buildout, is now within 2 percent of its February high. A House Ways and Means vote on that legislation is expected later Wednesday and has been overshadowed in equity trading by the energy and earnings narrative.
+The S&P 500 closed Tuesday at 5,184, recovering nearly all of the 4.3 percent drop it suffered in late March. The Nasdaq Composite is now within 2 percent of its February high.
 
 The dollar slipped against a basket of major currencies as risk appetite returned. The euro traded at $1.094, up 0.3 percent, and the yen firmed to 149.20 per dollar after the Bank of Japan governor told reporters in Tokyo that policy normalization could resume "once external conditions allow." Gold, which had touched $2,790 an ounce at the height of the war, fell to $2,612, its lowest level since mid-February.
 

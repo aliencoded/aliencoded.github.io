@@ -2,16 +2,20 @@
 layout: post-layout
 title: "Sunday Shows Turn on War Aims as Senators Press White House for Iran Endgame"
 date: 2026-04-05 12:00:00 -0500
-lastUpdated: 2026-04-05 12:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, middle-east, war-powers, index]
 image: https://images.unsplash.com/photo-1649457741403-afc8160a1280?q=80&w=1600&auto=format&fit=crop
 excerpt: "Senators from both parties used Sunday morning television to press the Trump administration for a clearer Iran war strategy, as the U.S. casualty count approached 340 and Islamabad talks reached a delicate phase."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Senators from both parties used the Sunday morning network programs to demand a clearer accounting of U.S. war aims in Iran, with several lawmakers warning that the White House would face a forced vote on military authorization within ten days unless the administration agreed to brief Congress on the trajectory of a conflict that has now killed close to 340 American service members.
 
-The choreographed pressure campaign played out across "Meet the Press," "Face the Nation" and "State of the Union," where guests cycled through the same talking points with rare consistency: the casualty figures were unsustainable, the goals were undefined, and the administration's reluctance to engage Congress on a formal Authorization for Use of Military Force had begun to fracture even its own party. The Senate is scheduled to take up the Sanders-Ocasio-Cortez AI moratorium on Tuesday, but lawmakers said a war powers vote was now in active scheduling discussions for the following week.
+The choreographed pressure campaign played out across "Meet the Press," "Face the Nation" and "State of the Union," where guests cycled through the same talking points with rare consistency: the casualty figures were unsustainable, the goals were undefined, and the administration's reluctance to engage Congress on a formal Authorization for Use of Military Force had begun to fracture even its own party. Lawmakers said a war powers vote was now in active scheduling discussions for the following week.
 
 Sen. Chris Murphy, D-Conn., one of the cosponsors of the war powers resolution filed Thursday, opened "Meet the Press" by reading from a list of the seven U.S. service members killed in the past 72 hours, including three in a Houthi drone swarm against the Al-Tanf garrison in Syria on Friday night. "We are losing Americans on a weekly basis in a war that Congress has not voted on, in a country we have not formally engaged, against an adversary whose defeat the president has not defined," Murphy told moderator Kristen Welker. "There is a constitutional answer to that, and it begins with a vote."
 
@@ -32,5 +36,3 @@ Polling presented to senators by leadership staff over the weekend, and describe
 "You can hold two ideas at once," said Maya Berry, executive director of the Arab American Institute, in a telephone interview Sunday evening. "Americans want the diplomacy to work, and they want their elected representatives to do their job. The two are not in tension. The administration's framing that they are has stopped working in focus groups."
 
 Senate Majority Leader John Thune, R-S.D., did not appear on the Sunday programs and has not publicly committed to floor time for the resolution. Aides said Thune was monitoring the Islamabad developments closely and would consult with the White House before scheduling. Under the War Powers Resolution, a privileged motion filed by Murphy and Lee could force consideration regardless of leadership preference, and the cosponsors have said they will deploy that mechanism if no briefing or vote is offered by midweek.
-
-The Senate returns Monday for procedural votes on the AI moratorium. Aides to several members said they expected the war to dominate cloakroom conversation regardless of the legislative calendar, and that the casualty briefings scheduled for Tuesday afternoon would likely set the tone for the chamber for the remainder of the spring session.

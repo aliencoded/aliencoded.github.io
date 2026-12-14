@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Brent eyes sub-$95 open as Doha exchange clears final overhang from war"
 date: 2026-04-19 09:00:00 -0500
-lastUpdated: 2026-04-19 09:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
 excerpt: "Crude futures and global equity contracts pointed to a calm Asian session open Sunday evening after Saturday's prisoner exchange in Doha removed what traders had treated as the last meaningful headline risk in the Iran-Israel ceasefire."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Crude futures and global equity contracts pointed to a calm Asian session open Sunday evening, with Brent indicated below $95 a barrel for the first time since the Iran-Israel war began, after Saturday's prisoner exchange in Doha cleared what traders had treated as the last sizeable headline risk hanging over the five-day-old ceasefire.
@@ -28,7 +32,5 @@ Shipping markets continued the unwind that began Wednesday. Brokers at Howden sa
 A single sticking point remained the Houthi posture. The Yemen-based group has condemned each of the two violations of the ceasefire so far — its own launch toward a Saudi tanker last Wednesday and a rocket fired from Iraqi territory on Thursday — but has not announced a formal cessation of operations. "Premium pricing on the Bab el-Mandeb leg will lag premium pricing on Hormuz by at least two weeks," said Maria Chen, a senior shipping analyst at Clarksons Research. "Owners will believe the Strait first and the Red Sea second."
 
 Currency markets were quiet in early dealing. The dollar index was indicated little changed at 102.40, with the yen and Swiss franc continuing to give back haven gains accumulated since early March. The euro was steady at $1.097. Two-year U.S. Treasury yields were expected to open the week near 4.04% and ten-year yields near 4.31%, according to interdealer brokers, with traders watching Tuesday's $42 billion 5-year auction as the first real test of demand now that the geopolitical bid has faded.
-
-Beyond the war unwind, attention is beginning to shift back to the domestic policy calendar in Washington. The AI moratorium bill that passed the Senate on April 7 is expected to face its critical House Ways and Means vote later this week, an outcome that strategists at Morgan Stanley said could move semiconductors and cloud-software names by 3% to 5% in either direction. "The geopolitical chapter is closing and the policy chapter is reopening," said Tomas Veres, head of U.S. equity strategy at the bank. "Earnings will be the bridge."
 
 Treasury Secretary Janet Reeves, in remarks released by her office Sunday afternoon, said the administration was "encouraged by the orderly functioning of energy and shipping markets" since the ceasefire took effect and would continue to coordinate with allied central banks on contingency liquidity. She declined to address questions about the size of any Strategic Petroleum Reserve refill, saying only that further details would be released "in the coming weeks as conditions warrant."

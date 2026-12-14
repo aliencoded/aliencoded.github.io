@@ -2,12 +2,16 @@
 layout: post-layout
 title: "White House Briefs Congressional Leaders on Islamabad Framework as Ceasefire Decision Nears"
 date: 2026-04-11 12:00:00 -0500
-lastUpdated: 2026-04-11 12:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 sourceProvider: MetaCurrents Staff
 categories: [articles, us, congress, white-house, iran-war, middle-east, index]
 image: https://images.unsplash.com/photo-1649457741403-afc8160a1280?q=80&w=1600&auto=format&fit=crop
 excerpt: "Senior administration officials walked the Gang of Eight through the draft Islamabad framework Saturday, telling lawmakers a ceasefire announcement could come within days as war powers critics on Capitol Hill demanded a binding role in any final terms."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 President Donald Trump's senior national security team briefed congressional leaders in a closed-door session Saturday morning on the draft framework taking shape at the Islamabad talks, telling lawmakers that a ceasefire announcement in the six-week Iran war could come within days but that several provisions remained unresolved and that the administration had not yet committed to a final position.
@@ -29,8 +33,6 @@ The political calculation inside the White House has shifted markedly in the pas
 That gap is what the bipartisan war-powers bloc has spent the morning trying to close. Sen. Chris Murphy, D-Conn., who sits on the Foreign Relations Committee, said in a brief statement that he had requested a follow-up briefing for the full committee on Monday and that he expected the chair, Sen. Jim Risch, R-Idaho, to grant it. A Risch aide confirmed the request was under consideration.
 
 War costs have run alongside the war powers fight as the second major Capitol Hill complication for the administration. The Senate Appropriations Committee advanced a $67 billion Iran war supplemental on April 6, and the full Senate is expected to take it up next week. Sen. Patty Murray, D-Wash., the committee chair, told reporters Saturday that an Islamabad framework would not slow the supplemental's progress because "the bills for the past six weeks are already due, and a ceasefire does not unsend them." Murray said she expected floor consideration to begin Tuesday.
-
-Inside the Capitol, the AI moratorium fight that has dominated the policy calendar for the past two weeks continued in parallel. House Ways and Means staff confirmed Saturday afternoon that the committee's Monday hearing schedule remained on track, with witnesses from organized labor and three state public utility commissions still slated to testify. Two senior aides to wavering moderate Democrats on the committee said the Iran briefing had not changed the moratorium math but had "absorbed every minute of the leadership's attention" that those aides had hoped to claim for their own members' concerns.
 
 Outside the West Wing, Press Secretary Karoline Renfro held a brief gaggle with reporters at the North Lawn driveway in the late morning and declined to confirm any timeline for a ceasefire announcement. "The president is reviewing the work product of the Islamabad talks and is consulting with congressional leadership, as you saw this morning," she said. "He will make a decision in his own time and announce it himself when he is ready." Asked whether the administration would commit to a congressional vote on any final framework, Renfro said only that the administration would "honor the law and honor our consultations."
 

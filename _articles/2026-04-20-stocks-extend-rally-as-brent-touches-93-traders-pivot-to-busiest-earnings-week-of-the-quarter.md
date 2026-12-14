@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Stocks extend rally as Brent touches $93; traders pivot to busiest earnings week of the quarter"
 date: 2026-04-20 09:10:00 -0500
-lastUpdated: 2026-04-20 09:10:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, middle-east, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
 excerpt: "Global equities pushed higher and Brent crude touched a fresh post-war low Monday as investors absorbed a peaceful weekend in the Gulf and pivoted attention toward more than 175 S&P 500 earnings reports due over the next ten sessions."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Global equities opened the week firmly higher and Brent crude touched a fresh post-war low near $93 a barrel on Monday, as the first full trading session after the Doha prisoner exchange passed without incident and investor attention swung decisively from Middle East risk to the busiest stretch of corporate earnings since January.
@@ -22,8 +26,6 @@ S&P 500 futures pointed to an opening gain of about 0.5 percent, putting the cas
 The earnings calendar will dominate the rest of the week. More than 175 S&P 500 companies are scheduled to report before May 1, including 11 of the index's 20 largest constituents. Microsoft, Alphabet and Meta Platforms report Thursday after the close, with Apple and Amazon following the next week. ExxonMobil and Chevron, the two largest U.S. integrated oil majors, report Friday, in what analysts said would be the most closely watched energy prints in more than a year given the swings in crude over the quarter.
 
 "This is the cleanest pivot trade we've had since the start of the year — out of geopolitics, into fundamentals," said John Reilly, head of commodities and cross-asset strategy at Citi. "The question is whether the megacap tech cohort can carry the index from here, because the energy contribution is going to flip from tailwind to headwind in the second quarter. Guidance language about AI capex is going to matter more than the headline beats."
-
-That language carries an added political charge this week. The House Ways and Means Committee is expected to vote Wednesday on the Sanders-Ocasio-Cortez AI moratorium bill that narrowly passed the Senate on April 7, and several hyperscaler executives have warned in recent days that their second-half capital spending plans assume the measure fails. Strategists at Morgan Stanley wrote in a Monday note that an unexpected committee approval would likely produce "a 3 to 5 percent intraday gap lower" in Microsoft, Alphabet, Meta and Amazon, though the bank's base case remains that the bill stalls.
 
 Bond markets reflected the same risk-on tone. The U.S. 10-year Treasury yield climbed three basis points to 4.36 percent, its highest level since late February, as investors continued to rotate out of haven positions. The two-year yield rose to 4.61 percent. German Bunds tracked the move, with the 10-year yield up four basis points to 2.46 percent. Italian BTP spreads narrowed by two basis points, a small further sign that the European periphery was sharing in the relief rally.
 

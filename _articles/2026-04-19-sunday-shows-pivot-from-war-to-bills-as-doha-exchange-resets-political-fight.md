@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Sunday Shows Pivot From War to Bills as Doha Exchange Resets Political Fight"
 date: 2026-04-19 12:00:00 -0500
-lastUpdated: 2026-04-19 12:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, white-house, congress, middle-east, war-powers, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
 excerpt: "The first Sunday talk shows after the Doha prisoner exchange found Washington arguing less over whether the Iran war is over and more over what its bills, its commission and its war powers fight should look like."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 The first Sunday talk shows after a U.S.-Iran prisoner exchange in Doha found Washington arguing less over whether the Iran war was over and more over how to pay for it, whether to investigate it, and how much authority President Donald Trump should retain as he weighs the next phase of Gulf policy.
@@ -29,10 +33,6 @@ White House Chief of Staff Brendan Cole, in a sit-down on CNN's "State of the Un
 
 What comes next, on the Hill, includes a more concrete fight over money. A draft supplemental circulated late Friday by the Senate Appropriations Committee carries a topline figure of roughly $96 billion, covering interceptor replenishment, carrier strike group costs, allied munitions reimbursements, refugee assistance and the standing-up of a Muscat monitoring cell tied to the Strait of Hormuz observer mission. Senator Patty Murray of Washington, the committee chair, told "Meet the Press" she expected the bill to move through committee by Wednesday, with floor debate beginning Friday.
 
-The Sunday shows also picked up the unresolved fight over the Sanders-Ocasio-Cortez artificial intelligence moratorium, which cleared the Senate on April 7 and remains in House Ways and Means with a markup scheduled this week. Representative Pramila Jayapal of Washington, appearing on "State of the Union," argued that the easing of the war had not changed the underlying argument over electricity demand and grid capacity. "The lights flickered in three states last summer," she said. "That problem did not vanish because the missiles stopped flying."
-
-Republican Whip Daniel Kessler, asked on ABC about the moratorium's House prospects, repeated his Thursday line that the bill remained "dead in committee" and predicted a "decisive" vote against it by the end of the week. House Ways and Means Chairman Jason Smith said separately the markup would proceed on schedule.
-
 Layla Hassan, a Beirut-based regional analyst with the Carnegie Middle East program, said the post-Doha political environment in Washington was sharper than it looked. "Both parties have an interest in moving fast — the White House wants to bank the win before commissions slow it down, and Democrats want oversight on the books before approval ratings reset," Hassan said in a phone interview. "The next two weeks will tell you how much of the Islamabad framework is policy and how much is just press release."
 
-Aides on both sides of the aisle said they expected the supplemental, the war powers resolution and the AI moratorium markup to collide on the calendar by midweek. Officials at the National Security Council said additional details on the IAEA inspection protocol and the composition of the UN observer contingent at the Strait of Hormuz would be released before the end of the week.
+Aides on both sides of the aisle said they expected the supplemental and the war powers resolution to collide on the calendar by midweek. Officials at the National Security Council said additional details on the IAEA inspection protocol and the composition of the UN observer contingent at the Strait of Hormuz would be released before the end of the week.

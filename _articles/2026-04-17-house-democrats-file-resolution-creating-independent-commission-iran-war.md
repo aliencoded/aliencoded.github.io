@@ -2,18 +2,22 @@
 layout: post-layout
 title: "House Democrats File Resolution to Create Independent Commission on Iran War"
 date: 2026-04-17 12:00:00 -0500
-lastUpdated: 2026-04-17 12:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, oversight, middle-east, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
 excerpt: "Sixty-one House Democrats and four Republicans introduced a resolution Friday establishing a 9/11-style commission to review intelligence, strike decisions and casualty management during the six-week Iran war, intensifying a post-ceasefire fight over accountability."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Sixty-one House Democrats and four Republicans filed a resolution Friday establishing a bipartisan, independent commission to review intelligence assessments, strike-authorization decisions and casualty management during the six-week Iran war, opening a post-ceasefire accountability fight the White House had hoped to defer past the midterm elections.
 
 The measure, introduced by Representative Marisol Vega of California and co-led by Representative Joaquín Reyes of Texas, would seat a 12-member panel modeled in structure on the 9/11 Commission, with five members each from House and Senate leadership and two appointed by the president. It would have 14 months to deliver findings and would carry subpoena power for testimony from current and former executive-branch officials, with classified annexes permitted but a publicly releasable executive summary required.
 
-Vega and Reyes filed the resolution shortly after 10 a.m. and brought it to the floor for an opening colloquy under a procedural request that the Rules Committee has not yet scheduled. Republican leadership signaled the bill would not move under the current calendar. But Vega, speaking in the Capitol's House triangle, said the goal was less to win an immediate vote than to lock the Iran war into the legislative agenda before the focus shifts to the AI moratorium fight in House Ways and Means and the Doha prisoner exchange now scheduled for Saturday.
+Vega and Reyes filed the resolution shortly after 10 a.m. and brought it to the floor for an opening colloquy under a procedural request that the Rules Committee has not yet scheduled. Republican leadership signaled the bill would not move under the current calendar. But Vega, speaking in the Capitol's House triangle, said the goal was less to win an immediate vote than to lock the Iran war into the legislative agenda before the focus shifts to the Doha prisoner exchange now scheduled for Saturday.
 
 "Three hundred and fifty-one Americans came home in flag-draped boxes," Vega told reporters, repeating the casualty count read into the Congressional Record on Thursday. "The country that sent them is owed a full and unsparing accounting, and it is owed that accounting before the people who made those decisions ask voters for another term."
 

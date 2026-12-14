@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Microsoft clears Azure bar as futures firm into Apple print and Brent grinds lower"
 date: 2026-04-29 09:00:00 -0500
-lastUpdated: 2026-04-29 09:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
 excerpt: "Microsoft's after-the-bell Azure beat lifted U.S. equity futures into Wednesday's open, while Brent slipped below $93 on a fresh Libyan output uptick and traders set up for Apple's evening print and Thursday's GDP read."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Microsoft delivered a stronger-than-expected first-quarter Azure print after the closing bell Tuesday, pulling U.S. equity futures higher in overnight trade and steadying a market already softened by another leg lower in crude as traders prepared for Apple's evening earnings release and the first official read on first-quarter U.S. growth.
@@ -15,7 +19,7 @@ S&P 500 e-mini futures were up 0.6 percent shortly after the European open Wedne
 
 Microsoft's headline numbers came in modestly above Street expectations across the board. Revenue of $74.8 billion topped consensus of $73.1 billion, earnings per share of $3.42 beat the $3.28 estimate, and Azure and other cloud services revenue grew 33 percent year over year, half a point above last quarter and slightly ahead of the 31 percent that Wedbush and Morgan Stanley had penciled in. Chief Financial Officer Amy Hood told analysts on the call that the company would lift its fiscal-year capital spending range to $108 billion to $112 billion, from a prior $103 billion to $108 billion guided on the company's January call.
 
-"The print is exactly the kind of thing the buyside needed to hear," said John Reilly, a senior equity strategist at Citi, in a note circulated to clients overnight. "Azure accelerated, capex went up rather than down, and Hood didn't blink once on the state-moratorium question. If Apple can clip the bar tonight on services and AI hardware commentary, this tape can grind into Friday."
+"The print is exactly the kind of thing the buyside needed to hear," said John Reilly, a senior equity strategist at Citi, in a note circulated to clients overnight. "Azure accelerated and capex went up rather than down. If Apple can clip the bar tonight on services and AI hardware commentary, this tape can grind into Friday."
 
 Shares of Microsoft traded 3.8 percent higher in after-hours dealing and were indicated up 3.4 percent in pre-market trade Wednesday. Nvidia rose 4.1 percent in after-hours, AMD added 2.8 percent and Broadcom 2.6 percent. The reaction in compute-infrastructure suppliers extended into Wednesday morning, with several optical-networking and liquid-cooling names indicated 5 percent or more higher pre-market in New York.
 

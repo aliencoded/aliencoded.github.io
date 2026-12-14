@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Stocks edge higher into Microsoft print as Brent tests $94 on Libyan restart"
 date: 2026-04-28 09:00:00 -0500
-lastUpdated: 2026-04-28 09:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
 excerpt: "U.S. equity futures pointed to a modestly firmer open Tuesday ahead of Microsoft's after-the-bell results, while Brent slid through $94 as a long-delayed Libyan field restart added barrels to a market already absorbing the post-ceasefire glut."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 U.S. equity futures pointed to a modestly firmer open Tuesday ahead of Microsoft's after-the-bell earnings, while Brent crude slid through $94 a barrel in early London trade after Libya's National Oil Corporation confirmed the partial restart of the Sharara field, adding fresh barrels to a market already adjusting to the post-ceasefire unwind.
@@ -23,7 +27,7 @@ Saudi officials have so far declined to comment publicly on the speed of the dec
 
 For equities, the immediate focus is corporate results. Microsoft is scheduled to report after the closing bell Tuesday, with analysts at Wedbush and Morgan Stanley expecting Azure revenue growth to come in around 31 percent year over year, slightly below the 33 percent posted last quarter but still well ahead of broader cloud peers. Investors will pay particular attention to capital expenditure guidance after Alphabet and Meta last week jointly raised their combined 2026 spending plans by more than $40 billion.
 
-"The buyside has more or less stopped worrying about the federal AI moratorium since it died in House Ways and Means last Tuesday, but they still want to hear that capex discipline exists somewhere in this group," said Stacy Rasgon, a senior semiconductor analyst at Bernstein, in a televised interview Monday evening. "If Microsoft signals it's matching the others dollar-for-dollar on data center build-out, Nvidia probably opens limit up Wednesday."
+"The buyside still wants to hear that capex discipline exists somewhere in this group," said Stacy Rasgon, a senior semiconductor analyst at Bernstein, in a televised interview Monday evening. "If Microsoft signals it's matching the others dollar-for-dollar on data center build-out, Nvidia probably opens limit up Wednesday."
 
 Apple reports Wednesday after the bell and Nvidia, which shifted its fiscal calendar, reports Thursday. Together the three names account for slightly more than 18 percent of the S&P 500's market capitalization.
 

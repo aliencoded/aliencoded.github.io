@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Anthropic launches Claude Helios under new pre-deployment notice window in first test of frontier pact"
 date: 2026-05-12 15:00:00 -0500
-lastUpdated: 2026-05-12 15:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, safety, regulation, enterprise, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
 excerpt: "Anthropic on Tuesday released Claude Helios, the first frontier model to ship through the 60-day pre-deployment notification window that five hyperscalers committed to last week, in what executives and regulators alike called an early stress test of the industry's self-policing pact."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 SAN FRANCISCO — Anthropic on Tuesday unveiled Claude Helios, its newest frontier model, in a release that doubles as the first real test of the industry safety pact the largest U.S. artificial-intelligence developers committed to four days earlier. The model entered Anthropic's enterprise customer pipeline at 9 a.m. Pacific, following a 62-day pre-deployment notification window that the company said it had voluntarily extended by two days to incorporate late-arriving findings from outside red-teamers.
@@ -27,7 +31,7 @@ Pricing was set at $5 per million input tokens and $25 per million output tokens
 
 Reaction to the launch traced the same lines that have divided the year's AI debate. Industry analysts and most enterprise buyers described the rollout as a credible demonstration that the May 8 framework could function in practice. Skeptics in academia and on Capitol Hill said the test had been too easy to draw broad conclusions from, given that Anthropic had volunteered for the regime, controlled its own release schedule and faced no binding penalties for nondisclosure.
 
-"This is the best case for the voluntary model and it is still voluntary," said Dr. Reuben Acharya, a senior fellow at the Center for AI Policy and a vocal supporter of the failed Sanders-Ocasio-Cortez moratorium. "The next test is what happens when a less safety-conscious lab tries the same release path, or when the assurance council finds something a company would rather not disclose. We have no evidence yet on either question."
+"This is the best case for the voluntary model and it is still voluntary," said Dr. Reuben Acharya, a senior fellow at the Center for AI Policy and a vocal supporter of the proposed federal data center moratorium. "The next test is what happens when a less safety-conscious lab tries the same release path, or when the assurance council finds something a company would rather not disclose. We have no evidence yet on either question."
 
 Sen. Maggie Hennessey, D-Colo., who introduced last week's bipartisan AI Transparency and Grid Impact Act, said in a statement that the Anthropic release "shows that mandatory disclosure is not a foreign concept to the industry" and would, she argued, "strengthen the case for putting these obligations into statute." A spokesperson for Sen. Bernie Sanders, I-Vt., said the senator viewed the launch as "a useful proof of concept and a wholly inadequate substitute for binding law."
 

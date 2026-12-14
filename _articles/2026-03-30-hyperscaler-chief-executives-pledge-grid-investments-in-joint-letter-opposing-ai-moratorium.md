@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Hyperscaler Chief Executives Pledge Grid Investments in Joint Letter Opposing AI Moratorium"
 date: 2026-03-30 15:00:00 -0500
-lastUpdated: 2026-03-30 15:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, business, energy, infrastructure, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
 excerpt: "Chief executives of seven major US cloud and AI companies sent a joint letter to Congress Monday opposing the Sanders-Ocasio-Cortez data center moratorium and pledging $42 billion in private grid investment over five years."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 The chief executives of seven of the largest United States cloud computing and artificial intelligence companies sent a joint letter to congressional leaders Monday morning opposing the data center construction moratorium introduced last week by Senator Bernie Sanders and Representative Alexandria Ocasio-Cortez, and pledging a combined $42 billion in private investment over the next five years to expand transmission infrastructure, fund advanced nuclear projects and accelerate the deployment of behind-the-meter generation at large AI campuses.
@@ -21,16 +25,10 @@ Whether those commitments amount to new spending rather than a relabeling of pre
 
 The letter landed less than 48 hours after a weekend of widely reported inference throttling at the major cloud providers, an episode that the executives addressed directly and somewhat defensively in the document. They described the weekend's capacity management as "evidence that the system works," arguing that the hyperscalers had voluntarily reduced load in coordination with regional grid operators rather than waiting for involuntary curtailment. Critics responded that the framing inverted cause and effect — the system "worked" only because companies acknowledged, however quietly, that the grid could not have served their full demand.
 
-Industry analysts saw the joint letter as an unusually unified posture from a group of companies that more often compete bitterly. "It is rare to see Andy Jassy and Satya Nadella co-sign anything, let alone a document that contains specific dollar commitments," said John Reilly, a technology infrastructure analyst at Citi. "That tells you how seriously this industry is taking the political moment. They believe the moratorium has a non-trivial chance of passing the Senate, and they are trying to give wavering Democrats a reason to vote no."
-
-The political environment for the moratorium has shifted measurably since the bill's introduction Thursday. Several moderate Senate Democrats, including senators from states with concentrated data center investment, have expressed concern over the weekend about the bill's breadth, with one Virginia Democratic aide telling reporters that "a blanket moratorium is the wrong tool for a problem that needs surgical answers." At least three Republican senators, however, have indicated through aides that they are considering supporting the legislation on energy security grounds, citing the war in Iran and rising household electric bills in their states. A senior Republican Senate energy staffer, who was not authorized to speak on the record, said the political logic of voting "with Sanders" against "Silicon Valley" was easier to explain to constituents this spring than at any time in recent memory.
-
-The chairman of the Senate Energy and Natural Resources Committee announced Monday afternoon that the committee would hold hearings on the moratorium beginning April 1, with testimony scheduled from cloud company executives, utility chief executives, grid operators and consumer advocates. A separate hearing in the House Energy and Commerce Committee was tentatively set for April 3. A committee aide, Karen Loftus, said the chairman had received the joint letter and intended to "take its commitments seriously, but not at face value."
+Industry analysts saw the joint letter as an unusually unified posture from a group of companies that more often compete bitterly. "It is rare to see Andy Jassy and Satya Nadella co-sign anything, let alone a document that contains specific dollar commitments," said John Reilly, a technology infrastructure analyst at Citi. "That tells you how seriously this industry is taking the political moment."
 
 Environmental groups offered cautious responses. Kavya Nair, vice president for policy at the American Council on Renewable Energy, said the $14 billion nuclear commitment was "directionally useful but not a substitute for the grid governance reforms this moment requires," noting that small modular reactor projects had repeatedly slipped timelines and that none of the commercial designs under development in the United States had yet reached operational status. The Sierra Club's energy program director, Hugh Patel, said the on-site natural gas component would lock in fossil generation at AI campuses for decades and was "the opposite of progress dressed up as compromise."
 
 Within the technology industry, the letter's release produced its own internal frictions. Two people familiar with the discussions said NVIDIA had pushed for more aggressive language about Chinese competition while Anthropic and OpenAI had sought to include explicit acknowledgements that the industry's resource consumption deserved scrutiny. The final text struck a compromise that some inside the signing companies privately called unsatisfying.
 
 Markets reacted positively to the announcement. Shares of NVIDIA closed up 2.8 percent on Monday, Microsoft rose 1.4 percent and Alphabet gained 1.1 percent in a broader market that was otherwise flat. Constellation Energy and Vistra, two utilities with significant data center exposure, both rose more than 3 percent on expectations that long-term power purchase agreements with hyperscalers would expand.
-
-The Sanders-Ocasio-Cortez bill was scheduled to receive its first committee markup on April 2, and aides to several senators said they expected the joint letter and the hearings that follow to substantially shape the legislation's eventual fate. A spokesperson for Senate Republican leadership said no decision had been made on whether to bring the bill to the floor, and that any scheduling determination would await the conclusion of committee proceedings.

@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Senate Democrats Press White House for War Powers Vote as Ceasefire Holds"
 date: 2026-04-16 12:00:00 -0500
-lastUpdated: 2026-04-16 12:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, middle-east, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
 excerpt: "Senate Democrats on Thursday demanded an up-or-down vote on a war powers resolution covering the six-week Iran conflict, arguing the ceasefire that took effect Wednesday should not foreclose congressional review of how the war was waged."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Senate Democrats on Thursday demanded an up-or-down vote on a war powers resolution covering the six-week Iran conflict, arguing the ceasefire that took effect Wednesday should not foreclose congressional review of how the war was waged and the costs it imposed.
@@ -19,11 +23,9 @@ President Donald Trump's senior advisers have argued for weeks that operations a
 
 White House press secretary Karoline Leavitt struck a sharper tone at the afternoon briefing, calling the Kaine-Murphy effort "an attempt to relitigate a war the president just ended." She said the administration would oppose the resolution but would not invoke executive privilege over a series of classified strike-authorization memos that Democrats have requested from the National Security Council.
 
-That concession appeared to satisfy at least one Senate Republican. Sen. Rand Paul of Kentucky, a longtime war powers hawk, told reporters he would vote for the resolution "without apology." Sen. Lisa Murkowski of Alaska said she was "leaning yes," citing the precedent set when three Republicans crossed the aisle on the AI moratorium bill last week. Aides to Sen. Susan Collins of Maine said the senator was reviewing the language.
+That concession appeared to satisfy at least one Senate Republican. Sen. Rand Paul of Kentucky, a longtime war powers hawk, told reporters he would vote for the resolution "without apology." Sen. Lisa Murkowski of Alaska said she was "leaning yes." Aides to Sen. Susan Collins of Maine said the senator was reviewing the language.
 
 Senate Majority Leader John Thune said procedural maneuvers could delay a floor vote until the week of April 27 but acknowledged the resolution would receive consideration. "Senators have a right to be heard on this," Thune told reporters outside his office. "I expect a full debate, and I expect it to be a close vote."
-
-The push comes as the Capitol absorbs a second policy battle the White House would rather see closed. The AI moratorium legislation co-sponsored by Sens. Bernie Sanders and Alexandria Ocasio-Cortez, which cleared the Senate on April 7 by a 52-48 margin, has stalled in the House Ways and Means Committee, where a markup is scheduled for next week. Democratic leadership has signaled it will move the war powers debate even if the AI bill consumes House attention.
 
 Costs of the Iran conflict have surfaced quickly. A preliminary tally circulated by the Senate Armed Services Committee on Thursday put direct U.S. military expenditures since March 1 at roughly $74 billion, with replenishment of Patriot and THAAD interceptors alone projected to add another $9 billion over two budget cycles. Sen. Jack Reed of Rhode Island, the committee's chairman, said the figures did not include longer-term obligations to wounded service members or to allies that drew down their own munitions stocks.
 

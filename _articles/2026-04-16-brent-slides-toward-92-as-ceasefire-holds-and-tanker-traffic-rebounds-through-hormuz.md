@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Brent slides toward $92 as ceasefire holds and tanker traffic rebounds through Hormuz"
 date: 2026-04-16 09:05:00 -0500
-lastUpdated: 2026-04-16 09:05:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, shipping, middle-east, index]
 image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
 excerpt: "Crude extended its post-ceasefire slide and tanker bookings through the Strait of Hormuz jumped past pre-war levels Thursday, as a second day without major violations convinced traders the Islamabad accord was settling in."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Brent crude slid for a fourth straight session and global equities pushed higher Thursday, with the front-month contract trading at $92.40 a barrel in early London hours as a second full day under the Islamabad ceasefire passed without major violations and tanker bookings through the Strait of Hormuz rose past pre-war averages.
@@ -33,6 +37,6 @@ Analyst forecasts continued to migrate lower. Morgan Stanley cut its second-quar
 
 Currency and rate markets registered the calmer tone. The dollar index slipped a further 0.3%, gold fell 1.2% to $2,278 an ounce, and the U.S. 10-year Treasury yield held at 4.11% after a small overnight retreat. Fed funds futures continued to dial back the urgency of a June rate cut, with the implied probability at 31%, down from 38% on Monday and 55% before the ceasefire announcement.
 
-The banking earnings cycle has so far reinforced the recovery narrative. JPMorgan Chase, BlackRock, Citigroup, Wells Fargo and Bank of America have all reported through the week with trading desks posting strong fixed-income and commodities revenue during the war quarter. Goldman Sachs reports Friday. Investor focus next week shifts to the megacap technology cohort, with Microsoft, Alphabet and Meta Platforms scheduled, and to whether the lingering uncertainty around the House Ways and Means vote on the AI moratorium bill weighs on guidance.
+The banking earnings cycle has so far reinforced the recovery narrative. JPMorgan Chase, BlackRock, Citigroup, Wells Fargo and Bank of America have all reported through the week with trading desks posting strong fixed-income and commodities revenue during the war quarter. Goldman Sachs reports Friday. Investor focus next week shifts to the megacap technology cohort, with Microsoft, Alphabet and Meta Platforms scheduled.
 
 Currents traders said positioning had begun to tilt more cautiously even as price action remained constructive. One London-based macro fund manager described the setup as "a market that has gotten what it wanted and now has to figure out what it wants next." UN observers at Hormuz were expected to issue their first formal compliance report Friday, with officials in Riyadh, Tehran, Tel Aviv and Washington indicating coordinated statements would follow.

@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Brent Holds Near $112 as Markets Open to Weekend War Headlines and Islamabad Momentum"
 date: 2026-04-06 09:15:00 -0500
-lastUpdated: 2026-04-06 09:15:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, energy, finance, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
 excerpt: "Brent crude steadied near $112 a barrel and global equities opened the week mixed Monday as traders weighed a fresh round of weekend strikes against signs that mediators in Islamabad were closing on a framework to halt the Iran war."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 <p>
@@ -58,11 +62,11 @@ Sovereign bond markets were quiet. The yield on the 10-year U.S. Treasury note e
 </p>
 
 <p>
-Earnings season looms as an additional swing factor. Major U.S. banks lead off the first-quarter reporting calendar next week, with several strategists noting that consensus has yet to fully absorb the impact of war-driven volatility on trading revenues and the prospect of higher loan-loss provisioning tied to energy exposures. Tech reporting in late April, including results from Apple, Microsoft and NVIDIA, was expected to confront the cross-pressures of strong AI demand and the political overhang of the Sanders-Ocasio-Cortez data center moratorium bill set for a Senate vote later in the week.
+Earnings season looms as an additional swing factor. Major U.S. banks lead off the first-quarter reporting calendar next week, with several strategists noting that consensus has yet to fully absorb the impact of war-driven volatility on trading revenues and the prospect of higher loan-loss provisioning tied to energy exposures. Tech reporting in late April, including results from Apple, Microsoft and NVIDIA, was expected to test the strength of AI demand.
 </p>
 
 <p>
-Beyond Wall Street, much of Monday's trader chatter focused on the NCAA men's basketball championship game in San Antonio between Connecticut and Michigan, scheduled for tip-off after the U.S. market close. Several Manhattan trading floors had organized viewing rooms, dealers said, a small but visible sign of the appetite for a few hours of attention on something other than Hormuz.
+Beyond Wall Street, much of Monday's trader chatter focused on the NCAA men's basketball championship game in Indianapolis between Connecticut and Michigan, scheduled for tip-off after the U.S. market close. Several Manhattan trading floors had organized viewing rooms, dealers said, a small but visible sign of the appetite for a few hours of attention on something other than Hormuz.
 </p>
 
 <p>

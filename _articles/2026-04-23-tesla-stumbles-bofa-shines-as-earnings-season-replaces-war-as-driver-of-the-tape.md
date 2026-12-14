@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Tesla stumbles, BofA shines as earnings season replaces war as the driver of the tape"
 date: 2026-04-23 09:00:00 -0500
-lastUpdated: 2026-04-23 09:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, earnings, oil, index]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
 excerpt: "U.S. equity futures wobbled into the cash open Thursday as a mixed batch of overnight earnings underscored that corporate guidance, not the receding Iran-Israel war, has become the dominant input for spring positioning."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 U.S. equity futures wobbled into the cash open Thursday as a mixed overnight haul of corporate earnings made clear that company guidance, rather than the receding Iran-Israel war, has become the dominant input for spring positioning. Tesla shares were indicated 6.8% lower in pre-market dealing after a softer-than-expected delivery outlook, while Bank of America and Lockheed Martin earnings drew calmer responses and held the broader tape close to unchanged.
@@ -27,8 +31,6 @@ Shipping markets continued to normalize. War-risk insurance premiums on tankers 
 
 Currency markets reflected the same drift away from haven trades. The dollar index slipped to 102.18, with the yen weaker for a sixth straight session at 153.40 per dollar and the Swiss franc on track for its worst week since January. Gold, which had been a clear beneficiary of war-risk hedging, was down $11 at $2,348 an ounce. Bitcoin held near $63,700, little changed.
 
-Investors are now bracing for a heavy second half of the week. Boeing, AT&T and IBM report later Thursday, with Procter & Gamble, American Express and Verizon set for Friday. NVIDIA's GTC keynote in late May has loomed as a longer-horizon catalyst for the chip complex, but a more immediate hurdle is the House Ways and Means vote on the AI moratorium bill, expected as soon as Thursday afternoon. "Semiconductors and cloud-software names will move 3% to 5% on that vote in either direction, and traders have been reluctant to commit capital ahead of the print," said Tomas Veres, head of U.S. equity strategy at Morgan Stanley.
-
-Some strategists cautioned that the calm tape could give way to renewed volatility if the AI vote went against the bill, given how heavily hyperscaler capex assumptions have been priced into 2026 earnings. "If the moratorium dies, you will get a relief rally in the hyperscalers and a 'pay-up' rotation back into AI infrastructure," said Priya Madan, head of U.S. equity research at Janus Henderson. "If it survives the committee, you get the opposite. Either way, this is the swing factor for tech this quarter."
+Investors are now bracing for a heavy second half of the week. Boeing, AT&T and IBM report later Thursday, with Procter & Gamble, American Express and Verizon set for Friday. NVIDIA's GTC keynote in late May has loomed as a longer-horizon catalyst for the chip complex.
 
 Beyond Washington, the macro calendar Thursday includes weekly U.S. jobless claims, expected to print near 230,000, and existing-home sales for March, with consensus pointing to a modest pickup. Treasury Secretary Janet Reeves is scheduled to address the Council on Foreign Relations in New York on Thursday evening, where officials said she would lay out the administration's framework for coordinating post-war financial assistance with European and Gulf partners and outline next steps on any Strategic Petroleum Reserve refill.

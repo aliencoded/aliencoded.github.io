@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Traders bank best week since war began as ceasefire bets set up tense Asia open"
 date: 2026-04-11 09:00:00 -0500
-lastUpdated: 2026-04-11 09:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, earnings, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
 excerpt: "Equities posted their strongest week since the Iran war began and Brent shed another $4 as Islamabad inched toward text, leaving Sunday's Asia open as the next major test of a rapidly thinning war-risk premium."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Global markets closed their best week since the Iran war began on Friday, with the S&P 500 erasing roughly two-thirds of its March drawdown and Brent crude shedding another $4 a barrel as mediators in Islamabad inched closer to a written framework for halting six weeks of fighting — setting up an unusually high-stakes Asia open on Sunday evening and a week ahead packed with tech earnings, an OPEC+ technical review and a fresh round of U.S. economic data.
@@ -23,9 +27,7 @@ Much of the equity strength came from a stronger-than-expected start to first-qu
 
 The macro tape cooperated. The U.S. 10-year Treasury yield closed at 3.96 percent, three basis points higher on the week after a March consumer price report Thursday showed headline inflation rising 0.4 percent on the month, almost entirely on energy; core CPI rose 0.2 percent. Fed funds futures continued to price roughly even odds of a quarter-point cut at the Federal Reserve's June meeting. The dollar index slipped 0.4 percent and gold eased $32 to $2,366 an ounce.
 
-The week ahead is unusually dense. Goldman Sachs, Bank of America and Morgan Stanley report Tuesday and Wednesday, and Netflix is due after the close Wednesday. The first of the mega-cap technology names begins reporting in the back half of April — a cycle made more politically fraught by the Senate's narrow passage on April 7 of the Sanders-Ocasio-Cortez moratorium on new hyperscale AI training runs, now before House Ways and Means.
-
-"The Senate vote put a discount on the AI capex story that is still working its way through models," said John Reilly, a senior analyst at Citi in New York. "Investors will be looking for two things on every hyperscaler call this month: confirmation that announced 2026 capital spending plans are intact, and a read on whether the House math is moving against the bill. If either signal goes the wrong way, you will see another six or seven percent come out of the AI-adjacent complex very quickly."
+The week ahead is unusually dense. Goldman Sachs, Bank of America and Morgan Stanley report Tuesday and Wednesday, and Netflix is due after the close Wednesday. The first of the mega-cap technology names begins reporting in the back half of April.
 
 OPEC+ ministers are scheduled to hold a technical review call on April 22 to assess implementation of the 1.5 million-barrel-a-day production hike announced at the April 1 Vienna meeting. Saudi Energy Minister Prince Abdulaziz bin Salman said in a written statement Thursday that the group remained "ready to act decisively, in both directions." Goldman Sachs trimmed its second-quarter Brent forecast Friday to $99 from $104.
 

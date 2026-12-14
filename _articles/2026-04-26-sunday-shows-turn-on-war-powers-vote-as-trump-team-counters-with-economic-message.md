@@ -2,16 +2,20 @@
 layout: post-layout
 title: "Sunday Shows Turn on War Powers Vote as Trump Team Counters With Economic Message"
 date: 2026-04-26 12:00:00 -0500
-lastUpdated: 2026-04-26 12:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, war-powers, middle-east, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
-excerpt: "With a Senate war powers vote set for the coming week and the AI moratorium freshly dead in committee, the Sunday political shows became the first big stress test of how Washington intends to litigate the Iran war after the shooting stopped."
+excerpt: "With a Senate war powers vote set for the coming week, the Sunday political shows became the first big stress test of how Washington intends to litigate the Iran war after the shooting stopped."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 A Senate war powers resolution scheduled for floor debate on Tuesday dominated the Sunday political programs, with Democrats pressing for what they called the first clean roll call on the Iran war and senior Trump administration officials answering almost exclusively in the language of gasoline prices, returning veterans and a sliding Brent crude.
 
-Eleven days after the Islamabad ceasefire took effect and four days after the Sanders-Ocasio-Cortez artificial intelligence moratorium died in the House Ways and Means Committee, the morning shows offered the clearest preview yet of a week in which the Senate is expected to vote on the Kaine-Murphy war powers resolution, the Appropriations Committee is expected to report out a roughly $96 billion emergency supplemental, and House Democrats will continue collecting signatures for a discharge petition aimed at forcing a vote on an independent Iran war commission.
+Eleven days after the Islamabad ceasefire took effect, the morning shows offered the clearest preview yet of a week in which the Senate is expected to vote on the Kaine-Murphy war powers resolution, the Appropriations Committee is expected to report out a roughly $96 billion emergency supplemental, and House Democrats will continue collecting signatures for a discharge petition aimed at forcing a vote on an independent Iran war commission.
 
 Vice President J.D. Vance, appearing on NBC's "Meet the Press" in his first extended Sunday show interview since the ceasefire, said the administration would "respect the Senate's process" on the war powers vote but called the resolution "a backward-looking exercise on a forward-looking problem." Vance argued the Islamabad framework had already constrained executive action by tying any renewed U.S. strikes to a multilateral monitoring failure determined by the UN observer mission in the Strait of Hormuz, a structure he said "does the same work Congress is now trying to legislate, only faster."
 
@@ -27,11 +31,7 @@ Representative Mike Lawler of New York, asked on the same program whether he mig
 
 Layla Hassan, a Beirut-based regional analyst with the Carnegie Middle East program, said the commission fight was being read carefully in Gulf capitals. "Riyadh and Doha mediated this ceasefire on the assumption that Washington's executive branch could deliver compliance for at least 18 months," Hassan said in a telephone interview. "A war powers resolution that passes both chambers, even symbolically, complicates that calculus. So does a commission that drags officials into open testimony. The mediators are watching whether U.S. domestic politics is now a variable in their security planning."
 
-The Sunday shows also captured the early shape of the post-AI-moratorium fight. Senator Bernie Sanders of Vermont, in a taped interview that aired on CNN's "State of the Union," said he expected to introduce a "much narrower" bill within two weeks focused on grid-impact disclosure, mandatory worker-displacement reporting and a federal pre-deployment evaluation requirement for the largest models. Sanders said the new draft would drop the headline training-compute cap that anchored the original bill but would add a state-preemption protection allowing New York, California and Washington to enforce their own moratoria.
 
-"We lost a vote, we did not lose the argument," Sanders said. "If this Congress will not act, three governors and a lot of state legislators are about to."
-
-Representative Alexandria Ocasio-Cortez, on the same program, was sharper. She named four Democratic colleagues she said she would campaign against in primaries if they voted against the revised bill, including two of the three who broke with the caucus on April 22. The remarks, which aired in the program's final block, generated the morning's first significant intra-party blowback. House Minority Leader Hakeem Jeffries, in a statement issued shortly after the show ended, said the caucus would "continue to work through policy differences as a family" and declined to address the primary threat directly.
 
 Energy and economic numbers framed the administration's case. Brent crude closed Friday at $94.10, down from a peak above $125 in late March; the S&P 500 has recovered roughly three-quarters of its war-period losses; and the Department of Labor's preliminary April jobs print, due Friday, is expected to show payroll growth of 180,000 to 210,000, according to two Labor Department officials who spoke on condition of anonymity because the figures are not yet final. Treasury Secretary Mira Goldfarb, on "Fox News Sunday," cited those numbers seven times in a 12-minute interview and described the coming week as "the moment the recovery starts showing up in real households."
 

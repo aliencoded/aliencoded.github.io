@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Bipartisan Senate Bloc Revives War Powers Push as Iran Casualties Mount"
 date: 2026-04-02 12:00:00 -0500
-lastUpdated: 2026-04-02 12:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, middle-east, index]
 image: https://images.unsplash.com/photo-1540908390241-82158ab62887?q=80&w=1600&auto=format&fit=crop
 excerpt: "A bipartisan group of senators introduced a War Powers resolution Thursday seeking to limit the president's authority to expand U.S. military operations in the Iran conflict, citing mounting American casualties and the absence of a formal authorization."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 A bipartisan group of senators introduced a War Powers resolution Thursday demanding the White House seek congressional authorization for any further escalation of U.S. military operations in the Iran conflict, framing the measure as a direct rebuke of an administration that lawmakers said had drifted into open-ended hostilities without a vote.
@@ -25,7 +29,7 @@ President Donald Trump, asked about the measure during a brief exchange with rep
 
 The resolution arrived a day after the OPEC+ alliance announced an emergency 1.5 million barrel-per-day production hike at its Vienna session, a move that has already begun to ease the oil shock that had pushed Brent crude above $125 last week. Several senators privately said the easing of energy-price pressure had created political space to challenge the administration on the war without being accused of triggering further market panic.
 
-Aides to Senate Majority Leader John Thune, R-S.D., said leadership was reviewing the resolution but signaled little appetite for a floor vote, noting the chamber's calendar is already crowded with the AI moratorium bill scheduled for a procedural vote next week. Under the War Powers Resolution, however, a privileged motion can force consideration within a fixed window, a procedural lever Kaine indicated he was prepared to use.
+Aides to Senate Majority Leader John Thune, R-S.D., said leadership was reviewing the resolution but signaled little appetite for a floor vote. Under the War Powers Resolution, however, a privileged motion can force consideration within a fixed window, a procedural lever Kaine indicated he was prepared to use.
 
 The measure has drawn early support from at least six Republicans beyond Lee, according to a tally provided by Murphy's office, and from most of the Democratic caucus. Sen. Rand Paul, R-Ky., and Sen. Josh Hawley, R-Mo., were among the Republicans named. Several moderate Democrats, including Sen. Jon Tester, D-Mont., remained uncommitted.
 
@@ -39,4 +43,4 @@ Behind the scenes, House leadership has been cooler to the idea of a parallel vo
 
 The Senate is expected to receive a classified briefing on the conflict's trajectory Tuesday from Defense Secretary Pete Hegseth and Director of National Intelligence Tulsi Gabbard. Kaine said he intended to use that session to press for a clearer accounting of deployment levels and operational objectives before forcing his resolution to the floor.
 
-Senate aides said a vote on the war powers measure, if it materializes, would likely come in the week of April 13, after the chamber clears the AI moratorium bill and ahead of the spring recess.
+Senate aides said a vote on the war powers measure, if it materializes, would likely come in the week of April 13, ahead of the spring recess.

@@ -2,11 +2,15 @@
 layout: post-layout
 title: "White House sends Congress $89 billion war supplemental as Republicans split"
 date: 2026-04-25 12:00:00 -0500
-lastUpdated: 2026-04-25 12:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, war-costs, midterms, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
 excerpt: "The Trump administration formally requested $89.4 billion in emergency war-related spending Friday, opening a fight that has split Republicans between hawks who want more and fiscal conservatives demanding offsets before any floor vote."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 The Trump administration formally requested $89.4 billion in emergency war-related spending on Friday, opening a fight on Capitol Hill that has split Republicans between hawks who want a larger package and fiscal conservatives demanding spending offsets before any floor vote.
@@ -15,7 +19,7 @@ The supplemental request, transmitted to House and Senate appropriators shortly 
 
 OMB Director Russell Vought, in a letter accompanying the request, called the package "the minimum necessary to make whole the readiness gaps created by a war that, while concluded successfully, drew down inventories at a pace not seen since 2003." The document attributes $34.2 billion to munitions replenishment alone, with another $18.6 billion for personnel, fuel and operating costs already incurred between early March and the April 15 ceasefire.
 
-The release came 10 days into the ceasefire announced from the Islamabad talks and three days after the Senate-passed AI moratorium bill died in House Ways and Means, leaving Speaker Mike Johnson with a thin window before the May recess to whip a divided conference around a politically awkward bill.
+The release came 10 days into the ceasefire announced from the Islamabad talks, leaving Speaker Mike Johnson with a thin window before the May recess to whip a divided conference around a politically awkward bill.
 
 House Armed Services Chair Mike Rogers told reporters in Statuary Hall that he expected to mark up a "leaner but adequate" version within two weeks. "The president has asked for what the Pentagon told him it needs," Rogers said. "Our job is to make sure every dollar is accounted for and that we are not, six months from now, doing this again because we underfunded the magazine."
 

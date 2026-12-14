@@ -1,15 +1,20 @@
 ---
 layout: post-layout
-title: "Microsoft tops estimates as Azure AI revenue jumps 41 percent, signaling capex truce holds"
+title: "Microsoft tops estimates as Azure AI revenue jumps 41 percent, lifting capex guidance"
 date: 2026-04-29 15:00:00 -0500
-lastUpdated: 2026-04-29 15:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, earnings, hyperscalers, cloud, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
-excerpt: "Redmond beat on the top and bottom line and raised full-year data center spending to $96 billion, easing investor fears that the moratorium fight and state pushback would slow AI buildouts."
+excerpt: "Redmond beat on the top and bottom line and raised full-year data center spending to $96 billion, easing investor fears that state pushback would slow AI buildouts."
+correction:
+  date: 2026-12-14
+  was: "“Microsoft tops estimates as Azure AI revenue jumps 41 percent, signaling capex truce holds.” The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
+old_urls: [/articles/microsoft-earnings-azure-ai-capex/]
 ---
 
-Microsoft Corp. reported fiscal third-quarter earnings after the market close Wednesday that surpassed Wall Street estimates on revenue, operating income and the closely watched Azure cloud growth rate, and lifted its full-year capital expenditure guidance to $96 billion from a January range of $84 billion to $88 billion — the clearest signal yet that the collapse of the federal artificial-intelligence moratorium has not slowed the industry's spending plans.
+Microsoft Corp. reported fiscal third-quarter earnings after the market close Wednesday that surpassed Wall Street estimates on revenue, operating income and the closely watched Azure cloud growth rate, and lifted its full-year capital expenditure guidance to $96 billion from a January range of $84 billion to $88 billion.
 
 The Redmond, Wash., company posted revenue of $74.8 billion, up 14 percent from a year earlier, against a consensus estimate of $72.6 billion. Diluted earnings per share came in at $3.41, ahead of the $3.22 expected by analysts polled by Visible Alpha. Azure and other cloud services grew 32 percent in constant currency, with the company breaking out for the first time that Azure AI services — the slice of cloud revenue tied directly to GPU-backed inference and training workloads — grew 41 percent year over year and now represents roughly a quarter of total Azure revenue.
 
@@ -17,13 +22,13 @@ Shares jumped about 5.2 percent in after-hours trading, lifting the broader Nasd
 
 "This is the first quarter in which we are reporting Azure AI as a distinct revenue line because it is now large enough to matter to the model, and our customers want the disclosure," Chief Executive Satya Nadella said on the post-earnings conference call. "Demand is well ahead of supply. We are committing the capital we need to commit to close that gap."
 
-Chief Financial Officer Amy Hood used the call to walk investors through the higher capex figure, which she said reflected pull-forward commitments to nuclear, gas-with-capture and grid investments first detailed by the company over the weekend, along with incremental GPU purchases ordered after the moratorium bill died in the House Ways and Means Committee on April 22. About $14 billion of the increase, she said, was attributable to "long-duration power and grid commitments that we expect to recover over fifteen-to-twenty-year contracted terms."
+Chief Financial Officer Amy Hood used the call to walk investors through the higher capex figure, which she said reflected pull-forward commitments to nuclear, gas-with-capture and grid investments first detailed by the company over the weekend, along with incremental GPU purchases. About $14 billion of the increase, she said, was attributable to "long-duration power and grid commitments that we expect to recover over fifteen-to-twenty-year contracted terms."
 
 The pivot to itemizing energy spending was new. Until this quarter, Microsoft had bundled data-center construction, server hardware and power-purchase agreements into a single capital-expenditure figure. Hood said the company would now report a "data-center construction and energy" subtotal each quarter, an apparent attempt to demonstrate to state regulators in New York, California and Virginia — all of which have launched reviews of large new interconnections — that the company is matching new compute load with new contracted clean generation.
 
 "They are essentially showing their work," said Mark Moerdler, an analyst at Bernstein. "If you can point to a specific power purchase agreement attached to a specific campus, then the political argument that hyperscalers are free-riding on residential ratepayers becomes a lot harder to make. That is as much a regulatory disclosure as it is a financial one."
 
-The earnings followed weeks of acute uncertainty for the cloud industry. The Senate's surprise 52-48 passage of the Sanders-Ocasio-Cortez moratorium on April 7 had triggered emergency board meetings across the sector and forced Wall Street to trim AI capex forecasts for the full year. The House committee defeat two weeks later removed that overhang, but the rapid pivot by Govs. Kathy Hochul of New York and Gavin Newsom of California toward state-level pauses left investors uncertain how aggressively hyperscalers would commit fresh capital. Wednesday's print appears to have answered that question.
+The earnings followed weeks of uncertainty for the cloud industry, as the pivot by Govs. Kathy Hochul of New York and Gavin Newsom of California toward state-level pauses left investors uncertain how aggressively hyperscalers would commit fresh capital. Wednesday's print appears to have answered that question.
 
 Within Azure, Microsoft said growth was broad-based but tilted toward inference workloads — the customer-facing serving of large language models — rather than training. Nadella said training demand remained "robust" but that inference now represented "the dominant share of new GPU consumption" on the platform, a shift the company attributed to the maturation of enterprise deployments and to a wave of customers moving generative AI features from pilots into general availability.
 

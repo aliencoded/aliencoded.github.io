@@ -2,11 +2,15 @@
 layout: post-layout
 title: "May Day rallies fill European capitals as post-war economy and AI anxiety share the streets"
 date: 2026-05-01 16:00:00 -0500
-lastUpdated: 2026-05-01 16:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, asia, labor, may-day, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
 excerpt: "Hundreds of thousands marched in Paris, Berlin, Rome and across Asian capitals on Friday in International Workers' Day demonstrations that braided traditional labor demands with anger over the cost of the Iran war and unease about an accelerating wave of AI-driven job losses."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 PARIS — Hundreds of thousands of workers, students and pensioners flooded the boulevards of European capitals on Friday in the largest May Day mobilizations in nearly a decade, with traditional labor demands sharing the streets alongside anger over the economic toll of the Iran war and growing unease about an accelerating wave of artificial-intelligence-driven job losses in white-collar sectors.
@@ -21,7 +25,7 @@ Inflation in the euro area peaked at 4.6 percent in March, driven largely by the
 
 "Wages are running behind prices for the fifth consecutive quarter, and the cumulative real-income loss for a median French household is now north of 2,200 euros since the start of 2024," said Mathilde Roux, a labor economist at the OFCE in Paris. "The energy shock from the Iran war is a smaller line item than the public assumes, but psychologically it has become the symbol of a decade of erosion. That is what filled the streets today."
 
-The AI thread running through Friday's marches reflected a sharper turn in European public opinion since the U.S. House Ways and Means Committee killed the Sanders-Ocasio-Cortez moratorium bill on April 22. Several large German employers announced restructurings in March and April that explicitly cited generative AI tools as the reason for cuts in middle management and customer-service roles, and a Eurobarometer survey released this week found that 61 percent of respondents in the EU now expect AI to "significantly reduce" employment in their own field within five years, up from 44 percent last autumn.
+The AI thread running through Friday's marches reflected a sharper turn in European public opinion. Several large German employers announced restructurings in March and April that explicitly cited generative AI tools as the reason for cuts in middle management and customer-service roles, and a Eurobarometer survey released this week found that 61 percent of respondents in the EU now expect AI to "significantly reduce" employment in their own field within five years, up from 44 percent last autumn.
 
 In Berlin, IG Metall and the white-collar union ver.di for the first time staged a joint May Day march under a single banner reading "Mitbestimmen, nicht ersetzt werden" — "Co-decide, not be replaced." Ver.di chair Frank Werneke told a crowd at the Brandenburg Gate that the union was preparing a framework demand for what he called "algorithmic co-determination," a right for works councils to review the deployment of generative AI systems before they take live decisions affecting staffing. German Labor Minister Hubertus Heil, addressing a separate union event in Hannover, said the government would publish a white paper on AI in the workplace in June and called Werneke's proposal "a serious idea that deserves a serious hearing."
 

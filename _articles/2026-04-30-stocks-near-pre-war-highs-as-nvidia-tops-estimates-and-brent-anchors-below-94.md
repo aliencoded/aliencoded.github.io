@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Stocks near pre-war highs as Nvidia tops estimates and Brent anchors below $94"
 date: 2026-04-30 09:00:00 -0500
-lastUpdated: 2026-04-30 09:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
 excerpt: "Wall Street futures pointed higher Thursday after Nvidia delivered a clean beat and reiterated its capital plan, capping a megacap earnings stretch that has helped the S&P 500 close in on its February peak."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Wall Street futures rose Thursday on the back of a stronger-than-expected quarterly report from Nvidia, putting the S&P 500 on course to revisit its February high in the same week that Brent crude settled into a tight range below $94 a barrel and the dollar slipped to a seven-week low.
@@ -15,7 +19,7 @@ Nvidia, which after Wednesday's close reported revenue of $42.6 billion and adju
 
 S&P 500 e-mini futures were up 0.6 percent at 0700 GMT, with Nasdaq 100 futures 0.9 percent firmer. A close at those levels would carry the cash index back above 5,680, within reach of the 5,712 record set February 19 and barely two months removed from the war-driven trough of 5,365 logged March 24. The Russell 2000 has lagged but has still recovered 6.4 percent over the past three weeks.
 
-"This is the cleanest hyperscaler tape we have seen in a year, and the moratorium overhang is essentially gone," said John Reilly, a senior equity strategist at Citi. "Capex guidance from the four largest spenders now totals north of $215 billion for calendar 2026. Whatever investors thought they were going to lose to a federal pause, they are unwinding."
+"This is the cleanest hyperscaler tape we have seen in a year," said John Reilly, a senior equity strategist at Citi. "Capex guidance from the four largest spenders now totals north of $215 billion for calendar 2026."
 
 Brent crude for June delivery traded at $93.40 a barrel in early European hours, down 30 cents on the day and effectively unchanged on the week. West Texas Intermediate held at $89.60. Both benchmarks have hovered in a band of roughly $2 since Monday, with traders attributing the calm to a combination of healthy OPEC+ supply, normalizing Strait of Hormuz traffic and an absence of further ceasefire violations.
 

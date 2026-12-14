@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Brent Near $99 as Recovery Rally Broadens; Earnings Take Center Stage"
 date: 2026-04-24 09:00:00 -0500
-lastUpdated: 2026-04-24 09:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
 excerpt: "Brent crude slipped below $99 a barrel Friday as a fragile Gulf calm and rising inventories pulled energy lower, while the S&P 500 closed within 1.2% of its pre-war high on broad earnings-driven gains."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Brent crude slipped below $99 a barrel in early London trade Friday, extending a six-session decline that has now retraced more than 20% of the wartime spike, as traders increasingly priced the Iran-Israel ceasefire as durable and shifted focus to a heavy week of corporate earnings.
@@ -21,9 +25,7 @@ Bond markets reinforced the risk-on tone. The 10-year Treasury yield fell three 
 
 Driving the broader market is a first-quarter earnings season that, despite the wartime disruption, is shaping up better than feared. With about 38% of the S&P 500 having reported, blended earnings growth is tracking 8.9%, according to LSEG data compiled Thursday evening, against an April 1 estimate of 5.7%. Roughly 79% of reporters have beaten consensus.
 
-Microsoft anchored the week's tech bloc, reporting Azure growth of 31% year-over-year and lifting its capital expenditure guidance for fiscal 2027 to a range of $96 billion to $102 billion, signaling that the failure of the Sanders-Ocasio-Cortez AI moratorium in the House Ways and Means Committee on Tuesday had cleared the runway for continued data-center buildout. Shares closed up 4.2% on the week. Alphabet rose 3.8% after Google Cloud margins expanded 410 basis points. Apple, which reports next Thursday, gained 2.1%, though analysts warned its China and India guidance could be choppy given lingering shipping disruptions in the western Indian Ocean.
-
-"Investors have shaken off two distinct anxieties this month," said Priya Venkataraman, chief equity strategist at BNY Mellon Wealth. "The first was the war itself. The second was a regulatory tail risk on AI capex. Both resolved benignly within ten days. That's a lot of overhang to clear."
+Microsoft anchored the week's tech bloc, reporting Azure growth of 31% year-over-year and lifting its capital expenditure guidance for fiscal 2027 to a range of $96 billion to $102 billion. Shares closed up 4.2% on the week. Alphabet rose 3.8% after Google Cloud margins expanded 410 basis points. Apple, which reports next Thursday, gained 2.1%, though analysts warned its China and India guidance could be choppy given lingering shipping disruptions in the western Indian Ocean.
 
 Banks have been a mixed picture. JPMorgan Chase and Citigroup beat on trading revenue, helped by elevated FX and rates volatility during the conflict, but loan-loss provisions ticked up at regional lenders with exposure to small-cap energy and aviation borrowers. KBW's regional bank index is still 6.4% below its pre-war level.
 

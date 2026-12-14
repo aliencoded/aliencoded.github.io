@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Brent tests $100 as Tehran and Washington deliver written reactions to Islamabad text"
 date: 2026-04-10 09:10:00 -0500
-lastUpdated: 2026-04-10 09:10:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
 excerpt: "Crude tested the $100 line on Friday as both Tehran and Washington filed written responses to the Islamabad framework, and global equities pushed toward erasing the war's drawdown despite a Houthi tanker strike overnight."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Brent crude traded within a dollar of the psychologically charged $100 mark on Friday after Iranian and U.S. delegations in Islamabad filed written responses to the mediators' "framework principles" overnight, sending traders into a fourth straight session of selling the war-risk premium even as a Houthi drone strike on a Liberia-flagged tanker in the Bab el-Mandeb cut into the day's relief rally.
@@ -30,8 +34,6 @@ The relief did not extend evenly to all corners of the energy complex. The drone
 Shipping markets continued to recalibrate. The Baltic Dirty Tanker Index slipped another 3% on Friday, leaving it 28% above its February average but well off the wartime peak. Maersk said it would maintain Cape-of-Good-Hope routings through at least May 15 but had begun "internal scenario work" on a phased return to Red Sea transits should the framework be adopted. CMA CGM and Hapag-Lloyd issued similar statements.
 
 European natural gas continued to soften. Dutch TTF month-ahead traded at 38.40 euros per megawatt-hour, down from 41 euros at the start of the week and well below the 65-euro spike in late March. EU storage stood at 39% of capacity, slightly above the five-year seasonal average. Energy ministers from Germany, France, Italy and Spain held a follow-on call Thursday evening and signaled that contingency demand-reduction measures drafted in March would be shelved, pending the outcome in Islamabad.
-
-In tech, Nvidia, Microsoft and Alphabet drifted modestly higher in pre-market trading as House Ways and Means Committee members began circulating draft amendments to the Sanders-Ocasio-Cortez AI moratorium bill, which the Senate passed Monday evening 52-48. "The capex cycle is still tracking through 2027, but the option value of a build pause has gone from negligible to genuinely binary," said Layla Hassan, a strategist at TS Lombard in London. Utility bond proxies underperformed, with NextEra and Dominion both down 1.1% pre-market on concerns that data-center demand could be capped.
 
 OPEC+'s next technical review call is scheduled for April 22, and Saudi Energy Minister Prince Abdulaziz bin Salman reiterated Thursday that the group would "act decisively, in both directions" should conditions warrant. Reilly said the strip was now consistent with a 55% probability of a ceasefire announcement by month-end, up from 45% a week ago, with the residual mass distributed between a prolonged low-intensity conflict and a tail risk of a Hormuz closure. Nair said the risk remaining in the curve was, increasingly, "time, not war."
 

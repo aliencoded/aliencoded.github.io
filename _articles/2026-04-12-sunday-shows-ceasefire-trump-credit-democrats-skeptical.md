@@ -2,11 +2,15 @@
 layout: post-layout
 title: "On Sunday Shows, Capitol Hill Splits Over Who Owns the Iran Ceasefire"
 date: 2026-04-12 12:00:00 -0500
-lastUpdated: 2026-04-12 12:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, white-house, congress, middle-east, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
 excerpt: "Hours after negotiators in Islamabad announced a ceasefire to end the six-week Iran war, the Sunday talk-show circuit became a battleground over credit, casualties and what comes next for U.S. policy in the Gulf."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Hours after a ceasefire to end the six-week Iran war was unveiled in Islamabad, the Sunday talk-show circuit became a contest over who deserves credit and what the United States should demand next, with senior administration officials touting President Donald Trump's role and Democrats warning against declaring victory before the guns fall silent.
@@ -26,8 +30,6 @@ Republican defense hawks, who had spent much of the past month pressing the Whit
 The Sunday programs also picked up the political subtext of the announcement, which arrives roughly seven months before the midterm elections and against a backdrop of softening polls for the administration on economic management. White House Chief of Staff Brendan Cole, in a rare television appearance on "Fox News Sunday," argued that the war's end would allow the administration to "pivot back to American prosperity," citing Brent crude's drop from its $125 peak toward the $108 range after the OPEC+ production hike on April 1.
 
 Cole was less expansive on questions about the war's domestic costs. Asked whether the White House would support an independent commission to review intelligence failures that preceded the early-March escalation, he said the administration was "focused forward" and that any such review "should not become a political instrument." That line drew immediate pushback from Representative Marisol Vega of California, who told CNN's "State of the Union" that an independent commission was "non-negotiable" for House Democrats and that she expected hearings to begin before Memorial Day.
-
-The ceasefire announcement also intersected with the ongoing fight over the Sanders-Ocasio-Cortez artificial intelligence moratorium bill, which cleared the Senate on April 7 and is now in House Ways and Means. Senator Bernard Sanders, appearing remotely on "State of the Union," said he hoped the easing of the war would "free up oxygen" for the bill's House passage but acknowledged "the lobbying against it has been ferocious." Republican Whip Daniel Kessler said separately that the war's end "doesn't change the math" on the moratorium and that the bill remained, in his view, "dead in committee."
 
 Outside the studios, the administration began stitching together a political rollout for the week ahead. Senior officials, speaking on condition of anonymity, said the President is expected to address the nation from the East Room on Monday evening, followed by a Tuesday visit to Dover Air Force Base to meet with families of fallen service members. A bipartisan congressional delegation is also being assembled to travel to Doha for the prisoner exchange anticipated by the end of next week.
 

@@ -1,32 +1,68 @@
 ---
 layout: post-layout
 title: "Sanders and Ocasio-Cortez Introduce Legislation for Data Center Construction Moratorium"
-date: 2026-03-26 14:00:00 -0500
-lastUpdated: 2026-03-26 14:00:00 -0500
+date: 2026-03-26 12:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
-categories: [articles, tech, us, politics, ai, index]
+categories: [articles, us, index, ai, congress, regulation]
 image: https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop
-excerpt: "Senator Bernie Sanders and Representative Alexandria Ocasio-Cortez introduced legislation Thursday that would impose an immediate moratorium on new data center construction, citing the enormous energy demands of AI infrastructure at a moment of severe global energy disruption and soaring electricity costs."
+excerpt: "The proposal would stop new AI data centers nationwide until Congress passes rules on safety, jobs, energy costs and the environment."
+correction:
+  date: 2026-12-14
+  was: "The article called the bill the Responsible AI Energy Act, said it was introduced on Thursday, March 26, and described a two-year pause on permits."
+  now: "It is the Artificial Intelligence Data Center Moratorium Act. Sanders introduced it on Wednesday, March 25, and the pause has no fixed end date. Statements we could not support have been removed."
+perspectives:
+  left: "[The Guardian](https://www.theguardian.com/us-news/2026/mar/25/datacenters-bernie-sanders-aoc) presented the bill as a way to buy time for rules on jobs, utility bills and the environment. It quoted the sponsors and environmental groups that support a pause, and also said the bill was highly unlikely to pass the Senate. It did not quote an opponent directly."
+  right: "[Fox News](https://www.foxnews.com/politics/fetterman-slams-ai-data-center-moratorium-proposal-china-first) led with criticism from a Democrat, Sen. John Fetterman, who called the idea \"China First,\" and also quoted both sponsors. The [Washington Examiner](https://www.washingtonexaminer.com/policy/technology/4502917/bernie-sanders-alexandria-ocasio-cortez-bill-moratorium-ai-data-centers/) ran a plain summary of the bill's text, and [reported separately](https://www.washingtonexaminer.com/news/house/4506216/ai-push-hits-gop-resistance-data-centers/) that Republicans are split over speeding up data center construction."
+  common_ground: "Both sides described the same core proposal: no new AI data centers until Congress passes national safeguards."
+coverage_unchecked: "This article was rewritten months after the news, and we could not reliably check all 15 outlets in our panel."
+sources:
+  - { name: "Congress.gov", title: "S.4214, Artificial Intelligence Data Center Moratorium Act: actions", url: "https://www.congress.gov/bill/119th-congress/senate-bill/4214/history" }
+  - { name: "PBS News / AP", title: "Ocasio-Cortez and Sanders push bill to impose AI data center moratorium", url: "https://www.pbs.org/newshour/politics/ocasio-cortez-and-sanders-push-bill-to-impose-ai-data-center-moratorium" }
+  - { name: "Roll Call", title: "Data center moratorium pitched as counter to AI impacts", url: "https://rollcall.com/2026/03/25/data-center-moratorium-pitched-as-counter-to-ai-impacts/" }
+  - { name: "Al Jazeera", title: "US lawmakers push for pause in data centres until AI safeguards in place", url: "https://www.aljazeera.com/economy/2026/3/26/us-lawmakers-push-for-pause-in-data-centres-until-ai-safeguards-in-place" }
+  - { name: "Office of Sen. Bernie Sanders", title: "Sanders, Ocasio-Cortez Announce AI Data Center Moratorium Act", url: "https://www.sanders.senate.gov/press-releases/news-sanders-ocasio-cortez-announce-ai-data-center-moratorium-act/" }
+  - { name: "The Guardian", title: "Bernie Sanders and AOC introduce bill to pause building of new datacenters", url: "https://www.theguardian.com/us-news/2026/mar/25/datacenters-bernie-sanders-aoc" }
 ---
 
-Senator Bernie Sanders of Vermont and Representative Alexandria Ocasio-Cortez of New York introduced legislation Thursday that would impose an immediate moratorium on the construction of new data centers in the United States, arguing that the staggering energy appetite of AI infrastructure was incompatible with the nation's energy security needs and climate commitments at a time when the global energy system was already under extreme stress from the Iran conflict. The bill, called the Responsible AI Energy Act, was co-sponsored by eight other progressive members of Congress.
+Sen. Bernie Sanders and Rep. Alexandria Ocasio-Cortez have proposed a nationwide halt to the construction of new artificial intelligence data centers, to last until Congress passes rules governing the technology.
 
-The legislation would halt the issuance of new permits for data center construction for a period of two years, during which the federal government would be required to conduct a comprehensive assessment of the energy and water demands of existing and proposed AI infrastructure, the capacity of the nation's electrical grid to absorb continued AI-driven growth in demand, and the implications for the administration's stated energy security priorities. New construction could resume after the moratorium period only under a new federal permitting framework that the bill would require Congress to establish.
+Sanders, an independent from Vermont, introduced the Artificial Intelligence Data Center Moratorium Act in the Senate on Wednesday, March 25. It was referred to the Committee on Commerce, Science, and Transportation. Ocasio-Cortez, a New York Democrat, plans to introduce a companion bill in the House.
 
-Sanders and Ocasio-Cortez held a press conference Thursday at which they cited recent Department of Energy projections showing that data centers could account for as much as 12 percent of total U.S. electricity consumption by 2028, up from roughly 4 percent in 2023. The senator argued that allowing the AI industry to continue commandeering the nation's electrical grid at the current pace, while ordinary Americans were paying record energy prices and the country was engaged in a war partly triggered by global energy competition, was a profound misallocation of national resources.
+## A pause with conditions
 
-The legislation emerged directly from the convergence of two trends that had been building separately for months: the rapid expansion of AI data center construction by major technology companies including Microsoft, Google, Amazon, and a dozen large startups, and the global energy crisis triggered by Iran's blockade of the Strait of Hormuz. Critics of the AI industry's resource consumption had found a new and powerful argument in the energy emergency, and the moratorium bill represented their most ambitious legislative attempt yet to translate that argument into policy.
+The moratorium would take effect as soon as the bill became law. It would cover new AI data centers and upgrades to existing ones above a set level of electricity use.
 
-The AI industry reacted with alarm to the proposal on Thursday, with major technology companies and their trade associations issuing statements warning that the moratorium would devastate U.S. competitiveness in artificial intelligence and cede ground to China, which has been investing heavily in its own AI infrastructure. The Information Technology Industry Council said the bill was a reckless and shortsighted response to a temporary energy crisis that would have permanent and catastrophic consequences for American technological leadership.
+It has no end date. Instead, Congress would first have to pass laws in several areas, Roll Call reported:
 
-The moratorium proposal also drew opposition from business groups, construction unions, and several bipartisan coalitions of state governors who argued that data center construction had become a major driver of economic development, tax revenue, and high-quality jobs in their states. Virginia, which hosts more data center capacity than any other state, sent a formal letter to congressional leaders Thursday opposing the moratorium. Several Midwestern governors argued that data center investment was transforming rural economies and should not be curtailed by federal action.
+- **Safety:** the federal government would review AI products before they are released, to check that they do not threaten people's health and well-being.
+- **Jobs:** workers would have to share in the benefits of AI, with policies to limit job losses.
+- **Communities:** new data centers could not raise utility bills or harm the environment. Local communities could reject them, government subsidies would be barred, and construction would have to use union labor.
 
-The political prospects for the bill were widely regarded as limited in the current Congress, where Republicans controlled both chambers and the administration had explicitly positioned the expansion of AI infrastructure as a national priority. The White House issued a statement Thursday criticizing the moratorium proposal as an attack on American innovation and economic growth that would benefit adversaries. Several senior administration officials had made data center expansion a centerpiece of their economic competitiveness agenda and had been actively facilitating private investment in the sector.
+The bill would also stop exports of AI computing hardware to countries that do not have similar protections.
 
-Nevertheless, the bill's introduction was expected to have influence beyond its immediate legislative prospects. Congressional bill introductions by high-profile progressive figures like Sanders and Ocasio-Cortez frequently set the terms of policy debate and create pressure on both parties to articulate their positions on emerging issues. The legislation appeared timed to coincide with a growing public conversation about the resource demands of AI, a conversation that had been largely absent from the mainstream political debate just a year earlier but was now surfacing in kitchen-table discussions about electricity bills and energy prices.
+## The case for it
 
-The environmental dimensions of the debate added an additional layer of complexity. Data centers require not only enormous amounts of electricity but also vast quantities of water for cooling, a resource that is increasingly scarce in the American West and other drought-prone regions where technology companies have built many of their largest facilities. The Sanders-Ocasio-Cortez bill included provisions addressing water consumption alongside energy demand, and environmental advocates said the water issue deserved far more attention than it had received in previous congressional debates about AI infrastructure.
+Sanders told reporters that a moratorium would "give us time" to understand the risks of AI. In a joint announcement, Ocasio-Cortez said: "We must choose humanity over profit."
 
-Energy economists offered mixed assessments of the moratorium's potential effects Thursday. Some argued that a temporary pause would have little real-world impact because most of the data centers currently in planning and permitting stages would continue to be built once the moratorium expired, simply with a two-year delay. Others suggested that a moratorium could have a more lasting effect by forcing the industry to develop more energy-efficient technologies and operational practices, potentially changing the trajectory of AI's long-term resource consumption. A third group of analysts argued that any government intervention in data center siting and construction would introduce costly regulatory uncertainty that would deter investment regardless of the specific rules ultimately adopted.
+The sponsors are drawing on local opposition that has been growing for months. Sanders' office said more than 100 communities have enacted their own moratoriums and that 12 states are considering statewide proposals. The Guardian reported that towns and counties in Missouri, Indiana, Georgia and North Carolina have passed temporary bans since August.
 
-The debate over AI infrastructure energy demands was part of a broader reckoning that the technology industry was beginning to face about the physical constraints on its ambitions. The AI boom of the mid-2020s had been built on the assumption that computing power, energy, and capital would remain readily available and cheap, an assumption that the global energy crisis was now challenging directly. Whether the industry would adapt by developing more efficient systems, by accepting regulatory constraints, or by using its enormous political influence to push back against those constraints remained one of the most consequential open questions in American technology and energy policy.
+Environmental groups have backed the idea. In December, more than 200 organizations led by Food and Water Watch asked Congress for a national pause.
+
+## The case against it
+
+Opponents say a halt would weaken the United States in its competition with China. Sen. John Fetterman, a Pennsylvania Democrat, called the proposal "China First." Interior Secretary Doug Burgum has described a moratorium as a "surrender flag," The Associated Press reported.
+
+The Data Center Coalition, an industry group, said a national halt "risks rationing access to digital services."
+
+The proposal also runs against White House policy. An AI framework released last week urged Congress to make it easier to get permits for data centers and to limit state regulation of AI.
+
+## Little chance of passing
+
+Republicans control both the House and the Senate, and most lawmakers in both parties have rejected a moratorium, according to the AP. It described the bill as unlikely to advance in either chamber. The Guardian called it highly unlikely to pass the Senate.
+
+Public opinion is more divided than Congress. In an NBC News poll this month, 57 percent of registered voters said the risks of AI outweigh its benefits, while 34 percent said the opposite. Another poll, taken in February, found that voters were especially concerned about what data centers do to utility costs and energy use.
+
+Technology companies have made voluntary pledges to protect households from higher electricity rates. Ocasio-Cortez said people were not seeing the results. "But people aren't feeling it," she said. "It's not working."
+
+Even without a realistic path to becoming law, the bill gives critics of rapid AI expansion a national proposal to rally around, and it puts other lawmakers under pressure to say what they would do instead.

@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Senate Appropriators Advance Iran War Supplemental as Casualty Toll Tops 350"
 date: 2026-04-06 12:00:00 -0500
-lastUpdated: 2026-04-06 12:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, middle-east, budget, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
 excerpt: "Senate appropriators moved the $67.4 billion Iran war supplemental out of committee Monday on a 19-9 vote, even as the U.S. service-member death toll passed 350 and lawmakers in both parties pressed for a binding vote on war authority."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 The Senate Appropriations Committee voted 19-9 Monday morning to advance the Trump administration's $67.4 billion Iran war supplemental, sending the package to the floor for a likely vote later this week even as the running U.S. service-member death toll since the war's onset climbed past 350 and reignited demands across both parties for a long-deferred reckoning over war authority.
@@ -30,8 +34,6 @@ Republican leadership remained publicly opposed to the resolution but visibly le
 The White House, for its part, has begun adjusting its message. White House Press Secretary Karoline Leavitt declined Monday to repeat the administration's earlier line that the strikes inside Iran were fully covered by existing Article II authorities and 2001 authorization for the use of military force. Instead, Leavitt said the administration was "in good-faith conversations with Congress about the appropriate vehicle for ongoing operations" and was reviewing the appropriations committee's conditions "carefully and with respect for the committee's prerogatives."
 
 Vice President JD Vance, who has emerged as the administration's principal interlocutor with skeptical Senate Republicans, spent Sunday evening in a series of phone calls with lawmakers whose support for the supplemental was wavering. A person familiar with the calls said Vance had told at least two senators that the administration would not oppose committee-level conditions on the supplemental so long as the underlying funding moved on its current timeline.
-
-Hovering over Monday's appropriations vote was an unrelated but politically entangled set of deliberations a few corridors away, where the Senate prepared for a cloture vote later in the day on the Sanders-Ocasio-Cortez artificial intelligence moratorium bill. Several senators in both parties said the coincidence of the two votes — one to fund a war, one to pause a domestic industry — had produced an atmosphere on the floor unlike anything they had seen in their tenures. "It feels like the Senate is being asked to decide what kind of country we are this week," said Sen. Brian Schatz, D-Hawaii. "Both at once."
 
 Reema Khoury, a former Senate Foreign Relations Committee aide now at the Stimson Center, said the appropriations vote and the looming war powers fight marked the first real institutional pushback of the conflict. "Up until now, Congress has reacted. This week is the first time it is acting," Khoury said. "Whether that holds depends entirely on whether the floor votes that come look like Monday's committee vote."
 

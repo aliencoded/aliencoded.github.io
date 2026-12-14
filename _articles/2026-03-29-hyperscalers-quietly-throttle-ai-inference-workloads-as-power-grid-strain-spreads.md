@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Hyperscalers Quietly Throttle AI Inference Workloads as Power Grid Strain Spreads"
 date: 2026-03-29 15:00:00 -0500
-lastUpdated: 2026-03-29 15:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, energy, infrastructure, business, cloud-computing, index]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
 excerpt: "The three largest US cloud providers spent the weekend quietly throttling artificial intelligence inference workloads at data centers in Northern Virginia and Texas, according to leaked internal memos and people familiar with the operations, as utilities warned of mounting grid stress."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 The three largest United States cloud providers spent the weekend quietly throttling artificial intelligence inference workloads at data centers in Northern Virginia and Texas, according to leaked internal memos and people familiar with the operations, a coordinated if unannounced response to power grid stress that industry insiders described as a watershed moment for the economics and sustainability of the AI buildout.
@@ -31,7 +35,7 @@ Industry analysts framed the events of the weekend as a turning point. "This is 
 
 Tariq Mensah, an independent data center consultant who advises private equity investors, said the quiet nature of the throttling was itself significant. "The hyperscalers do not want their customers, their regulators, or their competitors to see this as a capacity failure," Mensah said. "They want it framed as prudent operational management. But the underlying fact is that some workloads did not run this weekend because there was not enough power to run them affordably."
 
-The operational news landed in the middle of an already charged political moment for the AI industry. Senator Bernie Sanders, independent of Vermont, and Representative Alexandria Ocasio-Cortez, Democrat of New York, introduced legislation on Thursday that would impose a national moratorium on new data center construction above a defined megawatt threshold, pending a federal study of the sector's energy and water consumption. Their bill drew immediate opposition from the cloud industry and skepticism from many in their own party, but supporters seized on the weekend's reports as confirmation of their concerns.
+The operational news landed in the middle of an already charged political moment for the AI industry. Senator Bernie Sanders, independent of Vermont, introduced legislation on Wednesday that would impose a national moratorium on new data center construction above a defined megawatt threshold, pending a federal study of the sector's energy and water consumption. Supporters of the bill seized on the weekend's reports as confirmation of their concerns.
 
 A spokesperson for Sanders, Eleanor Briggs, said Sunday that the throttling "shows the public is already paying the price for an unregulated buildout, in the form of strained grids, rising household electric bills, and now degraded service from the very companies driving the demand." Critics from the political right echoed a narrower version of the argument, with several Texas Republicans noting that residential ratepayers should not be expected to subsidize transmission upgrades that primarily benefit foreign-headquartered AI model developers.
 

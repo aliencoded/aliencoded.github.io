@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Meta lifts 2026 capex to $115 billion as ad revenue tops estimates and Reality Labs loss widens"
 date: 2026-05-07 15:00:00 -0500
-lastUpdated: 2026-05-07 15:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, meta, earnings, ai, advertising, index]
 image: https://images.unsplash.com/photo-1691435828932-911a7801adfb?q=80&w=1600&auto=format&fit=crop
-excerpt: "Meta Platforms raised its full-year capital spending guide by another $9 billion on Wednesday evening, betting that the federal moratorium's failure and a recovering ad market give it cover to keep building AI infrastructure at a record pace."
+excerpt: "Meta Platforms raised its full-year capital spending guide by another $9 billion on Wednesday evening, betting that a recovering ad market gives it cover to keep building AI infrastructure at a record pace."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Meta Platforms Inc. on Wednesday raised its 2026 capital spending forecast for the second time this year, telling investors it now expects to spend between $112 billion and $115 billion on data centers, networking and AI silicon, as first-quarter advertising revenue blew past Wall Street estimates and the company's Reality Labs division posted its widest quarterly loss on record.
@@ -17,9 +21,9 @@ Shares of Meta jumped 7.4% in extended trading Wednesday evening and held a gain
 
 The capex revision was the headline number for analysts. Meta entered 2026 telling investors to expect roughly $98 billion in capital spending; it lifted that range to $103 billion to $106 billion on its January call and has now taken the midpoint another $8.5 billion higher. Chief Executive Mark Zuckerberg, on the call, framed the increase as a direct response to what he called "compute scarcity that we now expect to persist through at least the end of next year."
 
-"We are choosing to lean in here," Zuckerberg told analysts. "The political question that hung over the industry for most of the spring is settled, the infrastructure we are building is producing real revenue gains in our ads business today, and the cost of being a year behind on training capacity is much higher than the cost of being a year ahead."
+"We are choosing to lean in here," Zuckerberg told analysts. "The infrastructure we are building is producing real revenue gains in our ads business today, and the cost of being a year behind on training capacity is much higher than the cost of being a year ahead."
 
-The guidance increase reignited a debate that has run through every megacap earnings call this cycle: whether the hyperscalers, freed from the threat of the Sanders-Ocasio-Cortez moratorium that died in the House Ways and Means Committee on April 22, are now overbuilding into a downturn that has not yet arrived. Combined 2026 capex guidance from Microsoft, Alphabet, Amazon and Meta now stands at roughly $362 billion, according to Visible Alpha — up from the $345 billion figure analysts were carrying just over a week ago, and more than double what the same four companies spent in 2024.
+The guidance increase reignited a debate that has run through every megacap earnings call this cycle: whether the hyperscalers are now overbuilding into a downturn that has not yet arrived. Combined 2026 capex guidance from Microsoft, Alphabet, Amazon and Meta now stands at roughly $362 billion, according to Visible Alpha — up from the $345 billion figure analysts were carrying just over a week ago, and more than double what the same four companies spent in 2024.
 
 "Meta has put a number on the table that effectively dares competitors to match it," said Mark Mahaney, an internet analyst at Evercore ISI, in a note circulated to clients Thursday morning. "The market is rewarding it for now because the ads business is delivering. The question for the next several quarters is whether ad pricing holds up well enough to absorb the depreciation that all of this hardware will start dropping on the income statement in 2027 and 2028."
 

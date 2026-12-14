@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Brent slides toward $103 as traders weigh Islamabad talks against fresh strikes"
 date: 2026-04-08 09:15:00 -0500
-lastUpdated: 2026-04-08 09:15:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
 excerpt: "Crude eased for a third straight session as Pakistan-hosted diplomacy gained traction, but a Houthi missile salvo and overnight strikes on Iranian gas infrastructure kept the rally in equities tentative."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Oil prices fell for a third consecutive session on Tuesday as traders bet that diplomatic momentum out of Islamabad would, eventually, deliver a halt to the five-week air war between Iran and Israel — even as fresh Houthi salvos and overnight Israeli strikes on Iranian gas infrastructure underscored how far the parties remained from an agreement.
@@ -26,10 +30,6 @@ Traders said the asymmetry of news flow — diplomatic gains by day, kinetic exc
 "You cannot model this with a single number," said John Reilly, a senior energy analyst at Citi in New York. "We are running scenario weights — a 45% probability of a ceasefire announcement by month-end, a 35% probability of prolonged low-intensity conflict, and a 20% probability of an escalation event that closes Hormuz for a meaningful period. The strip is consistent with that distribution."
 
 Shipping markets reflected the same uncertainty. The Baltic Dirty Tanker Index, which tracks crude shipping rates, eased 4% on Tuesday but remained 38% above its February average. War-risk insurance premiums for hulls transiting the Strait of Hormuz held near 0.9% of vessel value, down from a 1.2% peak last week but still roughly nine times pre-war levels. Maersk and CMA CGM said they would maintain rerouted Red Sea schedules around the Cape of Good Hope until at least May 1.
-
-In Washington, the Senate's narrow passage on Monday evening of the Sanders-Ocasio-Cortez bill imposing a moratorium on new hyperscale AI training runs added a second strand of volatility for tech-heavy benchmarks. The 52-48 vote — with three Republicans and two independents joining 47 Democrats — sent shares of Nvidia, Microsoft and Alphabet lower in pre-market trading before they recouped most losses by the open. The bill now moves to the House Ways and Means Committee, where its prospects are widely seen as uncertain.
-
-"The Senate vote is a sentiment headwind, not a fundamentals event yet," said Layla Hassan, a strategist at TS Lombard in London. "The capex cycle for the hyperscalers is already committed through 2027. What investors are pricing is the option value of an outright build pause, and right now they are giving it a low probability."
 
 European natural gas prices, which had spiked above 65 euros per megawatt-hour in late March on fears of a wider conflict, traded at 41 euros on the Dutch TTF benchmark Tuesday — still elevated, but back within the band that prevailed before the war. Norwegian flows were running at full capacity, and EU storage stood at 38% of capacity, slightly above the five-year seasonal average. Energy ministers from Germany, France and Italy are scheduled to meet in Brussels on Wednesday to review contingency plans for the summer injection season.
 

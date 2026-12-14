@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Brent Slips Below $90 as Earnings Power Broad Rally"
 date: 2026-05-07 09:15:00 -0500
-lastUpdated: 2026-05-07 09:15:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
 excerpt: "Brent crude closed below $90 a barrel for the first time since February as steady ceasefire compliance and strong first-quarter earnings drove the S&P 500 within a percentage point of erasing its wartime losses."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 Brent crude settled below $90 a barrel on Wednesday for the first time since late February, capping a five-week slide that has tracked the Iran-Israel ceasefire and a wave of robust corporate earnings that pushed Wall Street within striking distance of erasing all of its wartime losses.
@@ -23,7 +27,7 @@ The decline in crude has reflected both the steadier security picture in the Gul
 
 Wednesday's earnings docket added to the optimism. Walt Disney Co. beat on both revenue and adjusted earnings per share, reporting subscriber gains in its streaming bundle and stronger parks attendance than analysts had expected. Shares rose 4.2 percent in regular trading. Uber Technologies posted a record quarterly bookings figure and lifted its full-year guidance, sending the stock up 6.7 percent. Shopify and Anheuser-Busch InBev also topped consensus.
 
-After Tuesday's bell, Advanced Micro Devices reported data-center revenue up 71 percent from a year earlier and raised its second-quarter outlook, the latest sign that the post-moratorium AI buildout has not slowed. The company's shares jumped 8 percent in extended trading and helped lift semiconductor peers Wednesday. The Philadelphia Semiconductor Index gained 2.4 percent. The April 22 defeat of the federal AI-moratorium bill in the House Ways and Means Committee removed an overhang that had weighed on chip and hyperscaler shares through much of the spring, even as similar bills advance in Albany and Sacramento.
+After Tuesday's bell, Advanced Micro Devices reported data-center revenue up 71 percent from a year earlier and raised its second-quarter outlook, the latest sign that the AI buildout has not slowed. The company's shares jumped 8 percent in extended trading and helped lift semiconductor peers Wednesday. The Philadelphia Semiconductor Index gained 2.4 percent.
 
 Treasury yields drifted lower as traders pulled forward bets on Federal Reserve rate cuts. The two-year yield ended at 3.81 percent, down four basis points; the 10-year fell to 4.07 percent. Futures markets are now pricing roughly 60 percent odds of a quarter-point cut at the Fed's July meeting, up from 38 percent a week ago, according to CME FedWatch data.
 

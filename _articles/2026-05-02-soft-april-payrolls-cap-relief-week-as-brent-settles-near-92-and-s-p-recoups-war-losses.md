@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Soft April payrolls cap relief week as Brent settles near $92 and S&P recoups war losses"
 date: 2026-05-02 09:00:00 -0500
-lastUpdated: 2026-05-02 09:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, jobs, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
 excerpt: "A cooler-than-expected April jobs report, three blockbuster tech prints and a Brent benchmark drifting toward $92 left global investors closing the first post-ceasefire month with the S&P 500 back above its February highs."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 A softer-than-expected U.S. jobs report on Friday rounded out a week in which equities recouped the last of their March losses, Brent crude settled near $92 a barrel and traders began openly debating whether the Federal Reserve would cut rates in June rather than wait until July, leaving Wall Street to close the first full month after the Iran ceasefire with a clear shift in tone.
@@ -27,7 +31,7 @@ The proximate driver remained supply. The International Energy Agency, in a mont
 
 The week's central event for equities was the megacap earnings cluster. Microsoft on Tuesday posted Azure revenue growth of 32 percent year over year, raised its fiscal 2026 capital expenditure guidance by $14 billion to $122 billion, and saw its shares finish the week up 3.4 percent. Apple delivered a beat on services revenue Wednesday despite a 6 percent drop in greater China iPhone unit sales, and added 2.2 percent on the week. Nvidia, reporting Thursday after the bell, guided current-quarter revenue to $48 billion at the midpoint, roughly $4 billion above consensus, and disclosed that its data center order backlog had grown to $187 billion. The stock closed Friday at $1,142, an all-time high.
 
-"The hyperscaler capex cycle just got a green light from every direction at once," said Stacy Rasgon, a senior semiconductor analyst at Bernstein, on a Friday morning client call. "The federal AI moratorium is dead, the state bills are not going to move before next year's legislative sessions, and the cloud quarter numbers are validating the spend. Whatever skeptics were left in the fund manager survey are now capitulating."
+"The hyperscaler capex cycle just got a green light from every direction at once," said Stacy Rasgon, a senior semiconductor analyst at Bernstein, on a Friday morning client call. "The state bills are not going to move before next year's legislative sessions, and the cloud quarter numbers are validating the spend. Whatever skeptics were left in the fund manager survey are now capitulating."
 
 Of the 312 S&P 500 companies that have reported through Friday, 78 percent have beaten consensus earnings estimates, according to FactSet, and the blended first-quarter earnings growth rate now stands at 8.1 percent, up from the 5.4 percent projected at the end of March. Energy and materials remain the only two sectors with negative blended growth.
 

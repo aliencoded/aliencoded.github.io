@@ -2,11 +2,15 @@
 layout: post-layout
 title: "Hyperscaler signs landmark 12-gigawatt nuclear deal as AI buildout races the grid"
 date: 2026-05-10 15:00:00 -0500
-lastUpdated: 2026-05-10 15:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, energy, nuclear, data-centers, index]
 image: https://images.unsplash.com/photo-1680992044138-ce4864c2b962?q=80&w=1600&auto=format&fit=crop
 excerpt: "A 12-gigawatt nuclear supply pact between one of the largest U.S. cloud providers and a consortium of utilities and small-modular reactor developers has reset expectations for how the AI build-out will be powered, energy executives and analysts said over the weekend."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 A 12-gigawatt, twenty-year nuclear power purchase agreement signed late Friday between one of the country's largest cloud providers and a consortium led by Constellation Energy and the small-modular reactor developer X-energy has reset expectations for how the artificial intelligence build-out will be powered, with energy executives, grid operators and Wall Street analysts spending the weekend recasting models that had assumed natural gas would carry most of the new load.
@@ -19,7 +23,7 @@ The structure, which guarantees a long-dated revenue stream to the consortium an
 
 The buyer, identified by four people familiar with the negotiations but which declined to be named publicly until the deal's terms are filed with state regulators in the coming week, has guided to roughly $58 billion in 2026 capital expenditure, the majority directed at AI training infrastructure. The 12 gigawatts contracted on Friday is sufficient, on an annual basis, to power approximately ten of the company's largest planned training campuses, according to grid-load filings reviewed by analysts at the consultancy Rhodium Power.
 
-The agreement lands in a markedly different political climate than even six weeks ago. The collapse of the Sanders-Ocasio-Cortez federal training moratorium in the House Ways and Means Committee on April 22 lifted the most acute regulatory overhang from new construction. But state-level moratorium bills in California, New York and Washington — and a parallel disclosure measure unveiled in the Senate on Wednesday by a bipartisan group led by Sens. Maggie Hennessey, D-Colo., and Travis Beaumont, R-Ohio — have kept pressure on hyperscalers to demonstrate that the build-out will not strain household electricity bills or push grid operators into a fresh round of gas-fired procurement.
+The agreement lands as state-level moratorium bills in California, New York and Washington — and a parallel disclosure measure unveiled in the Senate on Wednesday by a bipartisan group led by Sens. Maggie Hennessey, D-Colo., and Travis Beaumont, R-Ohio — keep pressure on hyperscalers to demonstrate that the build-out will not strain household electricity bills or push grid operators into a fresh round of gas-fired procurement.
 
 "The moratorium fight made clear that the political license to build was conditioned on a credible answer to the grid question," said Davis Okonkwo, a senior fellow at the Energy Futures Initiative. "Nuclear is a credible answer. It is not the only one, and it is not a fast one, but a 12-gigawatt signature gets you out of the worst version of the conversation."
 

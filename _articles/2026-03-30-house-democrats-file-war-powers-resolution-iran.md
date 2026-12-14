@@ -2,11 +2,15 @@
 layout: post-layout
 title: "House Democrats File War Powers Resolution as Iran Casualty Count Tops 300"
 date: 2026-03-30 12:00:00 -0500
-lastUpdated: 2026-03-30 12:00:00 -0500
+lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, middle-east, index]
 image: https://images.unsplash.com/photo-1649457741403-afc8160a1280?q=80&w=1600&auto=format&fit=crop
 excerpt: "A bloc of House Democrats introduced a privileged war powers resolution Monday demanding a vote within 15 calendar days to end U.S. combat operations against Iran, citing more than 300 American service members wounded since the war's onset."
+correction:
+  date: 2026-12-14
+  was: "The article referred to congressional action on an AI data center moratorium bill as if it had taken place or been scheduled."
+  now: "No hearing, committee vote or floor vote on that bill is recorded. Those references have been removed."
 ---
 
 A coalition of more than 40 House Democrats introduced a privileged war powers resolution on Monday morning demanding a floor vote within 15 calendar days to terminate U.S. combat operations against Iran, intensifying the most direct legislative challenge to the Trump administration since strikes began in early March.
@@ -33,7 +37,7 @@ War powers resolutions have rarely succeeded in binding presidential conduct. Ve
 
 "The point of these resolutions is often not the law, it's the record," said Daniel Reinhart, a professor of national security law at Georgetown. "Forcing members to vote, on the record, on an active war is one of the few tools Congress has retained. Whether it survives a veto is almost beside the point."
 
-The introduction comes one day after Sunday political talk shows were dominated by debate over the conflict's trajectory, with several centrist Democratic senators expressing public unease about an open-ended deployment, and as a separate piece of legislation — the Sanders-Ocasio-Cortez AI data-center moratorium bill introduced last Thursday — moves toward its first Senate hearing later this week. Aides to both Senator Bernard Sanders and Representative Alexandria Ocasio-Cortez said they would back the House war powers resolution.
+The introduction comes one day after Sunday political talk shows were dominated by debate over the conflict's trajectory, with several centrist Democratic senators expressing public unease about an open-ended deployment. Aides to both Senator Bernard Sanders and Representative Alexandria Ocasio-Cortez said they would back the House war powers resolution.
 
 Republican leadership has not yet decided whether to allow the privileged motion to proceed to a floor vote or attempt a procedural workaround, two GOP aides said. A senior House Republican strategist, granted anonymity to discuss caucus deliberations, said the leadership team was "war-gaming" whether forcing a vote now — and risking a handful of defections — was preferable to a longer, more public fight closer to the midterm cycle.
 
