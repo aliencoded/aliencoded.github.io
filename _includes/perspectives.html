@@ -1,0 +1,74 @@
+{%- comment -%}
+  "How it's covered" block on article pages. Three states:
+    1. perspectives with left/right text → side-by-side framing + coverage meter
+    2. perspectives.applicable: false    → says why a left/right view doesn't apply
+    3. no perspectives (older articles)  → says it was never assessed
+  Rules for writing these fields: EDITORIAL_STYLE.md
+{%- endcomment -%}
+{%- assign p = page.perspectives -%}
+<section class="perspectives" aria-labelledby="perspectives-heading">
+  <h2 id="perspectives-heading">How left and right are covering this</h2>
+
+  {% if p and p.applicable != false %}
+    {% if page.meter %}
+      <p><span class="meter__label">{{ page.meter.label }}.</span>
+        Outlets in our 15-outlet panel found covering this story:</p>
+      {% assign sides = "left,center,right" | split: "," %}
+      {% for side in sides %}
+        {% assign m = page.meter[side] %}
+        <div class="meter__row meter__row--{{ side }}">
+          <span>{{ side | capitalize }}</span>
+          <span class="meter__cells" aria-hidden="true">
+            {% for on in m.cells %}<span class="meter__cell{% if on %} is-on{% endif %}"></span>{% endfor %}
+          </span>
+          <span>{{ m.found }}<span aria-hidden="true">/</span><span class="visually-hidden"> of </span>{{ m.total }}</span>
+        </div>
+      {% endfor %}
+    {% endif %}
+
+    {% if page.coverage_unchecked %}<p><strong>No coverage count.</strong> {{ page.coverage_unchecked }}</p>{% endif %}
+
+    <div class="perspectives__views">
+      <div class="perspectives__view perspectives__view--left">
+        <h3>Left-leaning coverage</h3>
+        <p>{{ p.left | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+      </div>
+      <div class="perspectives__view perspectives__view--right">
+        <h3>Right-leaning coverage</h3>
+        <p>{{ p.right | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+      </div>
+    </div>
+
+    {% if p.common_ground %}<p><strong>Where they agree:</strong> {{ p.common_ground }}</p>{% endif %}
+
+    {% if page.meter.links.size > 0 %}
+    <details>
+      <summary>See the coverage we found</summary>
+      <ul class="meter-links">
+        {% for c in page.meter.links %}
+          <li>{{ c.name }} ({{ c.panel }}): <a href="{{ c.url }}" target="_blank" rel="noopener noreferrer">{{ c.title | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </details>
+    {% endif %}
+  {% elsif p %}
+    <p><strong>Not applicable.</strong> {{ p.reason }}</p>
+  {% elsif page.categories contains "satire" %}
+    <p><strong>Not applicable.</strong> This is satire, so there is no news coverage to compare.</p>
+  {% else %}
+    <p><strong>Not assessed.</strong> This article was published before we began comparing coverage, and it does not list its sources.</p>
+  {% endif %}
+
+  <p class="perspectives__note"><a href="{{ '/pages/coverage-method/' | relative_url }}">How we measure coverage</a> · <a href="{{ '/pages/media-bias/' | relative_url }}">What left and right mean here</a></p>
+</section>
+
+{% if page.sources.size > 0 %}
+<section class="perspectives" aria-labelledby="sources-heading">
+  <h2 id="sources-heading">Sources</h2>
+  <ul class="meter-links">
+    {% for s in page.sources %}
+      <li><a href="{{ s.url }}" target="_blank" rel="noopener noreferrer">{{ s.title | escape }}</a> ({{ s.name | escape }})</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

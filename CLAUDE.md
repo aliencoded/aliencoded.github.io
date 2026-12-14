@@ -47,11 +47,8 @@ All four have `output: true`. Note `site.posts` is unused — `_posts/` and `_dr
 
 - **Section pages** (`_pages/global.markdown`, `tech.markdown`, `business.markdown`, etc.) use `layout: page-card-grid-layout`, declare a `content-category`, and live at `/pages/<name>/`.
 - The **home page** is `/index.markdown` at the repo root, also using `page-card-grid-layout` with `content-category: index`. There is a near-duplicate at `_pages/index.markdown` — this one is effectively dead (it'd resolve to `/pages/meta-currents/`). Treat the root file as the source of truth and leave the duplicate alone unless cleaning up.
-- **Nav** is split into two rows in the header by front-matter `navGroup`. Both are in `_includes/header.html`:
-  - Row 1 (primary, full size): `navGroup: section` pages — Global, US, Business, Geopolitics, Tech, Satire, People. Right-aligned, alongside the logo on the left.
-  - Row 2 (muted, smaller): `navGroup: utility` pages — All Articles, YouTube, Sponsors, About. Right-aligned, separated by a hairline rule above (`$mc-rule`). Renders inside `.site-header__utility`.
-  - Both lists filter on `nav: true` and sort by `pageOrder`. The default minima `header_pages` loop is removed — don't re-add it.
-  - To add a nav item: set `nav: true`, a `pageOrder` integer, and `navGroup: section` (top row) or `navGroup: utility` (second row).
+- **Nav** is a row of dropdown menus (News, Topics, Videos, Media Bias, About) defined in `_data/nav.yml`. The header and footer both render from that file, so add or reorder items there. `videos: true` on a group appends the 5 newest `_videos/` as YouTube links. Behavior is in `assets/js/nav-menu.js`, styles in `_sass/meta-currents/_nav.scss`.
+- `navGroup: section` in page front matter no longer drives the menu, but **keep it**: `post-tags.html` and `tag_pages.rb` use it to tell sections from topic tags.
 
 ### How section pages filter content
 
@@ -80,7 +77,7 @@ There's also inconsistent casing/punctuation in the corpus (`Asia` vs `asia`, `M
 
 | Layout | Used by | What it does |
 |---|---|---|
-| `default` | wraps everything | Header (two-row: logo + section nav, then utility row with clock + utility nav), footer; loads `assets/js/clock.js` and `assets/js/load-more.js` |
+| `default` | wraps everything | Header (logo + dropdown menus, then utility row with clock, search and theme toggle), footer; loads `assets/js/clock.js` and `assets/js/load-more.js` |
 | `home` | root `index.markdown` | Hero card on top (featured or newest article) + paged grid of the rest |
 | `page-card-grid-layout` | section pages | Card grid filtered by `content-category`, wrapped in load-more |
 | `people-card-grid-layout` | people page | Card grid over `site.people`, sorted by date desc |
@@ -90,6 +87,23 @@ There's also inconsistent casing/punctuation in the corpus (`Asia` vs `asia`, `M
 | `video-list` | `_pages/youtube.md` | Grid of all videos with YouTube thumbnails |
 | `video` | individual videos | YouTube embed + description + tags |
 | `home-layout` | nothing | Old minima-style home — dead, do not use |
+
+### Left/right coverage and media bias
+
+Rules for writing articles are in `EDITORIAL_STYLE.md`. **Read it before writing or editing any article.**
+
+- `_data/outlets.yml`: every outlet, its lean, its social links, and the 15-outlet `panel` (5 left, 5 center, 5 right). `_data/leans.yml` defines the five labels.
+- Article front matter: `perspectives` (left/right/common_ground, or `applicable: false` + `reason`), `coverage` (panel outlets that ran the story), `sources`.
+- `_plugins/coverage_meter.rb` turns `coverage` into `page.meter`. `_includes/perspectives.html` renders it on articles, and `article-card.html` shows the label. Articles with no `perspectives` show "Not assessed".
+- Pages: `/pages/media-bias/` (chart), `/pages/outlets/` (search, `assets/js/outlets.js`), `/pages/coverage-method/` (how the meter works).
+
+### Corrections
+
+`correction:` (date, was, now) in article front matter shows a notice on the article and adds it to the log on `/pages/corrections/`. `old_urls:` on a renamed article creates redirects (`_plugins/old_urls.rb`).
+
+### Backfilling missing days
+
+`/backfill` writes articles from real reporting. `_scripts/backfill.py` finds gaps, fetches each day's events from Wikipedia's Current Events portal into `_backfill/` (gitignored), checks panel coverage with GDELT, and validates drafts. `_scripts/backfill_brief.md` is retired because it told agents to invent news.
 
 ### Hero card
 
@@ -105,7 +119,7 @@ Card images darken on hover via `filter: brightness(0.75)` with a 0.25s ease tra
 
 ### Load-more pattern
 
-Card grids on `home` and `page-card-grid-layout` are wrapped in `.cards-with-loadmore`, which contains a `.cards-container[data-page-size="N"]` plus a `.load-more-btn`. `assets/js/load-more.js` (loaded by `default.html` with `defer`) hides cards past the page size with a `.card--hidden` class, and reveals the next batch on button click. No plugin required — pure client-side, all cards still in the rendered HTML so SEO/links are preserved. Default page size is 10 (9 on home, since the hero counts as one).
+Card grids on `home` and `page-card-grid-layout` are wrapped in `.cards-with-loadmore`, which contains a `.cards-container[data-page-size="N"]` plus a `.load-more-btn`. `assets/js/load-more.js` (loaded by `default.html` with `defer`) hides cards past the page size with a `.card--hidden` class, and reveals the next batch on button click. No plugin required — pure client-side, all cards still in the rendered HTML so SEO/links are preserved. Page size is 12, rounded up to fill the last row at the current column count.
 
 ### Reading progress bar
 
@@ -147,7 +161,7 @@ Adaptive client-side search.
 - `_base.scss` / `_layout.scss` / `_syntax-highlighting.scss` — inherited from minima, renamed namespace.
 - Custom additions: `_cards-custom.scss`, `_search.scss`, `_site-logo.scss`, `_sponsors.scss`, `_people-timeline.scss`, `_youtube.scss`.
 
-`$content-width: 800px` constrains `.wrapper`, which wraps both the article reading column and the home/section grids — so the home grid is also capped at 800px. Decoupling the grid wrapper from the article wrapper is a known improvement.
+`$content-width: 800px` constrains `.wrapper`. Layouts or pages with `wide: true` in front matter get `.wrapper--wide` (`$wide-width: 1720px`), as do the header and footer. Wide card grids use 3 columns from 900px, 4 from 1200px and 5 from 1600px. Every second column is lowered by `$card-stagger`, set per column count so cards never overlap.
 
 ### Logo & branding
 
@@ -166,6 +180,6 @@ An attempt to trace the icon into inline SVG was abandoned — the wave geometry
 
 - **`future: true`** in `_config.yml` — articles with future dates are published immediately, not held back. (Most articles in the repo are dated 2026.)
 - **Editing an article's title:** rerun `_scripts/rename-articles.py` so the filename slug stays in sync with the title.
-- **Adding a new section:** create `_pages/<name>.markdown` with `layout: page-card-grid-layout`, `permalink: /pages/<name>/`, `nav: true`, `navGroup: section`, `pageOrder: <n>`, `content-category: <name>`. Then add `<name>` to the `categories` of every article that belongs there.
+- **Adding a new section:** create `_pages/<name>.markdown` with `layout: page-card-grid-layout`, `permalink: /pages/<name>/`, `navGroup: section`, `content-category: <name>`, and add it to `_data/nav.yml`. Then add `<name>` to the `categories` of every article that belongs there.
 - **`_pages/index.markdown` is a dead duplicate** of root `index.markdown` — kept on disk with `nav: false` so it doesn't appear in the nav. Safe to delete entirely.
 - **Categories are case-sensitive** in Liquid's `contains` filter. Mixed-case categories like `Asia` won't match a section filter looking for `asia`.

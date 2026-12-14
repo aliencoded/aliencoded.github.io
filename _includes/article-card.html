@@ -9,6 +9,7 @@
         <p>{{ post.excerpt }}</p>
       {% endif %}
       <div class="card-meta">
+        {% if post.meter %}<span class="card-lean">{{ post.meter.label }}</span>{% endif %}
         <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
         {%- assign words = post.content | number_of_words -%}
         {%- assign minutes = words | divided_by: 200 | ceil -%}

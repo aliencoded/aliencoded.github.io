@@ -1,0 +1,84 @@
+/* Lean colours, the article "How it's covered" block, and the coverage meter */
+
+:root {
+  --lean-left: #1f5fa8;
+  --lean-lean-left: #4a7fb5;
+  --lean-center: #64707d;
+  --lean-lean-right: #b8605a;
+  --lean-right: #a8322b;
+  --panel-bg: #f4f6f9;
+  --panel-rule: #e3e8ef;
+  --panel-text: #1a2c4a;
+  --panel-muted: #5b6978;
+}
+
+[data-theme="dark"] {
+  --panel-bg: #151e2b;
+  --panel-rule: rgba(255, 255, 255, 0.12);
+  --panel-text: #e8eef5;
+  --panel-muted: rgba(232, 238, 245, 0.7);
+}
+
+.perspectives {
+  margin: $spacing-unit 0;
+  padding: 20px;
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-rule);
+  border-radius: 6px;
+  color: var(--panel-text);
+
+  h2 { font-size: 1.25rem; font-weight: 700; margin: 0 0 12px; color: inherit; }
+  h3 { font-size: 0.95rem; font-weight: 700; margin: 0 0 6px; color: inherit; }
+  p { font-size: 0.95rem; margin: 0 0 10px; }
+  a { color: inherit; text-decoration: underline; }
+}
+
+.perspectives__views {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 18px 0;
+}
+
+.perspectives__view { border-top: 4px solid var(--lean-center); padding-top: 10px; }
+.perspectives__view--left { border-color: var(--lean-left); }
+.perspectives__view--right { border-color: var(--lean-right); }
+
+.perspectives__note { color: var(--panel-muted); font-size: 0.85rem !important; }
+
+.meter__label { font-weight: 700; }
+
+.meter__row {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr 3rem;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  margin: 6px 0;
+}
+
+.meter__cells { display: flex; gap: 4px; }
+
+.meter__cell {
+  flex: 1;
+  height: 12px;
+  border-radius: 2px;
+  border: 1px solid currentColor;
+  opacity: 0.4;
+
+  &.is-on { background: currentColor; opacity: 1; }
+}
+
+.meter__row--left .meter__cells { color: var(--lean-left); }
+.meter__row--center .meter__cells { color: var(--lean-center); }
+.meter__row--right .meter__cells { color: var(--lean-right); }
+
+.meter-links { margin: 0; padding-left: 1.2em; font-size: 0.9rem; }
+
+.card-meta { flex-wrap: wrap; }
+
+.card-lean {
+  flex: 1 0 100%;
+  font-weight: 600;
+  text-align: left;
+}

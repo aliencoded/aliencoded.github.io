@@ -1,0 +1,98 @@
+/* Header dropdown menus (markup: _includes/header.html, items: _data/nav.yml) */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.nav-group { position: relative; }
+
+.nav-group__toggle {
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  padding: 6px 8px;
+  font: inherit;
+  font-weight: 600;
+  color: $text-color;
+  white-space: nowrap;
+  cursor: pointer;
+
+  &:focus-visible { outline: 2px solid $mc-accent-light; outline-offset: 2px; }
+}
+
+.nav-group__caret { font-size: 0.75em; color: $mc-slate; }
+
+.nav-group__menu {
+  display: none;
+  list-style: none;
+  margin: 0;
+  padding: 6px 0;
+  min-width: 200px;
+  background: $mc-bg;
+
+  a {
+    display: block;
+    padding: 8px 16px;
+    color: $text-color;
+    font-size: 0.95rem;
+    text-decoration: none;
+
+    &:hover, &:focus-visible { background: $mc-bg-alt; color: $mc-accent; }
+    &[aria-current="page"] { font-weight: 700; }
+  }
+}
+
+.nav-group.is-open .nav-group__menu { display: block; }
+
+@media screen and (min-width: 601px) {
+  .nav-group__menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 200;
+    border: 1px solid $mc-rule;
+    border-radius: 4px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-group:last-child .nav-group__menu,
+  .nav-group:nth-last-child(2) .nav-group__menu { left: auto; right: 0; }
+
+  .nav-group.is-open .nav-group__toggle { border-bottom-color: $mc-accent; }
+
+  @media (hover: hover) {
+    .nav-group:hover .nav-group__menu { display: block; }
+    .nav-group:hover .nav-group__toggle { border-bottom-color: $mc-accent; }
+  }
+}
+
+@include media-query($on-palm) {
+  .site-nav { display: block; }
+  .site-nav .trigger { min-width: 230px; text-align: left; }
+  .nav-group { border-top: 1px solid $mc-rule; }
+  .nav-group__toggle {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 12px 16px;
+  }
+  .nav-group__menu { padding: 0 0 8px 12px; }
+}
+
+[data-theme="dark"] {
+  .site-nav { background-color: #0e141c; }
+  .nav-group { border-color: rgba(255, 255, 255, 0.1); }
+  .nav-group__toggle { color: rgba(232, 238, 245, 0.9); }
+  .nav-group__menu {
+    background: #1a2332;
+    border-color: rgba(255, 255, 255, 0.1);
+
+    a { color: rgba(232, 238, 245, 0.9); }
+    a:hover, a:focus-visible { background: rgba(255, 255, 255, 0.06); color: #fff; }
+  }
+}

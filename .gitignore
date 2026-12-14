@@ -9,3 +9,6 @@ vendor/
 .image_audit_cache.json
 image_audit_report.html
 
+
+# Raw event data from _scripts/backfill.py
+_backfill/

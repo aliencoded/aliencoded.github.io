@@ -4,6 +4,8 @@ description: One-shot generate 10 Meta Currents articles dated today, distribute
 
 Generate **10 new articles** for Meta Currents in one pass, all dated today. Do not ask the user for topics — pick them yourself. Do not stop partway. Do not commit or push.
 
+**Read `EDITORIAL_STYLE.md` first.** It sets the rules for sourcing, left and right coverage, and front matter, and overrides anything below that conflicts with it.
+
 Optional steering from the user (themes, regions to emphasize, sections to skip): `$ARGUMENTS`
 
 ## Distribution across the 10
@@ -54,6 +56,9 @@ author: [MetaCurrents Staff]
 categories: [articles, <section>, index, <topic-tag>, <topic-tag>]
 image: <Unsplash URL — see below>
 excerpt: "<One sentence, ~25 words. Double-quoted.>"
+perspectives: <see EDITORIAL_STYLE.md section 3>
+coverage: <see EDITORIAL_STYLE.md section 4; omit when perspectives do not apply>
+sources: <see EDITORIAL_STYLE.md section 1>
 ---
 ```
 
@@ -65,15 +70,15 @@ excerpt: "<One sentence, ~25 words. Double-quoted.>"
 
 ### Body
 
-- News articles: 4–8 paragraphs, ~600–1200 words, neutral wire-service tone.
+- News articles: 500–1,000 words, neutral wire-service tone.
 - Satire piece: 5–10 short paragraphs, ~400–700 words, absurdist deadpan.
 - Plain markdown paragraphs, blank lines between them. No `<p>` wrappers.
-- No invented quotes attributed to real named people. Use unnamed officials/analysts/spokespeople, or clearly fictional names for satire.
+- No invented quotes, people or sources of any kind. Clearly fictional names are allowed in satire only.
 - No body links, no inline images, no closing meta-commentary ("stay tuned", "in conclusion").
 
 ## Sourcing rule (important)
 
-You do not have live news access. Do **not** invent specific recent events with named officials, casualty counts, vote totals, ticker prices, named legislation, etc. Write at an **analytical / structural level** — trends, pressures, frameworks, shifts — the way the existing corpus does. Satire is exempt.
+Search the web for today's news and write only from reporting you have opened and read. Satire is exempt. If you cannot find and open sources for a piece, write fewer than 10 and say so.
 
 If `$ARGUMENTS` includes source material (pasted text, links), use it to ground the relevant pieces.
 
@@ -89,8 +94,9 @@ Before drafting, read one of each to calibrate voice:
 1. Read the three style anchors above.
 2. Plan all 10 titles + sections + timestamps upfront so distribution and slugs are unique. Keep this list in a TaskCreate task list.
 3. Write all 10 files. Use parallel Write calls where possible.
-4. After all 10 are written, output a single summary table to the user:
+4. Run `python3 _scripts/backfill.py validate` and fix every failure.
+5. Then output a single summary table to the user:
    - File path · section · title · one-line excerpt
-5. Do **not** commit, stage, or push. The user reviews and commits.
+6. Do **not** commit, stage, or push. The user reviews and commits.
 
 Begin.

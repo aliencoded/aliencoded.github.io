@@ -43,6 +43,7 @@ plugins:
 exclude:
   - CLAUDE.md
   - AUTHORING.md
+  - EDITORIAL_STYLE.md
   - README.md
   - LICENSE
   - LICENSE.txt

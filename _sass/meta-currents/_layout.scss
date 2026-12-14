@@ -195,7 +195,7 @@
 
 .site-footer__nav {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
   gap: 24px 32px;
   margin-bottom: $spacing-unit;
 
@@ -268,89 +268,6 @@
   @include media-query($on-palm) {
     .header-time__clock {
       display: none;
-    }
-  }
-}
-
-.site-nav-utility {
-  position: relative;
-  flex-shrink: 0;
-  margin-left: auto; // push nav to the right edge, ignoring the .wrapper :after pseudo
-
-  ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-wrap: nowrap;
-    justify-content: flex-end;
-    gap: 16px;
-  }
-
-  a {
-    color: $mc-slate;
-    font-size: $small-font-size;
-    text-decoration: none;
-    white-space: nowrap;
-    border-bottom: 1px solid transparent;
-    transition: color 0.2s ease, border-color 0.2s ease;
-
-    &:hover {
-      color: $mc-navy;
-      border-bottom-color: $mc-accent;
-    }
-  }
-
-  // The "More" toggle button is hidden in inline mode.
-  .site-nav-utility__toggle {
-    display: none;
-    background: none;
-    border: 0;
-    padding: 2px 8px;
-    color: $mc-slate;
-    font-size: $small-font-size;
-    font-family: inherit;
-    cursor: pointer;
-
-    &:hover {
-      color: $mc-navy;
-    }
-  }
-
-  // Collapsed (overflow detected): show toggle, hide inline list. List becomes a dropdown when opened.
-  &[data-collapsed="true"] {
-    ul {
-      display: none;
-    }
-
-    .site-nav-utility__toggle {
-      display: inline-block;
-    }
-
-    &[data-open="true"] ul {
-      display: flex;
-      flex-direction: column;
-      position: absolute;
-      right: 0;
-      top: calc(100% + 6px);
-      background: $mc-bg;
-      border: 1px solid $mc-rule;
-      border-radius: 4px;
-      padding: 6px 0;
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
-      min-width: 160px;
-      z-index: 200;
-      gap: 0;
-
-      li a {
-        display: block;
-        padding: 6px 16px;
-
-        &:hover {
-          background: $mc-bg-alt;
-          border-bottom-color: transparent;
-        }
-      }
     }
   }
 }
@@ -717,18 +634,6 @@
     }
   }
 
-  // Utility nav
-  .site-nav-utility a { color: rgba(232, 238, 245, 0.7); }
-  .site-nav-utility a:hover { color: #fff; border-bottom-color: $mc-accent-light; }
-  .site-nav-utility[data-collapsed="true"][data-open="true"] ul {
-    background: #1a2332;
-    border-color: rgba(255, 255, 255, 0.1);
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
-    li a:hover { background: rgba(255, 255, 255, 0.06); }
-  }
-  .site-nav-utility .site-nav-utility__toggle { color: rgba(232, 238, 245, 0.7); }
-  .site-nav-utility .site-nav-utility__toggle:hover { color: #fff; }
-
   // Search trigger
   .search-trigger {
     background: rgba(255, 255, 255, 0.04);
@@ -766,16 +671,7 @@
   .card h2 { color: #e8eef5; }
   .card p { color: rgba(232, 238, 245, 0.7); }
   .card-meta { color: rgba(232, 238, 245, 0.55); }
-  .cards-container {
-    background-image: linear-gradient(
-      to right,
-      transparent calc(50% - 1px),
-      rgba(255, 255, 255, 0.08) calc(50% - 1px),
-      rgba(255, 255, 255, 0.08) calc(50% + 1px),
-      transparent calc(50% + 1px)
-    );
-    @media (max-width: 1000px) { background-image: none; }
-  }
+  .cards-container { --grid-divider: rgba(255, 255, 255, 0.08); }
 
   // Hero
   .hero-card__title { color: #e8eef5; }

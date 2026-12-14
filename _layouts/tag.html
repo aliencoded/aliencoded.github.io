@@ -1,9 +1,10 @@
 ---
 layout: default
+wide: true
 ---
 
 {%- assign tag = page.tag -%}
-{%- assign tagged = site.articles | where_exp: "a", "a.categories contains tag" | sort: "date" | reverse -%}
+{%- assign tagged = site.articles | where_exp: "a", "a.categories contains tag" | where_exp: "a", "a.retracted != true" | sort: "date" | reverse -%}
 
 <header class="page-header">
   <h1 class="page-title">{{ page.title }}</h1>
@@ -11,12 +12,12 @@ layout: default
 </header>
 
 <div class="cards-with-loadmore">
-  <div class="cards-container" data-page-size="10">
+  <div class="cards-container" data-page-size="12">
     {% for post in tagged %}
       {% include article-card.html post=post %}
     {% endfor %}
   </div>
-  {% if tagged.size > 10 %}
+  {% if tagged.size > 12 %}
     <div class="load-more-wrapper">
       <button type="button" class="load-more-btn">Load more</button>
     </div>

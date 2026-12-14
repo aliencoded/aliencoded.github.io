@@ -15,8 +15,8 @@
   background-image: linear-gradient(
     to right,
     transparent calc(50% - 1px),
-    #ddd calc(50% - 1px),
-    #ddd calc(50% + 1px),
+    var(--grid-divider, #ddd) calc(50% - 1px),
+    var(--grid-divider, #ddd) calc(50% + 1px),
     transparent calc(50% + 1px)
   );
 
@@ -168,6 +168,58 @@
 
 .cards-container {
   padding-bottom: 100px; /* or equal to your max translateY + card height buffer */
+}
+
+
+/* ---------------------------------------------------------------------------
+   Wide pages (home, sections, tags): add columns as the screen grows.
+   Every second column sits lower. The offset goes by column, not by odd/even card,
+   so cards never overlap when the column count is odd.
+   --------------------------------------------------------------------------- */
+
+.wrapper--wide {
+  max-width: $wide-width;
+
+  @media (min-width: 900px) {
+    .cards-container {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      background-image: none;
+      padding: 0 0 100px; // room for the lowered columns
+      gap: 24px;
+    }
+
+    .card:nth-child(n) { --offset: 0px; transform: translateY(var(--offset)); }
+    .card:nth-child(n):hover { transform: translateY(calc(var(--offset) - 5px)); }
+  }
+
+  @media (min-width: 900px) and (max-width: 1199.98px) {
+    .card:nth-child(3n + 2) { --offset: #{$card-stagger}; }
+  }
+
+  @media (min-width: 1200px) and (max-width: 1599.98px) {
+    .card:nth-child(even) { --offset: #{$card-stagger}; }
+  }
+
+  @media (min-width: 1600px) {
+    .card:nth-child(5n + 2),
+    .card:nth-child(5n + 4) { --offset: #{$card-stagger}; }
+  }
+
+  @media (min-width: 900px) {
+
+    .card img { height: 170px; }
+  }
+
+  @media (min-width: 1200px) {
+    .cards-container { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+    .hero-card__image { max-height: 460px; }
+    .hero-card__link { align-items: center; }
+  }
+
+  @media (min-width: 1600px) {
+    .cards-container { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  }
 }
 
 

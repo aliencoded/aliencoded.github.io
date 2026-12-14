@@ -1,6 +1,6 @@
 # Editorial notes
 
-Quick reference for adding/editing articles. For architecture and code details see `CLAUDE.md`.
+Quick reference for adding/editing articles. Sourcing and left/right coverage rules are in `EDITORIAL_STYLE.md`. For architecture and code details see `CLAUDE.md`.
 
 ## Article location
 

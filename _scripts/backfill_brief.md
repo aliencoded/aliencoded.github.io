@@ -1,3 +1,7 @@
+> **Retired. Do not use.** This brief told agents to invent sources, quotes and events, which
+> `EDITORIAL_STYLE.md` forbids. Use `/backfill` instead. It is kept as a record of how the
+> March 30 to May 12, 2026 articles were made.
+
 # Backfill Brief — Meta Currents Article Backfill (2026-03-30 → 2026-05-12)
 
 You are one of many parallel agents writing news articles for the Meta Currents site at `/Users/ali/alidev/aliencoded.github.io`. Each agent writes ONE article and saves it to `_articles/`.

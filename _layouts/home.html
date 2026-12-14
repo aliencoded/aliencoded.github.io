@@ -1,5 +1,6 @@
 ---
 layout: default
+wide: true
 ---
 
 {%- comment -%}
@@ -8,7 +9,7 @@ layout: default
 {%- endcomment -%}
 
 {%- assign featured = site.articles | where: "featured", true | sort: "date" | reverse -%}
-{%- assign sorted = site.articles | sort: "date" | reverse -%}
+{%- assign sorted = site.articles | where_exp: "a", "a.retracted != true" | sort: "date" | reverse -%}
 {%- if featured.size > 0 -%}
   {%- assign hero = featured.first -%}
 {%- else -%}
@@ -26,12 +27,12 @@ layout: default
 {%- assign remaining = sorted | where_exp: "p", "p.url != hero.url" -%}
 
 <div class="cards-with-loadmore">
-  <div class="cards-container" data-page-size="9">
+  <div class="cards-container" data-page-size="12">
     {% for post in remaining %}
       {% include article-card.html post=post %}
     {% endfor %}
   </div>
-  {% if remaining.size > 9 %}
+  {% if remaining.size > 12 %}
     <div class="load-more-wrapper">
       <button type="button" class="load-more-btn">Load more</button>
     </div>

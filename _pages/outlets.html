@@ -1,0 +1,48 @@
+---
+layout: page-layout
+title: Find a News Source
+permalink: /pages/outlets/
+description: Search news outlets and social-first media by name, lean or type, with links to their sites, Instagram and YouTube.
+wide: true
+content-category: outlets
+---
+<p>Search by name, topic or Instagram handle. The list includes newer social-first outlets such as MeidasTouch and Zeteo. A listing is not an endorsement.</p>
+
+<form class="outlet-controls" id="outlet-form" role="search">
+  <label class="visually-hidden" for="outlet-q">Search news sources</label>
+  <input type="search" id="outlet-q" placeholder="Try Zeteo, podcast or @npr" autocomplete="off">
+  <label class="visually-hidden" for="outlet-lean">Lean</label>
+  <select id="outlet-lean">
+    <option value="">Any lean</option>
+    {% for lean in site.data.leans %}<option value="{{ lean.id }}">{{ lean.name }}</option>{% endfor %}
+  </select>
+  {% assign types = site.data.outlets | map: "type" | uniq | sort %}
+  <label class="visually-hidden" for="outlet-type">Type</label>
+  <select id="outlet-type">
+    <option value="">Any type</option>
+    {% for t in types %}<option value="{{ t }}">{{ t }}</option>{% endfor %}
+  </select>
+</form>
+<p id="outlet-count" role="status">{{ site.data.outlets.size }} sources</p>
+
+<ul class="outlet-grid">
+  {% assign outlets = site.data.outlets | sort_natural: "name" %}
+  {% for o in outlets %}
+  {% assign lean = site.data.leans | where: "id", o.lean | first %}
+  <li class="outlet" id="{{ o.id }}" style="--c: var(--lean-{{ o.lean }})" data-lean="{{ o.lean }}" data-type="{{ o.type }}"
+      data-search="{{ o.name | append: ' ' | append: o.domain | append: ' @' | append: o.instagram | append: ' ' | append: o.type | append: ' ' | append: o.note | downcase | escape }}">
+    <h2>{{ o.name | escape }}</h2>
+    <p class="outlet__meta">{{ lean.name }} · {{ o.type }}</p>
+    <p>{{ o.note | escape }}</p>
+    <div class="outlet__links">
+      <a href="https://{{ o.domain }}" target="_blank" rel="noopener noreferrer">Website</a>
+      {% if o.instagram %}<a href="https://www.instagram.com/{{ o.instagram }}/" target="_blank" rel="noopener noreferrer">Instagram @{{ o.instagram }}</a>{% endif %}
+      {% if o.youtube %}<a href="https://www.youtube.com/{{ o.youtube }}" target="_blank" rel="noopener noreferrer">YouTube</a>{% endif %}
+      {% for r in o.ratings %}<a href="{{ r.url }}" target="_blank" rel="noopener noreferrer">{{ r.label }}</a>{% endfor %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+
+<p>Lean labels are explained on the <a href="{{ '/pages/media-bias/' | relative_url }}">Media Bias Chart</a>.</p>
+<script src="{{ '/assets/js/outlets.js' | relative_url }}" defer></script>

@@ -30,6 +30,12 @@ If you spot an inaccuracy in something we've published, please get in touch thro
 
 <h2>Public corrections log</h2>
 
-<p>
-Significant corrections will be logged here once any are issued. As of this writing, no public corrections have been required.
-</p>
+{% assign corrected = site.articles | where_exp: "a", "a.correction" | sort: "date" | reverse %}
+{% if corrected.size > 0 %}
+<ul>
+{% for a in corrected %}<li><strong>{{ a.correction.date | date: "%B %-d, %Y" }}:</strong> <a href="{{ a.url | relative_url }}">{{ a.title | escape }}</a>. {{ a.correction.now }}</li>
+{% endfor %}
+</ul>
+{% else %}
+<p>No significant corrections have been issued.</p>
+{% endif %}

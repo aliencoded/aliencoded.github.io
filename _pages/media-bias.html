@@ -1,0 +1,53 @@
+---
+layout: page-layout
+title: Media Bias Chart
+permalink: /pages/media-bias/
+description: Where major news organizations sit from left to right, and what those labels mean.
+wide: true
+content-category: media-bias
+---
+<p>This chart shows where we place {{ site.data.outlets.size }} news organizations from left to right. Select a name to see why, with links to its website and social accounts.</p>
+
+<div class="bias-chart">
+  {% for lean in site.data.leans %}
+  {% assign group = site.data.outlets | where: "lean", lean.id | sort_natural: "name" %}
+  <section class="bias-chart__col" style="--c: var(--lean-{{ lean.id }})" aria-labelledby="lean-{{ lean.id }}">
+    <h2 class="bias-chart__head" id="lean-{{ lean.id }}">{{ lean.name }}</h2>
+    <ul>
+      {% for o in group %}
+      <li><a class="bias-chart__item" href="{{ '/pages/outlets/' | relative_url }}?q={{ o.name | url_encode }}">{{ o.name | escape }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>
+
+<p>Outlets are listed alphabetically. Height in a column means nothing.</p>
+
+<h2>What the labels mean</h2>
+<dl>
+  {% for lean in site.data.leans %}
+  <dt><span class="lean-dot" style="--c: var(--lean-{{ lean.id }})"></span> <strong>{{ lean.name }}</strong></dt>
+  <dd>{{ lean.meaning }}</dd>
+  {% endfor %}
+</dl>
+<p>The labels describe US politics. They fit foreign outlets less well, and they flatten real differences: a libertarian and a religious conservative can both land on the right.</p>
+
+<h2>What the labels do not mean</h2>
+<ul>
+  <li><strong>Lean is not accuracy.</strong> An outlet can lean either way and report carefully, or sit in the center and get things wrong.</li>
+  <li><strong>An outlet is not every article.</strong> A placement describes a pattern. Single stories vary, and news desks often differ from opinion pages.</li>
+  <li><strong>Placements are judgments.</strong> Reasonable people disagree about them, and so do the professional raters.</li>
+</ul>
+
+<h2>How we place outlets</h2>
+<p>These are Meta Currents' own editorial placements, not a scientific measurement. We weigh how an outlet describes itself, the views in its opinion section, which stories it emphasizes, and its choice of words. Where we have read an outside rating, the outlet's entry links to it. We have not yet run reader surveys or a formal content study.</p>
+<p>Think a placement is wrong? Tell us through any channel on the <a href="{{ '/pages/about/' | relative_url }}">About page</a>.</p>
+
+<h2>Compare with other raters</h2>
+<ul>
+  <li><a href="https://www.allsides.com/media-bias/media-bias-chart">AllSides</a> uses five categories, based on methods that include blind surveys and editorial reviews by people from across the spectrum.</li>
+  <li><a href="https://adfontesmedia.com/">Ad Fontes Media</a> scores both bias and reliability, using panels with left, center and right analysts.</li>
+  <li><a href="https://mediabiasfactcheck.com/">Media Bias/Fact Check</a> rates bias and factual reporting.</li>
+  <li><a href="https://ground.news/rating-system">Ground News</a> averages those three and shows which sides are covering a story.</li>
+</ul>

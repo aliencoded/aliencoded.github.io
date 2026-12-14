@@ -3,7 +3,7 @@ layout: null
 permalink: /search.json
 ---
 [
-{% assign sorted = site.articles | sort: "date" | reverse %}
+{% assign sorted = site.articles | where_exp: "a", "a.retracted != true" | sort: "date" | reverse %}
 {%- for a in sorted -%}
   {
     "title": {{ a.title | jsonify }},

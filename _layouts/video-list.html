@@ -6,14 +6,16 @@ layout: default
   <h1>{{ page.title | default: "All Videos" }}</h1>
 
   <div class="video-grid">
-    {% for video in site.videos %}
+    {% assign videos = site.videos | sort: "date" | reverse %}
+    {% for video in videos %}
       <div class="video-card">
         <a href="{{ video.url | relative_url }}">
           <!-- Use YouTube thumbnail instead of iframe -->
           <img src="https://img.youtube.com/vi/{{ video.video_id }}/hqdefault.jpg" alt="{{ video.title }}">
         </a>
         <h2><a href="{{ video.url | relative_url }}">{{ video.title }}</a></h2>
-        <p>{{ video.excerpt | truncate: 100 }}</p>
+        <p>{{ video.excerpt | strip_html | truncate: 100 }}</p>
+        <p><a class="video-card__youtube" href="https://www.youtube.com/watch?v={{ video.video_id }}" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
       </div>
     {% endfor %}
   </div>

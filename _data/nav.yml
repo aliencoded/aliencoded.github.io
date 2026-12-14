@@ -1,0 +1,36 @@
+# Header dropdowns and footer columns. Edit here to add or reorder menu items.
+# `videos: true` appends the newest videos from _videos/ as YouTube links.
+- title: News
+  items:
+    - { title: Global, url: /pages/global/ }
+    - { title: US, url: /pages/us/ }
+    - { title: Business, url: /pages/business/ }
+    - { title: Geopolitics, url: /pages/geopolitics/ }
+    - { title: Tech, url: /pages/tech/ }
+    - { title: Satire, url: /pages/satire/ }
+    - { title: People, url: /pages/people/ }
+    - { title: All Articles, url: /pages/articles/ }
+- title: Topics
+  items:
+    - { title: AI, url: /tags/ai/ }
+    - { title: Markets, url: /tags/markets/ }
+    - { title: Energy, url: /tags/energy/ }
+    - { title: Middle East, url: /tags/middle-east/ }
+    - { title: Congress, url: /tags/congress/ }
+    - { title: Sports, url: /tags/sports/ }
+- title: Videos
+  videos: true
+  items:
+    - { title: All Videos, url: /pages/youtube/ }
+- title: Media Bias
+  items:
+    - { title: Media Bias Chart, url: /pages/media-bias/ }
+    - { title: Find a News Source, url: /pages/outlets/ }
+    - { title: How We Measure Coverage, url: /pages/coverage-method/ }
+- title: About
+  items:
+    - { title: About Us, url: /pages/about/ }
+    - { title: Editorial Ethics, url: /pages/ethics/ }
+    - { title: Corrections, url: /pages/corrections/ }
+    - { title: Privacy, url: /pages/privacy/ }
+    - { title: Sponsors, url: /pages/sponsors/ }

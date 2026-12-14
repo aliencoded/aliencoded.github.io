@@ -33,6 +33,11 @@ $table-text-align: left !default;
 // Width of the content area
 $content-width:    800px !default;
 
+// Width of card-grid pages and the header
+$wide-width:       1720px !default;
+// How far every second column of cards is lowered
+$card-stagger:     80px !default;
+
 $on-palm:          600px !default;
 $on-laptop:        800px !default;
 

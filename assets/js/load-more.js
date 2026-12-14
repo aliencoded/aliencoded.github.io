@@ -18,11 +18,18 @@
 
     let shown = pageSize;
 
+    // Round up to whole rows so wide grids don't end with a gap.
+    function visibleCount() {
+      const cols = getComputedStyle(container).gridTemplateColumns.split(' ').length;
+      return Math.min(cards.length, Math.ceil(shown / cols) * cols);
+    }
+
     function apply() {
+      const visible = visibleCount();
       cards.forEach(function (card, i) {
-        card.classList.toggle('card--hidden', i >= shown);
+        card.classList.toggle('card--hidden', i >= visible);
       });
-      const remaining = cards.length - shown;
+      const remaining = cards.length - visible;
       if (remaining <= 0) {
         button.style.display = 'none';
       } else {
@@ -32,9 +39,10 @@
     }
 
     apply();
+    window.addEventListener('resize', apply);
 
     button.addEventListener('click', function () {
-      shown = Math.min(cards.length, shown + pageSize);
+      shown = Math.min(cards.length, visibleCount() + pageSize);
       apply();
     });
   });

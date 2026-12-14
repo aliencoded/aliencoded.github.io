@@ -16,6 +16,7 @@ layout: default
         {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
         {{ page.date | date: date_format }}
       </time>
+      {%- if page.backfilled %} <span>(added {{ page.lastUpdated | date: date_format }})</span>{% endif -%}
 
 
 
@@ -51,6 +52,14 @@ layout: default
       </p>
   </header>
 
+  {% if page.correction %}
+  <aside class="perspectives" aria-labelledby="correction-heading">
+    <h2 id="correction-heading">Correction, {{ page.correction.date | date: "%B %-d, %Y" }}</h2>
+    <p><strong>Originally published as:</strong> {{ page.correction.was }}</p>
+    <p><strong>Corrected:</strong> {{ page.correction.now }}</p>
+  </aside>
+  {% endif %}
+
   {% if page.image %}
     <div class="image-watermark">
       <img class="post-image" src="{{ page.image | relative_url }}" alt="" loading="eager">
@@ -61,6 +70,8 @@ layout: default
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}
   </div>
+
+  {% include perspectives.html %}
 
   {% include share-buttons.html %}
 
@@ -87,6 +98,7 @@ layout: default
     {% assign related = site.articles
        | where_exp: "a", "a.categories contains primary_cat"
        | where_exp: "a", "a.url != page.url"
+       | where_exp: "a", "a.retracted != true"
        | sort: "date" | reverse %}
     {% assign related = related | slice: 0, 5 %}
 

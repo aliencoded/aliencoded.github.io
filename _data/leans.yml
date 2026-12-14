@@ -1,0 +1,15 @@
+- id: left
+  name: Left
+  meaning: Story choice and framing consistently favor progressive positions, such as expanding government programs, stronger business regulation, and structural remedies for inequality.
+- id: lean-left
+  name: Lean Left
+  meaning: Mostly conventional reporting, with a moderate tilt toward liberal assumptions in story choice, word choice or the opinion pages.
+- id: center
+  name: Center
+  meaning: No consistent tilt toward either side, or left and right content in rough balance. Center does not mean more accurate, and it can still leave things out.
+- id: lean-right
+  name: Lean Right
+  meaning: Mostly conventional reporting, with a moderate tilt toward conservative or libertarian assumptions in story choice, word choice or the opinion pages.
+- id: right
+  name: Right
+  meaning: Story choice and framing consistently favor conservative positions, such as limited government, lower taxes, traditional values, and stricter immigration enforcement.

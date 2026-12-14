@@ -1,0 +1,41 @@
+---
+layout: page-layout
+title: How We Measure Coverage
+permalink: /pages/coverage-method/
+description: How Meta Currents compares left, center and right coverage of each story.
+content-category: coverage-method
+---
+<p>New articles on contested topics show how left-leaning and right-leaning outlets are covering the same story, and a meter showing who covered it at all.</p>
+
+<h2>The coverage meter</h2>
+<p>We check every story against the same 15 outlets: five on the left, five in the center and five on the right. The meter counts how many on each side covered it. Using a fixed list matters, because otherwise the result would only reflect which sources a writer picked.</p>
+{% assign sides = "left,center,right" | split: "," %}
+<ul>
+  {% for side in sides %}
+  {% assign group = site.data.outlets | where: "panel", side %}
+  <li><strong>{{ side | capitalize }}:</strong> {{ group | map: "name" | join: ", " }}</li>
+  {% endfor %}
+</ul>
+<p>The label compares the left and right counts:</p>
+<ul>
+  <li><strong>Covered evenly by left and right:</strong> the counts differ by one or less.</li>
+  <li><strong>Covered more by the left or right:</strong> they differ by two or three.</li>
+  <li><strong>Covered almost only by the left or right:</strong> they differ by four or five.</li>
+  <li><strong>Too little coverage to call:</strong> fewer than three of the 15 covered it.</li>
+</ul>
+
+<h2>What each side is saying</h2>
+<p>We read coverage from both sides and describe what each one emphasizes, linking to it. We describe outlets' coverage, not what everyone on the left or right believes. If one side has barely covered a story, we say so and do not guess at its view.</p>
+
+<h2>When we leave it out</h2>
+<p>Some stories have no meaningful left and right split, such as an earthquake or a sports final. Those articles say "Not applicable" and give the reason. Satire is always excluded. Articles published before we started this say "Not assessed".</p>
+
+<h2>Limits</h2>
+<ul>
+  <li>The meter shows attention, not truth. Even coverage does not make a claim correct.</li>
+  <li>Our search can miss stories, so a low count means we did not find coverage, not that none exists.</li>
+  <li>The panel depends on our own <a href="{{ '/pages/media-bias/' | relative_url }}">outlet placements</a>, which are judgments.</li>
+</ul>
+
+<h2>Panel changes</h2>
+<p>December 2026: first panel published.</p>
