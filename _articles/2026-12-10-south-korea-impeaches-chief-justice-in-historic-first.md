@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 backfilled: true
 author: [MetaCurrents Staff]
 categories: [articles, global, index, asia, south-korea, law, politics]
-image: https://images.unsplash.com/photo-1540908390241-82158ab62887?q=80&w=1600&auto=format&fit=crop
+image: https://images.unsplash.com/photo-1723174391648-9e73f8865a12?q=80&w=1600&auto=format&fit=crop
 excerpt: "South Korea's National Assembly voted 169 to 4 to impeach Chief Justice Jo Hee-de, the first impeachment of a chief justice in the country's history. The Constitutional Court will now decide whether to remove him."
 perspectives:
   applicable: false

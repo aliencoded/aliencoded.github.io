@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 backfilled: true
 author: [MetaCurrents Staff]
 categories: [articles, global, index, europe]
-image: https://images.unsplash.com/photo-1678532685208-54acdd41187d?q=80&w=1600&auto=format&fit=crop
+image: https://images.unsplash.com/photo-1727105538592-3074729d8abc?q=80&w=1600&auto=format&fit=crop
 excerpt: "At least 13 people are confirmed dead and more than 1,700 injured after explosions destroyed an explosives plant near Belgrade. The cause is not known."
 perspectives:
   applicable: false

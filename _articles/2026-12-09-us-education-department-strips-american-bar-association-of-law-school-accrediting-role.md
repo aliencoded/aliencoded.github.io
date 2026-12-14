@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 backfilled: true
 author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, law, education]
-image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+image: https://images.unsplash.com/photo-1767972159871-b9f5d320be2b?q=80&w=1600&auto=format&fit=crop
 excerpt: "The Education Department ended federal recognition of the ABA's law school accrediting council, citing 26 compliance failures and its slow repeal of a diversity standard. The ABA says it will appeal."
 perspectives:
   left: "We found little left-leaning coverage of this decision. [NBC News](https://www.nbcnews.com/politics/trump-administration/education-department-american-bar-association-law-school-accreditor-rcna613837) ran a Reuters report that set the move inside the Trump administration's wider pressure on the legal profession and quoted critics of the decision, including Berkeley law dean Erwin Chemerinsky, who warned of \"chaos\" in bar admissions. An [MS NOW opinion blog](https://www.ms.now/opinion/american-bar-association-accreditation-law-schools-aba-trump) (opinion, not news) called the move part of an anti-DEI campaign to reshape institutions through accreditation and predicted Democrats in Congress would scrutinize it after they take control in January. We did not find a HuffPost, CNN or Guardian report on the decision itself."

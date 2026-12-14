@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 backfilled: true
 author: [MetaCurrents Staff]
 categories: [articles, global, geopolitics, index, middle-east, israel]
-image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+image: https://images.unsplash.com/photo-1763966461585-41a652f12dd3?q=80&w=1600&auto=format&fit=crop
 excerpt: "Israel's parliament approved a minority government led by former military chief Gadi Eisenkot by 58 to 50, with 11 abstentions, removing Benjamin Netanyahu after 19 years in office in total."
 perspectives:
   left: "Left-leaning outlets put the weight on Netanyahu's record and on what will not change. [MS NOW](https://www.ms.now/news/israel-netanyahu-eisenkot-prime-minister) (news) tied his tenure to October 7 and Gaza, noted his corruption trial and his refusal to set up an inquiry into the attack, and said Eisenkot faces some of the same criticism over military service exemptions. [Common Dreams](https://www.commondreams.org/news/israel-pm-netanyahu-ousted) (a progressive outlet, news) quoted critics including Ken Roth and CAIR who said the change would be \"meaningless window dressing\" unless Israeli policy toward Palestinians shifts, and noted Eisenkot's support for the war with Iran and continued operations in Gaza and Lebanon."

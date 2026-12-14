@@ -74,3 +74,36 @@ asia:
 
 satire_military:
   - https://images.unsplash.com/photo-1579600161224-cac5a2971069?q=80&w=1600&auto=format&fit=crop
+
+places:
+  - https://images.unsplash.com/photo-1586174035695-35ab9e19215c?q=80&w=1600&auto=format&fit=crop # The Hague
+  - https://images.unsplash.com/photo-1774108662950-ffd9e1fd6a96?q=80&w=1600&auto=format&fit=crop # Palais de Justice, Paris
+  - https://images.unsplash.com/photo-1592859600972-1b0834d83747?q=80&w=1600&auto=format&fit=crop # forest track
+  - https://images.unsplash.com/photo-1577706881850-bf7c7d8906a5?q=80&w=1600&auto=format&fit=crop # Forbidden City, Beijing
+  - https://images.unsplash.com/photo-1615608178738-37d47d27c13d?q=80&w=1600&auto=format&fit=crop # tropical island and sea
+  - https://images.unsplash.com/photo-1597713892259-f080d09cd902?q=80&w=1600&auto=format&fit=crop # dry plain, Kenya
+  - https://images.unsplash.com/photo-1635017010130-8b12cbae591d?q=80&w=1600&auto=format&fit=crop # government buildings, New Delhi
+  - https://images.unsplash.com/photo-1532649097480-b67d52743b69?q=80&w=1600&auto=format&fit=crop # Seoul at night
+  - https://images.unsplash.com/photo-1776012203102-a024822685cc?q=80&w=1600&auto=format&fit=crop # open-pit mine
+  - https://images.unsplash.com/photo-1551781638-feaaf665eba1?q=80&w=1600&auto=format&fit=crop # green hills, Nigeria
+  - https://images.unsplash.com/photo-1723635453890-b2ade7d26d54?q=80&w=1600&auto=format&fit=crop # Nicosia
+  - https://images.unsplash.com/photo-1648726443276-6cc1fc4f4759?q=80&w=1600&auto=format&fit=crop # Reichstag with flag
+  - https://images.unsplash.com/photo-1778846266193-74c83f7f5117?q=80&w=1600&auto=format&fit=crop # Riyadh
+  - https://images.unsplash.com/photo-1763966461585-41a652f12dd3?q=80&w=1600&auto=format&fit=crop # Jerusalem
+  - https://images.unsplash.com/photo-1723174391648-9e73f8865a12?q=80&w=1600&auto=format&fit=crop # Seoul by day
+  - https://images.unsplash.com/photo-1727105538592-3074729d8abc?q=80&w=1600&auto=format&fit=crop # Belgrade
+
+courts:
+  - https://images.unsplash.com/photo-1767972463877-b64ba4283cd0?q=80&w=1600&auto=format&fit=crop # gavel
+  - https://images.unsplash.com/photo-1676181739859-08330dea8999?q=80&w=1600&auto=format&fit=crop # gavel
+  - https://images.unsplash.com/photo-1767972159871-b9f5d320be2b?q=80&w=1600&auto=format&fit=crop # gavel on book
+
+washington:
+  - https://images.unsplash.com/photo-1520525003249-2b9cdda513bc?q=80&w=1600&auto=format&fit=crop # US Capitol
+  - https://images.unsplash.com/photo-1776888732941-6de4402bd128?q=80&w=1600&auto=format&fit=crop # the Pentagon
+  - https://images.unsplash.com/photo-1594581979864-36977b15d0dc?q=80&w=1600&auto=format&fit=crop # US Capitol
+  - https://images.unsplash.com/photo-1775147514417-b9b6d50c7b69?q=80&w=1600&auto=format&fit=crop # US Capitol
+
+sport_film:
+  - https://images.unsplash.com/photo-1749435879541-b5fe422995d7?q=80&w=1600&auto=format&fit=crop # empty ballpark
+  - https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1600&auto=format&fit=crop # cinema seats

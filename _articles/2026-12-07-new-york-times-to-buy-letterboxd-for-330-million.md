@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 backfilled: true
 author: [MetaCurrents Staff]
 categories: [articles, business, index, media, tech]
-image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
+image: https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1600&auto=format&fit=crop
 excerpt: "The Times has agreed to buy the film-rating social network in an all-cash deal expected to close in the first quarter of 2027. Letterboxd will keep operating from Auckland."
 perspectives:
   applicable: false

@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 backfilled: true
 author: [MetaCurrents Staff]
 categories: [articles, global, index, europe, cyprus]
-image: https://images.unsplash.com/photo-1540908390241-82158ab62887?q=80&w=1600&auto=format&fit=crop
+image: https://images.unsplash.com/photo-1723635453890-b2ade7d26d54?q=80&w=1600&auto=format&fit=crop
 excerpt: "The centre-left Republican Turkish Party took 25 of 50 seats, one short of a majority, and will likely form the next Turkish Cypriot government. The nationalist party that has governed since 2019 goes into opposition."
 perspectives:
   applicable: false

@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 backfilled: true
 author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, congress]
-image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+image: https://images.unsplash.com/photo-1775147514417-b9b6d50c7b69?q=80&w=1600&auto=format&fit=crop
 excerpt: "The Senate voted 82-14 on Friday night to fund the government through March 19, and President Trump said Saturday he had signed it. Democrats who wanted limits on the Iran war did not get them."
 perspectives:
   left: "Left-leaning outlets have stressed the Iran war fight and Democratic strategy. [MS NOW](https://www.ms.now/news/senate-passes-deal-government-shutdown-punts-everything-else) presented the vote as a retreat for Senate Republicans who lost leverage, and quoted Sen. Sheldon Whitehouse arguing it is better to fight from a strong position, meaning after Democrats take both chambers. [HuffPost](https://www.huffpost.com/entry/government-shutdown-senate-house-cr_n_6b1ae208e4b0043a1fe3e72e) headlined that the drama dissipated as Democrats \"relent\" on defunding the war and noted infighting among Senate Democrats. Its [later report](https://www.huffpost.com/entry/senate-passes-stopgap-bill-keep-government-open-sends-to-trumps-desk-signature_n_6b1ccc44e4b09299d34a4c4c), an Associated Press story, quoted Sen. Tim Kaine on why he voted no. In opinion, [The Nation](https://www.thenation.com/article/politics/democrats-iran-war-end-schumer-jeffries/) argued on December 4 that Democratic leaders were undercutting the push to end the war."

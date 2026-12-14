@@ -23,7 +23,9 @@ recent** missing days. Default to **3 articles per day**. Do not commit or push.
 6. Write `_articles/<date>-<slug>.md`. Set `date` to the day of the news, `lastUpdated` to
    today, and `backfilled: true`. Do not mention anything that happened after `date`
    unless the text says when it happened.
-7. Use images from `_data/image_bank.yml` only, and confirm each returns HTTP 200.
+7. Use images that fit the story and have not been used within two weeks of its date. Start with
+   `_data/image_bank.yml`. If nothing fits, find a free Unsplash photo, look at it, and add it there.
+   Confirm each returns HTTP 200.
 8. Only one article may have `featured: true`: the strongest story on the newest day. Remove
    it from the old one, and only if the new one is more recent.
 9. Run `python3 _scripts/backfill.py validate` and fix every failure.

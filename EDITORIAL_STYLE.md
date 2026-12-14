@@ -68,7 +68,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500  # the day it was really written
 backfilled: true                        # only if written after the day of the news
 author: [MetaCurrents Staff]
 categories: [articles, us, index, topic-tag]
-image: https://...                      # from _data/image_bank.yml
+image: https://...                      # from _data/image_bank.yml, fits the story, not used in the last 2 weeks
 excerpt: "One or two sentences."
 perspectives:
   left: "What left-leaning outlets emphasize, with [links](https://...)."

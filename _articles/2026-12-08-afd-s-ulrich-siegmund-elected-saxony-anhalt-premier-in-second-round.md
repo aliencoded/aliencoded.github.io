@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 backfilled: true
 author: [MetaCurrents Staff]
 categories: [articles, global, index, europe, germany]
-image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+image: https://images.unsplash.com/photo-1648726443276-6cc1fc4f4759?q=80&w=1600&auto=format&fit=crop
 excerpt: "The Alternative for Germany's candidate won 44 of 83 votes after falling short in the first round. Five votes came from outside his party's 39 seats in a secret ballot, and no one knows whose."
 perspectives:
   applicable: false

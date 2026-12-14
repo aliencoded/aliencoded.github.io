@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 backfilled: true
 author: [MetaCurrents Staff]
 categories: [articles, global, index, middle-east, yemen, saudi-arabia]
-image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
+image: https://images.unsplash.com/photo-1778846266193-74c83f7f5117?q=80&w=1600&auto=format&fit=crop
 excerpt: "Saudi authorities say 13 people were hurt when a Houthi projectile struck a Riyadh tower early on Wednesday, one of several recent attacks on the capital's skyscrapers. Accounts differ on exactly where it landed."
 perspectives:
   applicable: false
