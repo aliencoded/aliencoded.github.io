@@ -443,6 +443,11 @@
   color: #666;
   margin-top: 40px;
 }
+.llm-note a,
+.llm-note a:visited {
+  color: inherit;
+  text-decoration: underline;
+}
 .llm-note hr {
   margin-bottom: 10px;
 }

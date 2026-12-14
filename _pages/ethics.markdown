@@ -32,10 +32,10 @@ Meta Currents covers news from multiple political perspectives. Our role is to s
 Meta Currents is independent. Our coverage is not influenced by sponsors, advertisers, or the personal political views of contributors. If a story involves a current or prospective sponsor of Meta Currents, that relationship is disclosed in the article.
 </p>
 
-<h2>AI-assisted content</h2>
+<h2 id="ai">How we use AI</h2>
 
 <p>
-Some articles are partially constructed using data from large language models, used as a drafting and summarization aid. Every such article is reviewed by a human contributor before publication and carries a note at the bottom indicating LLM assistance. Articles that are 100% human-written do not carry the note.
+We use AI tools to help research, summarize and draft some articles. Every such article is reviewed by a person before publication and is marked "AI-assisted" at the bottom. Articles written entirely by people do not carry that label.
 </p>
 
 <h2>Comments and feedback</h2>

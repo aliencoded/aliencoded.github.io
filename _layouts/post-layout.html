@@ -75,10 +75,12 @@ layout: default
 
   {% include share-buttons.html %}
 
-{% unless page.is_llm_generated == false %}
+{%- comment -%} AI disclosure. Suppress with `is_llm_generated: false` on fully human-written articles. {%- endcomment -%}
+{% unless page.is_llm_generated == false or page.retracted %}
   <div class="llm-note">
     <hr/>
-    <p><strong>Note:</strong> This article was partially constructed using data from LLM.</p>
+    <p><strong>AI-assisted.</strong> This article was written with the help of AI{% if page.sources.size > 0 %}, based on the sources listed above{% endif %}.
+      <a href="{{ '/pages/ethics/' | relative_url }}#ai">How we use AI</a> · <a href="{{ '/pages/corrections/' | relative_url }}">Report an error</a></p>
   </div>
 {% endunless %}
 
