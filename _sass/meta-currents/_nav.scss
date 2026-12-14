@@ -12,6 +12,7 @@
 .nav-group { position: relative; }
 
 .nav-group__toggle {
+  box-sizing: border-box;
   background: none;
   border: 0;
   border-bottom: 2px solid transparent;
@@ -23,6 +24,14 @@
   cursor: pointer;
 
   &:focus-visible { outline: 2px solid $mc-accent-light; outline-offset: 2px; }
+}
+
+a.nav-group__toggle {
+  display: block;
+  text-decoration: none;
+
+  &, &:visited { color: $text-color; }
+  &:hover, &[aria-current="page"] { border-bottom-color: $mc-accent; }
 }
 
 .nav-group__caret { font-size: 0.75em; color: $mc-slate; }
@@ -60,8 +69,15 @@
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
   }
 
-  .nav-group:last-child .nav-group__menu,
-  .nav-group:nth-last-child(2) .nav-group__menu { left: auto; right: 0; }
+  // Small tablets: keep every menu on one line, and stop the last two running off the right edge.
+  @media (max-width: 780px) {
+    .site-header__row { gap: 12px; }
+    .site-nav .trigger { gap: 0; flex-wrap: nowrap; }
+    .nav-group__toggle { padding: 6px; font-size: 0.95rem; }
+
+    .nav-group:last-child .nav-group__menu,
+    .nav-group:nth-last-child(2) .nav-group__menu { left: auto; right: 0; }
+  }
 
   .nav-group.is-open .nav-group__toggle { border-bottom-color: $mc-accent; }
 
@@ -74,7 +90,8 @@
 @include media-query($on-palm) {
   .site-nav { display: block; }
   .site-nav .trigger { min-width: 230px; text-align: left; }
-  .nav-group { border-top: 1px solid $mc-rule; }
+  .nav-group,
+  .nav-single { border-top: 1px solid $mc-rule; }
   .nav-group__toggle {
     display: flex;
     justify-content: space-between;
@@ -86,8 +103,10 @@
 
 [data-theme="dark"] {
   .site-nav { background-color: #0e141c; }
-  .nav-group { border-color: rgba(255, 255, 255, 0.1); }
-  .nav-group__toggle { color: rgba(232, 238, 245, 0.9); }
+  .nav-group,
+  .nav-single { border-color: rgba(255, 255, 255, 0.1); }
+  .nav-group__toggle,
+  a.nav-group__toggle:visited { color: rgba(232, 238, 245, 0.9); }
   .nav-group__menu {
     background: #1a2332;
     border-color: rgba(255, 255, 255, 0.1);

@@ -24,6 +24,9 @@
           {% for item in group.items %}
             <li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>
           {% endfor %}
+          {% unless group.items %}
+            <li><a href="{{ group.url | relative_url }}">All {{ group.title | escape }}</a></li>
+          {% endunless %}
         </ul>
       </nav>
       {% endfor %}

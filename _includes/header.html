@@ -17,6 +17,7 @@
       <!-- dropdown menus, defined in _data/nav.yml -->
       <div class="trigger">
         {% for group in site.data.nav %}
+        {% if group.items %}
         <div class="nav-group">
           <button type="button" class="nav-group__toggle" aria-expanded="false" aria-controls="nav-menu-{{ forloop.index }}">
             {{ group.title | escape }} <span class="nav-group__caret" aria-hidden="true">▾</span>
@@ -25,14 +26,13 @@
             {% for item in group.items %}
             <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a></li>
             {% endfor %}
-            {% if group.videos %}
-              {% assign nav_videos = site.videos | sort: "date" | reverse %}
-              {% for video in nav_videos limit: 5 %}
-              <li><a href="https://www.youtube.com/watch?v={{ video.video_id }}" target="_blank" rel="noopener noreferrer">{{ video.title | escape }} <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens YouTube)</span></a></li>
-              {% endfor %}
-            {% endif %}
           </ul>
         </div>
+        {% else %}
+        <div class="nav-single">
+          <a class="nav-group__toggle" href="{{ group.url | relative_url }}"{% if page.url == group.url %} aria-current="page"{% endif %}>{{ group.title | escape }}</a>
+        </div>
+        {% endif %}
         {% endfor %}
       </div>
     </nav>

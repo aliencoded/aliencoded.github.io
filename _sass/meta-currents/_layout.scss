@@ -16,8 +16,8 @@
 .site-header__row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 20px;
+  justify-content: flex-start; // menus sit right beside the logo
+  gap: 28px;
   padding-top: 12px;
   padding-bottom: 12px;
 }
@@ -57,7 +57,7 @@
   .trigger {
     display: flex;
     flex-wrap: wrap;        // wrap to multiple rows instead of overflowing
-    justify-content: flex-end;
+    justify-content: flex-start;
     align-items: center;
     gap: 6px 14px;          // row-gap, col-gap
     width: 100%;

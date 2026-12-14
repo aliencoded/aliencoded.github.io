@@ -1,5 +1,5 @@
 # Header dropdowns and footer columns. Edit here to add or reorder menu items.
-# `videos: true` appends the newest videos from _videos/ as YouTube links.
+# A group with `items` is a dropdown. A group with `url` and no items is a plain link.
 - title: News
   items:
     - { title: Global, url: /pages/global/ }
@@ -19,9 +19,7 @@
     - { title: Congress, url: /tags/congress/ }
     - { title: Sports, url: /tags/sports/ }
 - title: Videos
-  videos: true
-  items:
-    - { title: All Videos, url: /pages/youtube/ }
+  url: /pages/youtube/
 - title: Media Bias
   items:
     - { title: Media Bias Chart, url: /pages/media-bias/ }
