@@ -10,7 +10,8 @@ content-category: about
 
 
 
-<img src="/assets/images/meta-currents-icon-large.jpeg" alt="Meta Currents" style="max-width: 240px; display: block; margin: 1rem auto;">
+<img class="about-logo logo-for-light" src="/assets/images/meta-currents-logo.png" alt="Meta Currents">
+<img class="about-logo logo-for-dark" src="/assets/images/meta-currents-logo-dark.png" alt="Meta Currents">
 
 <h3>About Meta Currents</h3>
 <p>

@@ -166,24 +166,13 @@
 
   &:hover, &:focus-visible {
     text-decoration: none;
-    .site-footer__wordmark-currents { color: rgba(255, 255, 255, 0.85); }
   }
 }
 
 .site-footer__icon {
-  height: 30px;
+  height: 52px;
   width: auto;
 }
-
-.site-footer__wordmark {
-  font-weight: 800;
-  font-size: 1.05rem;
-  letter-spacing: -0.02em;
-  line-height: 1;
-}
-
-.site-footer__wordmark-meta    { color: #fff; }
-.site-footer__wordmark-currents { color: rgba(255, 255, 255, 0.55); transition: color 0.15s ease; }
 
 .site-footer__tagline {
   margin: 0;
@@ -619,8 +608,6 @@
 
   .site-header__utility { border-top-color: rgba(255, 255, 255, 0.08); }
 
-  .mc-mark__wordmark--meta    { color: #e8eef5; }
-  .mc-mark__wordmark--currents { color: rgba(255, 255, 255, 0.55); }
 
   .header-time { color: rgba(232, 238, 245, 0.6); }
 
@@ -640,6 +627,12 @@
     border-color: rgba(255, 255, 255, 0.12);
     color: rgba(232, 238, 245, 0.75);
     &:hover { color: #fff; border-color: $mc-accent-light; }
+  }
+
+  .search-trigger__hint {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.14);
+    color: rgba(232, 238, 245, 0.75);
   }
 
   .theme-toggle {

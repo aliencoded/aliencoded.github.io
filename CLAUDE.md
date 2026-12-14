@@ -165,7 +165,7 @@ Adaptive client-side search.
 
 ### Logo & branding
 
-The brand mark is the JPEG at `assets/images/meta-currents-icon-{small,medium,large}.jpeg` — a wave/curve graphic stacked above a two-tone "metacurrents" wordmark ("meta" deep navy, "currents" slate). `_includes/logo.html` uses the medium JPEG in the top-left masthead as a single inline image (icon + wordmark together — no separate CSS wordmark). The About page uses the large JPEG. `favicon.ico` at the repo root is the favicon. The `apple-touch-icon` link uses the small JPEG.
+The brand mark is a wave graphic above a two-tone "metacurrents" wordmark. Transparent versions live in `assets/images/`: `meta-currents-logo.png` for light backgrounds and `meta-currents-logo-dark.png`, with light lettering, for dark ones. `_scripts/make-logos.py` makes both from `meta-currents-icon-large.jpeg`. The header and About page load both and show one by theme, using `.logo-for-light` and `.logo-for-dark` in `_site-logo.scss`. The footer is always navy, so it uses the dark version. The JPEGs are still used for the `apple-touch-icon` and for search engines (`logo:` in `_config.yml`), where transparency is not wanted.
 
 An attempt to trace the icon into inline SVG was abandoned — the wave geometry didn't match cleanly enough. If you ever want a crisp scalable masthead, the right next step is exporting a clean SVG from the original design source (Illustrator/Figma/etc.), not having Claude trace it from the raster.
 
