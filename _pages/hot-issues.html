@@ -1,0 +1,59 @@
+---
+layout: page-layout
+title: Hot Issues
+permalink: /pages/hot-issues/
+description: Pick a story in the news and see how different outlets are telling it.
+content-category: hot-issues
+---
+<p>Pick a story in the news and see how different outlets are telling it.</p>
+
+<div class="issue-tabs" role="group" aria-label="Topic" hidden>
+  <button type="button" data-issue="now" aria-pressed="false">In the news now</button>
+  {% for v in site.data.issue_views %}{% if v.events.size > 0 %}<button type="button" data-issue="{{ v.id }}" aria-pressed="false">{{ v.name }}</button>{% endif %}{% endfor %}
+</div>
+
+<section class="issue-view" id="now" data-issue-view="now">
+  <h2>In the news now</h2>
+  {% assign contested = site.articles | where_exp: "a", "a.perspectives.left" | where_exp: "a", "a.retracted != true" | sort: "date" | reverse %}
+  {% for a in contested limit: 12 %}
+  <details class="hot"{% if forloop.first %} open{% endif %}>
+    <summary><span class="hot__title">{{ a.title | escape }}</span>
+      <span class="perspectives__note">{{ a.date | date: "%b %-d, %Y" }}{% if a.meter %} · {{ a.meter.label }}{% endif %}</span></summary>
+    <div class="perspectives__views">
+      <div class="perspectives__view perspectives__view--left"><h3>Left-leaning coverage</h3>{{ a.perspectives.left | markdownify }}</div>
+      <div class="perspectives__view perspectives__view--right"><h3>Right-leaning coverage</h3>{{ a.perspectives.right | markdownify }}</div>
+    </div>
+    {% if a.perspectives.common_ground %}<p><strong>Where they agree:</strong> {{ a.perspectives.common_ground }}</p>{% endif %}
+    {% if a.meter.links.size > 0 %}
+    <h3>The headlines, side by side</h3>
+    <ul class="headlines">
+      {% assign sides = "left,center,right" | split: "," %}
+      {% for side in sides %}{% for c in a.meter.links %}{% if c.panel == side %}
+      <li class="headline headline--{{ side }}"><span class="headline__outlet">{{ c.name }}</span> <a href="{{ c.url }}" target="_blank" rel="noopener noreferrer">{{ c.title | escape }}</a></li>
+      {% endif %}{% endfor %}{% endfor %}
+    </ul>
+    {% endif %}
+    <p><a href="{{ a.url | relative_url }}">Read our full story</a></p>
+  </details>
+  {% endfor %}
+</section>
+
+{% for v in site.data.issue_views %}{% if v.events.size > 0 %}
+<section class="issue-view" id="{{ v.id }}" data-issue-view="{{ v.id }}">
+  <h2>{{ v.name }}</h2>
+  <p>Each line is one outlet's report on the same event or running story, placed by how it told it. <a href="{{ '/pages/bias-by-issue/' | relative_url }}#how">How we score</a></p>
+  {% for e in v.events %}
+  <details class="hot"{% if forloop.first %} open{% endif %}>
+    <summary><span class="hot__title">{{ e.name | escape }}</span> <span class="perspectives__note">{{ e.date | date: "%b %-d, %Y" }} · {{ e.outlets }} outlets</span></summary>
+    <div class="track-row track-row--ends"><span></span><span class="track-ends"><span>← {{ v.low }}</span><span>{{ v.high }} →</span></span></div>
+    {% for s in e.stories %}
+    <div class="hot__story">
+      <div class="track-row"><span class="track-row__name">{{ s.name | escape }}</span>{% include issue-track.html pos=s.pos label=s.reads %}</div>
+      <p><a href="{{ s.url }}" target="_blank" rel="noopener noreferrer">{{ s.title | escape }}</a><br><span class="perspectives__note">{{ s.note | escape }}</span></p>
+    </div>
+    {% endfor %}
+  </details>
+  {% endfor %}
+</section>
+{% endif %}{% endfor %}
+<script src="{{ '/assets/js/issue-tabs.js' | relative_url }}" defer></script>

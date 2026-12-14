@@ -1,0 +1,2 @@
+{%- comment -%} One outlet or story on an issue's scale. Takes pos, label, and optionally from + width for the spread. {%- endcomment -%}
+<span class="track" role="img" aria-label="{{ include.label | escape }}"><i></i><b></b>{% if include.width %}<span class="track__range" style="left:{{ include.from }}%;width:{{ include.width }}%"></span>{% endif %}<span class="track__dot" style="left:{{ include.pos }}%"></span></span>

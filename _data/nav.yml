@@ -23,6 +23,8 @@
 - title: Media Bias
   items:
     - { title: Media Bias Chart, url: /pages/media-bias/ }
+    - { title: Bias by Issue, url: /pages/bias-by-issue/ }
+    - { title: Hot Issues, url: /pages/hot-issues/ }
     - { title: Find a News Source, url: /pages/outlets/ }
     - { title: How We Measure Coverage, url: /pages/coverage-method/ }
 - title: About

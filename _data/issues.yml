@@ -1,0 +1,15 @@
+# Issues on /pages/bias-by-issue/. Each has its own two ends, because many issues are not left versus right.
+# `low` is the left end of the scale (-1), `high` the right end (+1).
+# Scores are in _data/issue_scores/<id>.json. The scoring rules are in ISSUE_SCORING.md.
+- id: israel-gaza
+  name: Israel and Gaza
+  low: Closer to the Israeli government's view
+  high: Closer to the Palestinian view
+- id: guns
+  name: Gun policy
+  low: Closer to gun rights
+  high: Closer to gun limits
+- id: officials
+  name: Official sources
+  low: Relies on officials
+  high: Challenges officials

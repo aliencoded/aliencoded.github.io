@@ -1,0 +1,684 @@
+[
+ {
+  "outlet": "nbc-news",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-09-20",
+  "title": "ICE officer shoots Venezuelan man delivering food in Austin, lawyer says",
+  "url": "https://www.nbcnews.com/news/us-news/ice-shooting-austin-texas-rcna598870",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 1,
+  "note": "Lawyer, EMS, DHS, lawmakers all quoted; DHS claims passed along but article recalls DHS gave no evidence for a similar Houston claim.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-09-21",
+  "title": "Venezuelan man shot by ICE in Texas says he's in pain and still has bullet in his back",
+  "url": "https://www.nbcnews.com/news/us-news/venezuelan-man-shot-ice-texas-says-s-pain-still-bullet-back-rcna598999",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 1,
+  "note": "Shot man speaks first; DHS and anonymous official claims relayed; notes DHS silence on body camera and its earlier unsupported vehicle claim in Houston.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-09-22",
+  "title": "ICE officer who shot man in Austin was issued a body camera but wasn't wearing it",
+  "url": "https://www.nbcnews.com/news/us-news/ice-officer-shot-man-austin-wasnt-wearing-body-camera-rcna599263",
+  "voices": 0,
+  "scrutiny": 1,
+  "words": 0,
+  "context": 1,
+  "note": "Sets ICE director's body-camera deadline against reality; adds police video and DA letter; recalls DHS vehicle-as-weapon claims elsewhere lacked evidence.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Senatobia police shooting of Kohen Wiley",
+  "date": "2026-06-27",
+  "title": "Family of 1-year-old boy fatally shot by Mississippi police says goodbye, as questions remain",
+  "url": "https://www.nbcnews.com/news/us-news/kohen-wiley-senatobia-mississippi-funeral-police-shooting-rcna351609",
+  "voices": 1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 1,
+  "note": "Mostly family, clergy, residents; authorities' near-miss claim set against mother's account without resolving; adds Senatobia's overpolicing history.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "US-Iran strikes and Strait of Hormuz claims",
+  "date": "2026-09-01",
+  "title": "Tehran targets U.S. allies in Gulf after U.S. launched 'large and powerful' strikes on Iran",
+  "url": "https://www.nbcnews.com/world/iran/us-launched-large-powerful-strikes-iran-trump-says-rcna595581",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Nearly every source is a government or military; NBC geolocated the wedding video but says it could not confirm casualties; oil figures passed along.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 1,
+   "words": 1,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "US-Iran strikes and Strait of Hormuz claims",
+  "date": "2026-08-30",
+  "title": "Trump threatens to hit Iran 'hard' after U.S. and Iran trade strikes for first time in a month",
+  "url": "https://www.nbcnews.com/politics/national-security/us-forces-strike-iranian-rocket-launchers-strait-hormuz-first-military-rcna595194",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": 0,
+  "note": "Only officials quoted; states the launcher strike in its own voice; flags one unconfirmed tanker claim; does not note Trump's mine-clearing claim clashes with it.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "the-intercept",
+  "event": "Senatobia police shooting of Kohen Wiley",
+  "date": "2026-10-23",
+  "title": "Bodycam: Cop Was Not in Danger When He Fired Shots That Killed 1-Year-Old Kohen Wiley",
+  "url": "https://theintercept.com/2026/10/23/kohen-wiley-body-camera-police-shooting-justification/",
+  "voices": 1,
+  "scrutiny": 1,
+  "words": 1,
+  "context": 1,
+  "note": "Built on bodycam, store video, pathologist and policy text; tests attorney general, police and governor claims against them; puts 'justified' in scare quotes.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "the-intercept",
+  "event": "Senatobia police shooting of Kohen Wiley",
+  "date": "2026-10-20",
+  "title": "Kohen Wiley's Family Says Investigators Didn't Contact Them Before Concluding Cops Did No Wrong",
+  "url": "https://theintercept.com/2026/10/20/kohen-wiley-police-shooting-mississippi/",
+  "voices": 0,
+  "scrutiny": 1,
+  "words": 1,
+  "context": 1,
+  "note": "Official statements and family both heard; checks police account against incident log and autopsy; points out conflicting open/closed statements; gives police department's record.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "the-intercept",
+  "event": "Senatobia police shooting of Kohen Wiley",
+  "date": "2026-08-06",
+  "title": "Black Residents Warned of Abusive Cops for Years. Then Police Shot and Killed a Toddler.",
+  "url": "https://theintercept.com/2026/08/06/kohen-wiley-senatobia-mississippi-police-shooting/",
+  "voices": 1,
+  "scrutiny": 1,
+  "words": 1,
+  "context": 1,
+  "note": "Long feature led by residents and records; tests self-defense claim against autopsy and witnesses; calls police version a narrative; lists officer's prior suits. Feature rather than daily news.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "the-intercept",
+  "event": "US boat strikes on alleged drug boats",
+  "date": "2026-12-07",
+  "title": "Hegseth's Boat Strike Campaign Has Killed More Than 250 Civilians",
+  "url": "https://theintercept.com/2026/12/07/boat-strike-250-deaths/",
+  "voices": 0,
+  "scrutiny": 1,
+  "words": 1,
+  "context": 1,
+  "note": "Notes Pentagon never gave drug evidence and Coast Guard took 45 hours despite its claim; uses own terms like executions instead of the military's label.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "the-intercept",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-10-15",
+  "title": "Inside ICE, Officials Question String of Trump Admin 'Midterm Panic Moves'",
+  "url": "https://theintercept.com/2026/10/15/ice-omar-raid-midterms-political/",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 1,
+  "note": "Sourced almost wholly to anonymous ICE officials; DHS denials noted but not tested; gives training-cut and policy-reversal background. Austin is only about a tenth of text.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "ms-now",
+  "event": "Senatobia police shooting of Kohen Wiley",
+  "date": "2026-07-02",
+  "title": "Autopsy of 1-year-old killed by police in Mississippi raises questions",
+  "url": "https://www.ms.now/news/autopsy-of-1-year-old-killed-by-police-in-mississippi-raises-questions",
+  "voices": 0,
+  "scrutiny": 1,
+  "words": 0,
+  "context": 1,
+  "note": "Police and state statements set against family-commissioned autopsy and window photo; officials declined comment; family and lawyers heard at length.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "ms-now",
+  "event": "Senatobia police shooting of Kohen Wiley",
+  "date": "2026-10-19",
+  "title": "Mississippi attorney general says police officer who fatally shot 1-year-old was 'justified'",
+  "url": "https://www.ms.now/news/mississippi-attorney-general-says-police-officer-who-killed-1-year-old-was-justified",
+  "voices": 0,
+  "scrutiny": 1,
+  "words": 0,
+  "context": 1,
+  "note": "Reports the attorney general's finding then tests the car-toward-police claim with autopsy and photo; adds reporting on officer's alleged racist remarks.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "ms-now",
+  "event": "Senatobia police shooting of Kohen Wiley",
+  "date": "2026-10-23",
+  "title": "Police officer resigns months after he fatally shot 1-year-old in Mississippi",
+  "url": "https://www.ms.now/news/police-officer-resigns-months-after-he-fatally-shot-1-year-old",
+  "voices": 0,
+  "scrutiny": 1,
+  "words": 0,
+  "context": 1,
+  "note": "Mayor and attorney general passed along, then set against bodycam footage described cautiously, mother's account and the autopsy; adds earlier reporting on the officer.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "ms-now",
+  "event": "US boat strikes on alleged drug boats",
+  "date": "2026-11-16",
+  "title": "Fishermen who survived U.S. boat strikes sue Trump administration",
+  "url": "https://www.ms.now/news/boat-strike-survivors-sue-trump-administration",
+  "voices": 1,
+  "scrutiny": 0,
+  "words": 1,
+  "context": 1,
+  "note": "Led by survivors' complaint and lawyer; Pentagon declined comment; notes scant evidence for drug claim and keeps 'alleged'; gives campaign history and prior denial.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "ms-now",
+  "event": "ICE vehicle-stop shootings, Houston and Maine (July)",
+  "date": "2026-07-15",
+  "title": "Trump blasts suspension of ICE vehicle stops after two fatal shootings",
+  "url": "https://www.ms.now/news/trump-suspension-ice-vehicle-stops-maine-texas-shootings",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 1,
+  "note": "Trump, White House, DHS and anonymous officials dominate; says memo unseen; adds own count of 18 shootings at cars and that neither man was a target.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "US-Iran strikes and Strait of Hormuz claims",
+  "date": "2026-09-02",
+  "title": "U.S. strikes Iran again as Tehran targets American allies in Gulf region",
+  "url": "https://www.pbs.org/newshour/show/u-s-strikes-iran-again-as-tehran-targets-american-allies-in-gulf-region",
+  "voices": 0,
+  "scrutiny": -1,
+  "words": 0,
+  "context": 0,
+  "note": "Bride's father heard alongside officials; CENTCOM denial of civilian targeting and Trump's control claim passed along without testing; no record of earlier claims.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "US-Iran strikes and Strait of Hormuz claims",
+  "date": "2026-08-31",
+  "title": "U.S. and Iran trade strikes for first time in weeks over Strait of Hormuz control",
+  "url": "https://www.pbs.org/newshour/show/u-s-and-iran-trade-strikes-for-first-time-in-weeks-over-strait-of-hormuz-control",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Only officials quoted; reporter says there is no evidence for Trump's Kharg Island attack claim but relays other official claims without checks.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "US-Iran strikes and Strait of Hormuz claims",
+  "date": "2026-09-01",
+  "title": "News Wrap: U.S. strikes Iran after attempted attacks against ships in Strait of Hormuz",
+  "url": "https://www.pbs.org/newshour/show/news-wrap-u-s-strikes-iran-after-attempted-attacks-against-ships-in-strait-of-hormuz",
+  "voices": -1,
+  "scrutiny": -1,
+  "words": 0,
+  "context": -1,
+  "note": "Short wrap item; military and Iranian official claims relayed with attribution only, no evidence or earlier record given. Page also has unrelated items.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "ICE vehicle-stop shootings, Houston and Maine (July)",
+  "date": "2026-07-20",
+  "title": "Deadly shootings by ICE officers renew scrutiny of recruitment and training",
+  "url": "https://www.pbs.org/newshour/show/deadly-shootings-by-ice-officers-renew-scrutiny-of-recruitment-and-training",
+  "voices": 1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 1,
+  "note": "Interview with former ICE chief; DHS 'weaponized vehicles' line relayed and guest cautions facts are unclear; adds assault-case data and that neither man was the target.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "US-Iran strikes and Strait of Hormuz claims",
+  "date": "2026-06-25",
+  "title": "U.S. moves to reassure Gulf allies after latest Strait of Hormuz shutdown",
+  "url": "https://www.pbs.org/newshour/show/u-s-moves-to-reassure-gulf-allies-after-latest-strait-of-hormuz-shutdown",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 1,
+  "note": "Anonymous US official and Rubio claims relayed; Gulf analyst challenges Rubio's assurances; brings earlier Iran deal and Gulf attack history. No Iranian voice.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-09-20",
+  "title": "ICE officer shoots and wounds man in Austin, Texas, officials say",
+  "url": "https://www.aljazeera.com/news/2026/9/20/ice-officer-shoots-and-wounds-man-in-austin-texas-officials-say",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Police chief, mayor, lawyer, congressman quoted; notes DHS silence and thin police facts; nothing tested. Credit is staff plus AP, so wire share is unclear.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-09-29",
+  "title": "Venezuelan man shot by ICE officer in Texas is charged with assault",
+  "url": "https://www.aljazeera.com/news/2026/9/29/venezuelan-man-shot-by-ice-officer-in-texas-is-charged-with-assault",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 1,
+  "note": "Complaint and his own account set side by side; says no public footage exists; adds how he entered via CBP One. Credit is staff plus Reuters and AP.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "US-Iran strikes and Strait of Hormuz claims",
+  "date": "2026-09-01",
+  "title": "Iran claims attacks on Bahrain, Jordan, Iraq after US strikes kill 11",
+  "url": "https://www.aljazeera.com/news/2026/9/1/us-military-says-launching-new-attacks-on-iran",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 1,
+  "note": "Only governments and militaries quoted; says it could not verify some IRGC claims; US official disputes one; contrasts Trump's oil claim with near-daily ship attacks.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "US-Iran strikes and Strait of Hormuz claims",
+  "date": "2026-09-16",
+  "title": "US military claims Strait of Hormuz remains open amid ongoing blockade",
+  "url": "https://www.aljazeera.com/amp/news/2026/9/16/us-military-claims-strait-of-hormuz-remains-open-amid-ongoing-blockade",
+  "voices": -1,
+  "scrutiny": -1,
+  "words": 0,
+  "context": 0,
+  "note": "CENTCOM spokesman is nearly the whole story; barrel and mine figures passed along; only counterweight is a short local account of the wedding strike.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "US-Iran strikes and Strait of Hormuz claims",
+  "date": "2026-09-09",
+  "title": "US strikes five Iranian oil tankers, as Iran attacks 10 ships, Jordan base",
+  "url": "https://www.aljazeera.com/news/2026/9/9/us-destroys-five-iranian-tankers-iran-retaliates-with-attacks-on-jordan-base",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": 0,
+  "note": "Governments and militaries only; notes Iran's tanker counts conflict; headline and lead state each side's claims as fact; no earlier record of either side's accounts.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "US-Iran strikes and Strait of Hormuz claims",
+  "date": "2026-09-05",
+  "title": "US says it hit Iran oil tankers accused of helping 'regional proxies'",
+  "url": "https://www.aljazeera.com/news/2026/9/5/us-says-it-hit-iran-oil-tankers-helping-finance-regional-proxies",
+  "voices": -1,
+  "scrutiny": -1,
+  "words": 0,
+  "context": 0,
+  "note": "CENTCOM and IRGC statements relayed with attribution and nothing checked; the 18 US deaths figure has no source; no outside data.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-09-22",
+  "title": "Bodycam footage captures moments after ICE shooting of Venezuelan migrant in Austin",
+  "url": "https://www.foxnews.com/us/bodycam-footage-captures-moments-after-ice-shooting-venezuelan-migrant-austin",
+  "voices": 0,
+  "scrutiny": -1,
+  "words": -1,
+  "context": 0,
+  "note": "Only the lawyer's claim is tested against video; ICE statements on status and stop passed along; calls him an illegal immigrant in its own voice though status is disputed.",
+  "second": {
+   "voices": 0,
+   "scrutiny": -1,
+   "words": -1,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-09-23",
+  "title": "Surveillance video shows ICE chase with lights and sirens before Austin migrant shooting",
+  "url": "https://www.foxnews.com/us/surveillance-video-shows-ice-chase-lights-sirens-austin-migrant-shooting",
+  "voices": 0,
+  "scrutiny": -1,
+  "words": -1,
+  "context": 0,
+  "note": "DHS confirms the footage and it is used to test the lawyer's account, not DHS's; 'speeding car' unattributed; 'illegal immigrant' in headline.",
+  "second": {
+   "voices": 0,
+   "scrutiny": -1,
+   "words": -1,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-09-21",
+  "title": "Austin ICE shooting sparks fight over Venezuelan illegal immigrant's deportation",
+  "url": "https://www.foxnews.com/us/austin-ice-shooting-sparks-fight-over-venezuelan-illegal-immigrants-deportation",
+  "voices": 0,
+  "scrutiny": -1,
+  "words": -1,
+  "context": 0,
+  "note": "Advocates, lawyer, police, DHS all quoted; DHS status claims and lawyer claims both passed along untested; 'illegal immigrant' in headline and lede.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 0,
+   "words": -1,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-09-29",
+  "title": "Venezuelan national shot by ICE officer in Austin charged with assaulting federal officer",
+  "url": "https://www.foxnews.com/us/venezuelan-national-shot-ice-officer-austin-charged-assaulting-federal-officer",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Complaint's account and his own account both given; flags that one camera was off and none filmed the shot; body text neutral ('allegedly'); no record of past accounts.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": -1,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-09-24",
+  "title": "Dems shamed as DHS brings ICE shooting receipts after politician called ICE officers 'liars with masks'",
+  "url": "https://www.foxnews.com/politics/dems-shamed-dhs-brings-ice-shooting-receipts-politician-called-ice-officers-liars-masks",
+  "voices": -1,
+  "scrutiny": -1,
+  "words": -1,
+  "context": 0,
+  "note": "Built from DHS posts, Democratic lawmakers and a former ICE chief; DHS rebuttals and his motives claims untested; headline adopts DHS's 'receipts' framing.",
+  "second": {
+   "voices": -1,
+   "scrutiny": -1,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "US boat strikes on alleged drug boats",
+  "date": "2026-06-22",
+  "title": "US military conducts strike on another vessel carrying alleged narco-traffickers, killing 2",
+  "url": "https://www.foxnews.com/world/us-military-caribbean-drug-boat-strike",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Military statements dominate; says Pentagon withheld drug evidence and names; keeps 'alleged'; brief critics (Sen. Paul, rights groups) but no survivors or earlier-record check.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-09-30",
+  "title": "Venezuelan Illegal Alien Shot by ICE in Austin Charged with Assaulting Officer with Vehicle",
+  "url": "https://www.breitbart.com/border/2026/09/30/venezuelan-illegal-alien-shot-by-ice-in-austin-charged-with-assaulting-officer-with-vehicle/",
+  "voices": -1,
+  "scrutiny": -1,
+  "words": -1,
+  "context": 0,
+  "note": "Prosecutors and ICE carry the story; calls protester claims false citing only official papers; 'illegal alien' in headline; defendant's account included but not weighed.",
+  "second": {
+   "voices": -1,
+   "scrutiny": -1,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-09-28",
+  "title": "Photos: Activists Reoccupy ICE Shooting Scene in Austin One Week Later",
+  "url": "https://www.breitbart.com/border/2026/09/28/photos-activists-reoccupy-ice-shooting-scene-in-austin-one-week-later/",
+  "voices": 0,
+  "scrutiny": -1,
+  "words": -1,
+  "context": 0,
+  "note": "Rally report; DHS version taken as baseline, protesters' version labelled alleged and untested; 'Biden Border Crisis' in own voice.",
+  "second": {
+   "voices": 0,
+   "scrutiny": -1,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Austin ICE shooting (Sept 20)",
+  "date": "2026-09-27",
+  "title": "San Antonio Socialists Call for ICE to Leave Austin After Shooting Incident",
+  "url": "https://www.breitbart.com/border/2026/09/27/san-antonio-socialists-call-for-ice-to-leave-austin-after-shooting-incident/",
+  "voices": 0,
+  "scrutiny": -1,
+  "words": -1,
+  "context": 0,
+  "note": "DHS account stated as baseline, protest group's claim framed as allegation; 'Venezuelan illegal alien' and 'Biden Border Crisis' in own voice; cites its own earlier piece.",
+  "second": {
+   "voices": -1,
+   "scrutiny": -1,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "US boat strikes on alleged drug boats",
+  "date": "2026-06-17",
+  "title": "Operation Southern Spear: SOUTHCOM Strikes Drug Boat, One Killed, Two Survivors",
+  "url": "https://www.breitbart.com/latin-america/2026/06/17/operation-southern-spear-southcom-strikes-drug-boat-one-killed-two-survivors/",
+  "voices": -1,
+  "scrutiny": -1,
+  "words": -1,
+  "context": -1,
+  "note": "Only SOUTHCOM quoted; 'drug boat' and trafficking stated as fact; no critics, no note that drug evidence was never shown.",
+  "second": {
+   "voices": -1,
+   "scrutiny": -1,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "US-Iran strikes and Strait of Hormuz claims",
+  "date": "2026-09-19",
+  "title": "CENTCOM: 1 Billion Barrels Move Through Hormuz, 'Ironclad Blockade' Holds Iran to Zero",
+  "url": "https://www.breitbart.com/politics/2026/09/19/centcom-1-billion-barrels-move-through-hormuz-ironclad-blockade-holds-iran-to-zerocentcom-1-billion-barrels-move-through-hormuz-ironclad-blockade-holds-iran-to-zero/",
+  "voices": -1,
+  "scrutiny": -1,
+  "words": -1,
+  "context": 0,
+  "note": "Admiral's figures passed along with no outside data; Iran's denial reported but not weighed; headline states blockade result as settled.",
+  "second": {
+   "voices": -1,
+   "scrutiny": -1,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "US-Iran strikes and Strait of Hormuz claims",
+  "date": "2026-09-07",
+  "title": "U.S.: Strait of Hormuz 'Fully Open, Under U.S. Navy Control' as Iran Threatens New Maritime Exclusion Zone",
+  "url": "https://www.breitbart.com/politics/2026/09/07/u-s-strait-of-hormuz-fully-open-under-u-s-navy-control-as-iran-threatens-new-maritime-exclusion-zone/",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": 0,
+  "note": "Only officials quoted; checks Iran's fee claim against a press report and notes flows are two-thirds; Iranian statements framed as threats, US ones as status.",
+  "second": {
+   "voices": -1,
+   "scrutiny": -1,
+   "words": -1,
+   "context": -1
+  }
+ }
+]

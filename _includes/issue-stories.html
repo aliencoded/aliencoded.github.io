@@ -1,0 +1,9 @@
+<ul class="issue-stories">
+  {% for s in include.stories %}
+  <li>
+    <a href="{{ s.url }}" target="_blank" rel="noopener noreferrer">{{ s.title | escape }}</a>
+    <span class="perspectives__note">{{ s.date | date: "%b %-d, %Y" }}{% if include.show == "event" %} · {{ s.event | escape }}{% endif %}</span><br>
+    <strong>{{ s.reads }}.</strong> {{ s.note | escape }}
+  </li>
+  {% endfor %}
+</ul>

@@ -40,6 +40,20 @@ content-category: outlets
       {% if o.youtube %}<a href="https://www.youtube.com/{{ o.youtube }}" target="_blank" rel="noopener noreferrer">YouTube</a>{% endif %}
       {% for r in o.ratings %}<a href="{{ r.url }}" target="_blank" rel="noopener noreferrer">{{ r.label }}</a>{% endfor %}
     </div>
+    {% assign print = site.data.fingerprints[o.id] %}
+    {% if print %}
+    <details class="fingerprint">
+      <summary>How it leans by issue</summary>
+      {% for p in print %}
+      <h3>{{ p.issue.name }}</h3>
+      {% if p.entry %}
+      {% include issue-track.html pos=p.entry.pos from=p.entry.from width=p.entry.width label=p.entry.summary %}
+      <span class="track-ends"><span>{{ p.issue.low }}</span><span>{{ p.issue.high }}</span></span>
+      {% else %}<p class="outlet__meta">Not enough evidence yet</p>{% endif %}
+      {% endfor %}
+      <p><a href="{{ '/pages/bias-by-issue/' | relative_url }}">See the stories behind these</a></p>
+    </details>
+    {% endif %}
   </li>
   {% endfor %}
 </ul>

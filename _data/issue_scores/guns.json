@@ -1,0 +1,533 @@
+[
+ {
+  "outlet": "ms-now",
+  "event": "Supreme Court gun rulings and orders (Hemani, Wolford, Maryland carry denial)",
+  "date": "2026-06-25",
+  "title": "Supreme Court rules 6-3 to strike down Hawaii gun law under 2nd Amendment",
+  "url": "https://www.ms.now/deadline-white-house/deadline-legal-blog/wolford-v-lopez-gun-case-supreme-court-hawaii",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Majority and both dissents quoted in turn; wording stays plain. Legal history covered, no harm figures, nothing disputed.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "ms-now",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-12-02",
+  "title": "Roberts and Barrett could hold key votes on AR-15 semiautomatic rifle bans",
+  "url": "https://www.ms.now/deadline-white-house/deadline-legal-blog/roberts-barrett-supreme-court-ar-15",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Briefs from challengers and from Connecticut and Cook County get similar space; adds Sandy Hook, Heller history, and the lapsed 1994 ban.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "ms-now",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-12-02",
+  "title": "Future of AR-15 bans could rest with Roberts and Barrett",
+  "url": "https://www.ms.now/deadline-white-house/deadline-legal-blog/ar-15-ban-supreme-court-roberts-barrett-second-amendment",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Reports justices pressing both lawyers. Some prediction language about the outcome, but harm and self-defense background both appear.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "ms-now",
+  "event": "Justice Department suits and rollbacks against gun laws",
+  "date": "2026-07-01",
+  "title": "Justice Department sues California and Virginia for weapons bans",
+  "url": "https://www.ms.now/news/justice-department-sues-california-virginia-weapons-bans",
+  "voices": 1,
+  "scrutiny": 1,
+  "words": 0,
+  "context": 0,
+  "note": "Mostly governors, attorneys general and safety groups quoted; notes the DOJ complaint omits school shootings. Gives polling, ownership counts and mass-shooting background.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "ms-now",
+  "event": "Supreme Court gun rulings and orders (Hemani, Wolford, Maryland carry denial)",
+  "date": "2026-11-16",
+  "title": "Clarence Thomas has 'serious doubts' about gun restrictions in 'sensitive places'",
+  "url": "https://www.ms.now/deadline-white-house/deadline-legal-blog/clarence-thomas-gun-restrictions-sensitive-places-second-amendment-alito",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": -1,
+  "note": "Thomas is the only voice; no Maryland officials or restriction supporters. Background covers only the carry-rights line of cases.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Supreme Court gun rulings and orders (Hemani, Wolford, Maryland carry denial)",
+  "date": "2026-06-18",
+  "title": "Supreme Court rules government can't restrict gun rights for casual drug use",
+  "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-backs-marijuana-users-challenge-restriction-gun-ownershi-rcna266931",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "ACLU and Second Amendment Foundation balanced by Giffords; court's own caution about drugs and guns is included.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Supreme Court gun rulings and orders (Hemani, Wolford, Maryland carry denial)",
+  "date": "2026-06-25",
+  "title": "Supreme Court strikes down Hawaii's 'vampire rule' for gun owners",
+  "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-strikes-hawaiis-vampire-rule-gun-owners-rcna261385",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Quotes a gun-rights group and Everytown alongside the justices. Nickname is explained, not adopted. No harm data and no Hawaii response.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-06-30",
+  "title": "Supreme Court agrees to hear challenge to assault weapon bans",
+  "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-agrees-hear-gun-rights-challenge-assault-weapons-bans-rcna249300",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Short grant report with one quote. Gives mass-shooting deaths as background but little from the challengers' side; left at zero.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Supreme Court gun rulings and orders (Hemani, Wolford, Maryland carry denial)",
+  "date": "2026-11-16",
+  "title": "Supreme Court rejects challenge to Maryland's 'sensitive places' gun ban",
+  "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-challenge-marylands-sensitive-places-gun-ban-rcna608565",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Challengers' filings and Maryland's attorney general both quoted; places the case among earlier rulings.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-12-02",
+  "title": "Supreme Court conservatives appear skeptical of AR-15 rifle bans",
+  "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hears-major-gun-cases-challenging-bans-ar-15s-rcna610289",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Justices from both wings quoted; background includes Sandy Hook and legal tests. No lawyers quoted directly and no statistics.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "Supreme Court gun rulings and orders (Hemani, Wolford, Maryland carry denial)",
+  "date": "2026-06-25",
+  "title": "Analyzing the Supreme Court decisions on immigration, gun control and Monsanto",
+  "url": "https://www.pbs.org/newshour/show/analyzing-the-supreme-court-decisions-on-immigration-gun-control-and-monsantocourt-rulings",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Brief interview with one legal analyst on which states are affected. Neutral wording; almost no background.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "Justice Department suits and rollbacks against gun laws",
+  "date": "2026-07-06",
+  "title": "Trump administration takes major steps to roll back gun regulations",
+  "url": "https://www.pbs.org/newshour/show/trump-administration-takes-major-steps-to-roll-back-gun-regulations",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Independent reporter explains the ATF changes; the acting attorney general's dispute of the ATF's warning is aired and left unresolved.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 0,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-12-01",
+  "title": "Supreme Court to weigh whether AR-15 bans violate Second Amendment",
+  "url": "https://www.pbs.org/newshour/show/supreme-court-to-weigh-whether-ar-15-bans-violate-second-amendment",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "A Sandy Hook parent and a Second Amendment Foundation lawyer each speak, plus a law professor. Wording and background cover both sides.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-12-02",
+  "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+  "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Court analyst walks through questions aimed at both sides, with a short clip from a shooting survivor. Plain framing.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-12-02",
+  "title": "US Supreme Court to hear cases against assault weapon bans: What we know",
+  "url": "https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know",
+  "voices": 1,
+  "scrutiny": 0,
+  "words": 1,
+  "context": 1,
+  "note": "Only an academic and Brady are quoted; no challengers. Own wording stresses lethality and notorious shootings; background is deaths and ban research.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-12-03",
+  "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+  "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Challengers' lawyer, justices and several experts quoted. Gives ownership figure and deadly-shooting background; the states' side is thin.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Supreme Court gun rulings and orders (Hemani, Wolford, Maryland carry denial)",
+  "date": "2026-06-25",
+  "title": "Supreme Court strikes down blue state's 'vampire rule' in major win for gun rights",
+  "url": "https://www.foxnews.com/politics/supreme-court-second-amendment-win-concealed-carry-blue-state-gun-hawaii",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": -1,
+  "note": "Alito and four gun-rights groups dominate; Hawaii unheard. Headline calls it a win and uses the nickname. Self-defense framing, no harm data.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Justice Department suits and rollbacks against gun laws",
+  "date": "2026-07-01",
+  "title": "DOJ targets Spanberger, Newsom gun laws with twin lawsuits after SCOTUS affirms Second Amendment rights",
+  "url": "https://www.foxnews.com/politics/doj-targets-spanberger-newsom-gun-laws-twin-lawsuits-scotus-affirms-second-amendment-rights",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": -1,
+  "note": "Mostly DOJ officials, Republican lawmakers and gun groups quoted. Uses 'so-called' and 'targets'. No violence figures; state officials' safety claims pass unchecked.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": -1,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-12-02",
+  "title": "Sotomayor hit with back-to-back fact-checks during landmark Second Amendment showdown",
+  "url": "https://www.foxnews.com/politics/sotomayor-hit-back-to-back-fact-checks-landmark-second-amendment-showdown",
+  "voices": 0,
+  "scrutiny": -1,
+  "words": -1,
+  "context": 0,
+  "note": "Tests only the justice's figures, with rebuttals from the challengers' lawyer. Headline and verbs frame her as wrong. Adds RAND and FBI numbers.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-12-03",
+  "title": "Parkland survivor, gun rights advocates face off at Supreme Court: 'Common use' or 'unusually dangerous'?",
+  "url": "https://www.foxnews.com/politics/common-use-unusually-dangerous-parkland-survivor-gun-rights-advocates-face-off-supreme-court",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Three supporters and three opponents of the bans quoted. Adds child-death and rifle-homicide figures; some claims go unchecked on both sides.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-12-02",
+  "title": "Supreme Court takes on make-or-break gun test, pitting 'common use' against 'unusually dangerous' for AR-15s",
+  "url": "https://www.foxnews.com/politics/supreme-court-takes-make-or-break-gun-test-pitting-common-use-against-unusually-dangerous-ar-15s",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": 0,
+  "note": "Challengers' backers get most quotes, with Connecticut's attorney general the main counter. Wording treats the common-use claim as settled; background covers both sides.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Supreme Court gun rulings and orders (Hemani, Wolford, Maryland carry denial)",
+  "date": "2026-06-25",
+  "title": "Another One Bites the Dust: SCOTUS Strikes Down Hawaii's Concealed Carry Gun Control",
+  "url": "https://www.breitbart.com/2nd-amendment/2026/06/25/another-one-bites-the-dust-scotus-strikes-down-hawaiis-concealed-carry-gun-control/",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": -1,
+  "note": "Only the majority opinion is quoted; dissents and Hawaii omitted. Headline treats it as another defeat for gun control. No harm context.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-06-30",
+  "title": "SCOTUS to Weigh Whether AR-15s Protected by 2nd, 14th Amendments",
+  "url": "https://www.breitbart.com/2nd-amendment/2026/06/30/scotus-to-weigh-whether-ar-15s-protected-2nd-14th-amendments/",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": -1,
+  "note": "Quotes a Second Amendment Foundation founder only. Calls the laws bans and scare-quotes the term assault weapons. Background is earlier rights wins.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Justice Department suits and rollbacks against gun laws",
+  "date": "2026-07-01",
+  "title": "Trump DOJ Sues Virginia For 'Unconstitutional Weapons Bans'",
+  "url": "https://www.breitbart.com/2nd-amendment/2026/07/01/trump-doj-sues-virginia-for-unconstitutional-weapons-bans/",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": -1,
+  "note": "Sole quote is the DOJ official; Virginia's reasons absent. Says the governor signed 'anyway'. No data on harm or the law's terms.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-12-02",
+  "title": "SCOTUS: Justice Gorsuch Counters Anti AR-15 Arguments by Noting Revolvers Were Once Considered 'Unusually Dangerous'",
+  "url": "https://www.breitbart.com/2nd-amendment/2026/12/02/scotus-justice-gorsuch-counters-anti-ar-15-arguments-by-noting-revolvers-were-once-considered-unusually-dangerous/",
+  "voices": -1,
+  "scrutiny": -1,
+  "words": -1,
+  "context": -1,
+  "note": "Gorsuch and Alito carry the piece; the ban defender's missing study is highlighted. Headline says the justice counters the other side. No harm background.",
+  "second": {
+   "voices": -1,
+   "scrutiny": -1,
+   "words": 0,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-12-02",
+  "title": "SCOTUS: Attorney Defending 'Assault Weapons' Bans Suggests the Glock 19 Holds 'Fewer Than Ten' Rounds",
+  "url": "https://www.breitbart.com/politics/2026/12/02/scotus-attorney-defending-assault-weapons-bans-suggests-glock-19-holds-fewer-than-ten-rounds/",
+  "voices": 0,
+  "scrutiny": -1,
+  "words": -1,
+  "context": -1,
+  "note": "Both Prelogar and Alito quoted, but only her slip is scrutinised. Wording stresses what she did not know. No harm or regulation background.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Milwaukee mosque attack and gun debate",
+  "date": "2026-12-12",
+  "title": "That Didn't Take Long: Milwaukee's Democrat Mayor Focuses on 'Gun Access' After Mosque Attack",
+  "url": "https://www.breitbart.com/2nd-amendment/2026/12/12/that-didnt-take-long-milwaukees-democrat-mayor-focuses-on-gun-access-after-mosque-attack/",
+  "voices": 0,
+  "scrutiny": -1,
+  "words": -1,
+  "context": -1,
+  "note": "Mayor and police chief quoted; the mayor's gun-access remark is faulted for ignoring the armed civilian. Only self-defense context is given.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "washington-times",
+  "event": "Supreme Court AR-15 ban cases (June grant, Dec 2 argument)",
+  "date": "2026-12-02",
+  "title": "Sotomayor takes on AR-15 defenders as Supreme Court hears arguments on ban",
+  "url": "https://www.washingtontimes.com/news/2026/dec/2/ar-15-goes-trial-supreme-court/",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Quotes justices and both lawyers; adds Sandy Hook and handgun-death comparison. Own wording is mixed: harsh on the rifle and on the justice.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Supreme Court gun rulings and orders (Hemani, Wolford, Maryland carry denial)",
+  "date": "2026-06-18",
+  "title": "Supreme Court unanimously limits use of gun law used to prosecute Hunter Biden",
+  "url": "https://www.foxnews.com/politics/supreme-court-unanimously-limits-use-gun-law-used-prosecute-hunter-biden",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Quotes only gun-rights groups plus the concurring justice; no gun-limit voice. Wording is plain, and the ruling's narrow scope and the court's own limits are stated.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Justice Department suits and rollbacks against gun laws",
+  "date": "2026-08-04",
+  "title": "Maryland synagogue sues county over law restricting concealed carry near houses of worship",
+  "url": "https://www.foxnews.com/media/maryland-synagogue-sues-county-law-restricting-concealed-carry-houses-worship",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Plaintiffs, their lawyer and the DOJ official come first; the council president defends the law last. Attack claims in the complaint go unchecked, county reasoning is included.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Supreme Court gun rulings and orders (Hemani, Wolford, Maryland carry denial)",
+  "date": "2026-06-18",
+  "title": "SCOTUS Rules Against Ban on Gun Possession for Marijuana User",
+  "url": "https://www.breitbart.com/2nd-amendment/2026/06/18/scotus-rules-against-ban-on-gun-possession-for-marijuana-user/",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": -1,
+  "context": 0,
+  "note": "Mostly the justice's argument-day remarks; the government appears only through one question. Calls the statute a gun ban. Gives statute and case facts, no harm data.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Justice Department suits and rollbacks against gun laws",
+  "date": "2026-08-04",
+  "title": "Synagogue Sues Montgomery County Over House of Worship Carry Ban",
+  "url": "https://www.breitbart.com/2nd-amendment/2026/08/04/synagogue-sues-montgomery-county-over-house-of-worship-carry-ban/",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": -1,
+  "note": "Only the lawsuit and a DOJ official are quoted; the county's reasons are absent. Uses gun control and ban wording. Background is solely the self-defense argument.",
+  "second": {
+   "voices": -1,
+   "scrutiny": -1,
+   "words": 0,
+   "context": -1
+  }
+ }
+]

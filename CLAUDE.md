@@ -97,6 +97,15 @@ Rules for writing articles are in `EDITORIAL_STYLE.md`. **Read it before writing
 - `_plugins/coverage_meter.rb` turns `coverage` into `page.meter`. `_includes/perspectives.html` renders it on articles, and `article-card.html` shows the label. Articles with no `perspectives` show "Not assessed".
 - Pages: `/pages/media-bias/` (chart), `/pages/outlets/` (search, `assets/js/outlets.js`), `/pages/coverage-method/` (how the meter works).
 
+### Bias by issue
+
+Rules for scoring are in `ISSUE_SCORING.md`. **Read it before adding or changing any score.**
+
+- `_data/issues.yml`: the issues and the two ends of each scale. `_data/issue_scores/<issue>.json`: one entry per outlet news story, with four marks from the first scorer, the blind second scorer's marks under `second`, and `left_out` on stories that do not count.
+- `_plugins/issue_scores.rb` averages the marks into `site.data.issue_views`, `fingerprints` and `issue_checks`. An outlet gets no dot with fewer than 5 stories or only one event.
+- Pages: `/pages/bias-by-issue/` (outlets on each issue), `/pages/hot-issues/` (current contested articles, plus how outlets told the same event), and "How it leans by issue" on `/pages/outlets/` cards.
+- `_scripts/issue_scores.py blind|merge` runs the second scoring.
+
 ### Corrections
 
 `correction:` (date, was, now) in article front matter shows a notice on the article and adds it to the log on `/pages/corrections/`. `old_urls:` on a renamed article creates redirects (`_plugins/old_urls.rb`).

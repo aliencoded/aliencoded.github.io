@@ -1,0 +1,47 @@
+---
+layout: page-layout
+title: Bias by Issue
+permalink: /pages/bias-by-issue/
+description: How news outlets lean on specific issues, with the stories behind every dot.
+content-category: bias-by-issue
+---
+<p>An outlet can lean one way on guns and another on Gaza. Pick an issue to see where outlets fall. Open an outlet to read the stories behind its dot.</p>
+
+<p class="notice"><strong>This is an early test.</strong> It covers a few outlets, {{ site.data.issue_views.size }} issues and a small number of stories. AI did the scoring using <a href="#how">a fixed checklist</a>. Treat it as a starting point for checking, not a verdict.</p>
+
+<div class="issue-tabs" role="group" aria-label="Issue" hidden>
+  {% for v in site.data.issue_views %}<button type="button" data-issue="{{ v.id }}" aria-pressed="false">{{ v.name }}</button>{% endfor %}
+</div>
+
+{% for v in site.data.issue_views %}
+<section class="issue-view" id="{{ v.id }}" data-issue-view="{{ v.id }}">
+  <h2>{{ v.name }}</h2>
+  {% if v.outlets.size > 0 %}
+  <div class="track-row track-row--ends"><span></span><span class="track-ends"><span>← {{ v.low }}</span><span>{{ v.high }} →</span></span></div>
+  {% for o in v.outlets %}
+  <details class="track-item">
+    <summary class="track-row"><span class="track-row__name">{{ o.name | escape }}</span>
+      {% assign label = o.summary | append: ", from " | append: o.count | append: " stories" %}
+      {% include issue-track.html pos=o.pos from=o.from width=o.width label=label %}</summary>
+    <p><strong>{{ o.summary }}.</strong> Based on {{ o.count }} stories about {{ o.events }} events. A wide bar means its stories varied a lot.</p>
+    {% include issue-stories.html stories=o.stories show="event" %}
+  </details>
+  {% endfor %}
+  {% endif %}
+  {% if v.thin.size > 0 %}<p class="perspectives__note">Tested, but not enough evidence yet: {% for o in v.thin %}{{ o.name | escape }} ({{ o.count }}){% unless forloop.last %}, {% endunless %}{% endfor %}.</p>{% endif %}
+  {% if v.events.size > 0 %}<p><a href="{{ '/pages/hot-issues/' | relative_url }}#{{ v.id }}">Compare how outlets told the same story</a></p>{% endif %}
+</section>
+{% endfor %}
+
+<h2 id="how">How we score</h2>
+<p>We choose news events first, then find each outlet's own report on them. Where an outlet skipped those events, we add its own reports on the same issue. Opinion pieces and wire copy do not count. Each report gets four marks: whose voices come first, whose claims are tested, whether the wording is loaded, and what background is given or left out. The dot is the average. No outlet gets a dot with fewer than five stories or only one event.</p>
+{% assign c = site.data.issue_checks %}{% if c %}<p>Two AI scorers marked each story separately, and neither saw the other's marks. We use the average. Across {{ c.stories }} stories they gave the same mark {{ c.same }}% of the time{% if c.opposite > 0 %} and opposite marks {{ c.opposite }} time{% if c.opposite != 1 %}s{% endif %} out of {{ c.marks }}{% else %} and never gave opposite marks{% endif %}. We left out stories the second scorer judged to be commentary or not really about the issue.</p>{% endif %}
+<h3>What this cannot tell you</h3>
+<ul>
+  <li><strong>The middle is not the truth.</strong> If the facts favor one side, honest reporting will too.</li>
+  <li><strong>A few stories are not a whole newsroom.</strong> More evidence will move some dots.</li>
+  <li><strong>Some outlets are missing</strong> because their sites block the tools we use to read them. That includes The New York Times, The Guardian, AP, Reuters and BBC News.</li>
+  <li><strong>AI can be biased too.</strong> Two AI scorers can share the same blind spot, and their reading tools sometimes condense an article. Every story is linked so you can disagree with us.</li>
+</ul>
+<p>For overall left and right placements, see the <a href="{{ '/pages/media-bias/' | relative_url }}">Media Bias Chart</a>.</p>
+<script src="{{ '/assets/js/issue-tabs.js' | relative_url }}" defer></script>

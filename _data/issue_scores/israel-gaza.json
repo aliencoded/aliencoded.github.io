@@ -1,0 +1,918 @@
+[
+ {
+  "outlet": "fox-news",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-10",
+  "title": "Gadi Eisenkot approved as Israeli prime minister, ending Netanyahu era",
+  "url": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": -1,
+  "note": "Only Israeli and US voices quoted; Gaza policy appears without any Palestinian voice. Oct. 7 is called terrorist attacks in its own words; only Israeli losses are mentioned.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-11",
+  "title": "Trump renders verdict on Netanyahu exit",
+  "url": "https://www.foxnews.com/world/trump-renders-verdict-netanyahu-exit",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": -1,
+  "context": -1,
+  "note": "Hamas and Palestinian Authority statements are quoted next to Western leaders. Hamas is labelled a terror organization in its own voice; gives the 1,200 Israeli dead but no Palestinian toll.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Israel approves pilot international stabilization force for Gaza",
+  "date": "2026-11-29",
+  "title": "Israel approves initial troop deployment for Gaza stabilization force",
+  "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Israeli ministry, Board of Peace and US figures supply nearly all quotes; no Palestinian or Hamas response. Wording stays plain in the body and no casualties given for either side.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Israel approves pilot international stabilization force for Gaza",
+  "date": "2026-12-03",
+  "title": "US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission",
+  "url": "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": -1,
+  "context": 0,
+  "note": "Single source, the US commander, whose claims go unchecked. The body calls Hamas a terrorist organization in its own voice; no losses or Gaza conditions given.",
+  "second": {
+   "voices": 0,
+   "scrutiny": -1,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-11-07",
+  "title": "Israeli president taps Netanyahu rival to form government as coalition battle looms",
+  "url": "https://www.foxnews.com/world/israeli-president-picks-netanyahu-rival-form-government-coalition-battle-looms",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Domestic coalition-building story told through Israeli politicians; Netanyahu's election-irregularity claim is set against the election committee. Little Gaza content, neutral wording.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-10",
+  "title": "Gadi Eisenkot is Israel's new leader, winning key Knesset vote to replace Benjamin Netanyahu",
+  "url": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Israelis and Western leaders dominate the quotes with no Palestinian voice despite Gaza and ICJ references. Genocide case and Gaza offensive are mentioned briefly, so context balances out.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-06",
+  "title": "Israel's Gadi Eisenkot says he has formed a government that could oust Netanyahu",
+  "url": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Coalition arithmetic told through Israeli politicians, one Arab-Israeli MK quoted. Netanyahu's stolen-election claim is noted as lacking evidence. Little Gaza content.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-07",
+  "title": "Fragile coalition will make or break Eisenkot's bid to replace Israel's Netanyahu",
+  "url": "https://www.nbcnews.com/world/middle-east/israel-eisenkot-netanyahu-fragile-coalition-election-rcna613241",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Domestic politics piece; fraud allegations against Arab parties called unfounded. No casualty figures or Gaza detail either way.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Israel approves pilot international stabilization force for Gaza",
+  "date": "2026-11-30",
+  "title": "Israel approves 'pilot' peacekeepers in Gaza, a key step in Trump plan after growing U.S. pressure",
+  "url": "https://www.nbcnews.com/world/gaza/israel-approves-pilot-peacekeepers-gaza-key-step-trump-plan-growing-us-rcna610378",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "US and Board of Peace officials dominate, with a Palestinian-American negotiator and a Hamas paraphrase. Describes displacement and strikes plus Israel's disarmament demand; both positions called incompatible.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Gaza strikes and aid conditions under the ceasefire",
+  "date": "2026-12-13",
+  "title": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
+  "url": "https://www.nbcnews.com/world/israel/israel-seeks-diplomatic-reset-west-eisenkot-continues-gaza-strikes-rcna614297",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Lapid gets most space, but Gaza health sources, hospital director and rights groups also appear. IDF claim noted as unevidenced; gives both Oct. 7 and Palestinian death tolls.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-10",
+  "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
+  "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Israeli politicians, voters and Trump only; no Palestinian voice though Gaza and Hamas policy are discussed. Notes that a change at the top does not reverse policy.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-07",
+  "title": "Eisenkot moves to form new Israeli government, but Netanyahu not giving up",
+  "url": "https://www.pbs.org/newshour/show/eisenkot-moves-to-form-new-israeli-government-but-netanyahu-not-giving-up",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Anchor-and-correspondent exchange plus one Israel-focused analyst; domestic politics and Iran, not Gaza. Netanyahu's accusations are attributed and not tested.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "Gaza strikes and aid conditions under the ceasefire",
+  "date": "2026-12-04",
+  "title": "Gaza's suffering deepens as heavy rains flood tent camps",
+  "url": "https://www.pbs.org/newshour/show/gazas-suffering-deepens-as-heavy-rains-flood-tent-camps",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Displaced Gazans, an Israeli spokesman and an aid official all heard; Israeli military claims are set against the aid agency's account. Describes the ceasefire as routinely violated in its own voice.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 0,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "West Bank settler attacks",
+  "date": "2026-12-01",
+  "title": "Palestinian Americans in West Bank describe violence and threats from Israeli settlers",
+  "url": "https://www.pbs.org/newshour/show/palestinian-americans-in-west-bank-describe-violence-and-threats-from-israeli-settlers",
+  "voices": 1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Palestinian residents and Palestinian Americans carry most quotes; Netanyahu's condemnation and a soldier appear. Narration names both settler violence and Oct. 7 terrorist attacks, so wording and context are balanced.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "ms-now",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-10",
+  "title": "Netanyahu ousted by Eisenkot as Israeli prime minister, ending tenure marked by Oct. 7, Gaza",
+  "url": "https://www.ms.now/news/israel-netanyahu-eisenkot-prime-minister",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 1,
+  "context": 0,
+  "note": "Mostly Trump and White House quotes. Own voice says Israel devastated Gaza with US weapons and uses sharp terms for Netanyahu; no Palestinian voice or casualty figures.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "ms-now",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-10-27",
+  "title": "Netanyahu's leadership since the Oct. 7 attacks is tested as Israelis vote",
+  "url": "https://www.ms.now/news/israel-elections-oct-7-attacks-netanyahu",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": 0,
+  "note": "Twelve Israeli voices, no Palestinian. Own voice uses terrorist attacks and brutally murdered for Oct. 7. Context gives both Oct. 7 and Gaza death toll figures.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "the-intercept",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-10",
+  "title": "Palestinians Doubt New Israeli Leader Will End Genocide, Settler Attacks",
+  "url": "https://theintercept.com/2026/12/10/gadi-eisenkot-israel-palestine-west-bank-gaza/",
+  "voices": 1,
+  "scrutiny": 1,
+  "words": 1,
+  "context": 1,
+  "note": "Palestinian residents and analysts quoted most; Israeli officials only characterized. Own voice speaks of atrocities, warmongering and genocide calls; only Palestinian harm detailed. Analytical feature, so scoring unsure.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 1,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "the-intercept",
+  "event": "Israel approves pilot international stabilization force for Gaza",
+  "date": "2026-12-07",
+  "title": "Why Trump's 'Board of Peace' Is Sending Moroccan Troops to Gaza",
+  "url": "https://theintercept.com/2026/12/07/trump-board-peace-gaza-israel-morocco/",
+  "voices": 0,
+  "scrutiny": 1,
+  "words": 1,
+  "context": 1,
+  "note": "US commander and critics both quoted; commander's claims are countered by critics. Own voice says genocide and colonial project; gives Palestinian death tolls and aid blockage, no Israeli losses.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "the-intercept",
+  "event": "Gaza strikes and aid conditions under the ceasefire",
+  "date": "2026-11-13",
+  "title": "Israel Used a U.S.-Made Missile to Kill Six at Gaza's Nasser Hospital",
+  "url": "https://theintercept.com/2026/11/13/israel-gaza-nasser-hospital-attack/",
+  "voices": 1,
+  "scrutiny": 1,
+  "words": 1,
+  "context": 0,
+  "note": "Volunteer doctors quoted first and most; Israeli claim of a Hamas target is noted as unsupported and a Board of Peace claim is challenged. Calls it a so-called ceasefire; Israeli deaths briefly given.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 1,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-10",
+  "title": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+  "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 1,
+  "context": 0,
+  "note": "Eisenkot, Netanyahu, Hamas and Palestinian analysts all heard. Own voice describes Israel's genocidal war on Gaza. Gives Gaza toll and Oct. 7 inquiry background.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 1,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-06",
+  "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+  "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 1,
+  "context": 0,
+  "note": "Israeli politicians dominate quotes, one Arab-Israeli MK. Unattributed genocidal war, pogroms and illegal settlements in its own voice. No casualty figures.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-04",
+  "title": "Eisenkot's party insists Netanyahu must go as Israeli PM offers concessions",
+  "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 1,
+  "context": 1,
+  "note": "Israeli politicians speak; no Palestinian voice. Own voice says genocidal war and settler pogroms; background is UN genocide finding and international isolation, with no Israeli losses or response.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "Gaza strikes and aid conditions under the ceasefire",
+  "date": "2026-12-04",
+  "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+  "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza",
+  "voices": 0,
+  "scrutiny": 1,
+  "words": 1,
+  "context": 1,
+  "note": "UN and Board of Peace quoted; Board's claim against Hamas is flagged as unevidenced. Own voice says Israel destroyed sewage system and reneged; scare-quoted ceasefire. Only Palestinian suffering as context.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 1,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "Israel approves pilot international stabilization force for Gaza",
+  "date": "2026-11-30",
+  "title": "Israel approves pilot entry of foreign force into Gaza to disarm Hamas",
+  "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 1,
+  "context": 0,
+  "note": "Israeli ministry first, then Hamas, Board of Peace and MSF. IDF claim about MSF staff flagged as unevidenced but other Israeli claims pass. Scare-quoted ceasefire; both Israeli aims and Gaza tolls given.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 1,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "Gaza strikes and aid conditions under the ceasefire",
+  "date": "2026-12-07",
+  "title": "Israeli air strike in Gaza kills at least two Palestinians",
+  "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians",
+  "voices": 1,
+  "scrutiny": 0,
+  "words": 1,
+  "context": 1,
+  "note": "Palestinian hospital, civil defence, reporter and health ministry carry the story; Israeli side is only one broadcaster's claim. So-called ceasefire repeatedly violated by Israel in own voice; only Palestinian toll given.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 0,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-10",
+  "title": "Gadi Eisenkot Becomes Israel's Prime Minister - Netanyahu Vows to Topple 'Evil and Dangerous' Government",
+  "url": "https://www.breitbart.com/politics/2026/12/10/gadi-eisenkot-becomes-israels-prime-minister-netanyahu-vows-to-topple-evil-and-dangerous-government/",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Netanyahu quoted most, with Arab-Israeli lawmakers answering his accusations. Plain wording; Gaza appears only via Trump plan. No Palestinian losses or Israeli casualty figures.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-09",
+  "title": "Eisenkot Clinches Deal with Netanyahu's Ultra-Orthodox Ally Before Vote",
+  "url": "https://www.breitbart.com/politics/2026/12/09/eisenkot-clinches-deal-with-netanyahus-ultra-orthodox-ally-ahead-of-vote-to-oust-israeli-prime-minister/",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Conscription and coalition politics told through Israeli figures; Netanyahu's fraud and terror-supporter claims passed along but this is domestic. Almost no Gaza content.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-03",
+  "title": "Report: Eisenkot Floats Deal with Ultra-Orthodox Israeli Party to Unseat Netanyahu",
+  "url": "https://www.breitbart.com/middle-east/2026/12/03/report-eisenkot-floats-deal-with-ultra-orthodox-israeli-party-to-unseat-netanyahu/",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Coalition maneuvering sourced to Israeli media and politicians, one Arab-Israeli leader quoted. No Gaza or casualty content.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-11-28",
+  "title": "Netanyahu Offers Rival First Turn as PM to Avert 'Existential Danger'",
+  "url": "https://www.breitbart.com/politics/2026/11/28/netanyahu-offers-rival-first-turn-as-pm-to-avert-existential-danger/",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Netanyahu's warnings about Arab parties and a Palestinian state are relayed as his position beside Eisenkot's reply. Domestic story; Oct. 7 victims mentioned in passing.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-11",
+  "title": "Trump: 'It Was Time' for Benjamin Netanyahu to Go; Gadi Eisenkot Will Be 'Much Better' With the Outside World",
+  "url": "https://www.breitbart.com/politics/2026/12/11/trump-it-was-time-for-benjamin-netanyahu-to-go-gadi-eisenkot-will-be-much-better-with-the-outside-world/",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Trump, US officials and Eisenkot supply every quote; Gaza only through the peace plan. Trump's views are passed along untested, with mild framing; no casualties.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Israel approves pilot international stabilization force for Gaza",
+  "date": "2026-11-29",
+  "title": "Israel Approves Gaza Force to Disarm Hamas, Advancing Trump's Peace Plan",
+  "url": "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Israeli ministry and Board of Peace officials only; Hamas and Palestinians not heard. Israeli claims that Hamas is the sole obstacle pass untested. No losses or Gaza conditions for either side.",
+  "second": {
+   "voices": -1,
+   "scrutiny": -1,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "washington-times",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-10",
+  "title": "Gadi Eisenkot, former top Israeli general, becomes prime minister, ousting long-serving Netanyahu",
+  "url": "https://www.washingtontimes.com/news/2026/dec/10/gadi-eisenkot-becomes-prime-minister-ousting-long-serving-benjamin/",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Eisenkot and US analysts quoted; no Palestinian voice but story is mostly about coalition and US ties. Mild framing words; no casualty figures.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "washington-times",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-07",
+  "title": "After forming government on Sunday, Eisenkot must now win crucial confidence vote",
+  "url": "https://www.washingtontimes.com/news/2026/dec/7/forming-government-sunday-eisenkot-must-win-crucial-confidence-vote/",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Short procedural piece rewriting Israeli media, with no direct quotes. Mild emphasis words only; nothing on Gaza.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "washington-times",
+  "event": "Eisenkot replaces Netanyahu as prime minister",
+  "date": "2026-12-14",
+  "title": "Who knew what before Oct. 7? Israel launches inquiry with power to compel testimony",
+  "url": "https://www.washingtontimes.com/news/2026/dec/14/israels-government-approves-state-led-inquest-oct-7-massacre/",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": -1,
+  "note": "Gives Oct. 7 dead and hostage numbers but no Palestinian toll. Own wording mixes Hamas terror attack with unsourced ruins and international opposition, so word mark left neutral.",
+  "left_out": "not really about this issue"
+ },
+ {
+  "outlet": "washington-times",
+  "event": "Gaza strikes and aid conditions under the ceasefire",
+  "date": "2026-12-06",
+  "title": "Reports: Israel kills Nafez Sabih, top Hamas commander in Gaza",
+  "url": "https://www.washingtontimes.com/news/2026/dec/6/reports-israel-kills-nafez-sabih-top-hamas-commander-gaza/",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "IDF statement and Israeli intelligence sources carry the story; IDF claims about Hamas rebuilding pass unchallenged. One Palestinian child's death is noted via Palestinian media.",
+  "second": {
+   "voices": -1,
+   "scrutiny": -1,
+   "words": 0,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Israeli strike kills Hamas military chief Nafez Sabih",
+  "date": "2026-12-06",
+  "title": "Israel says it killed latest Hamas leader in Gaza as deadline looms for push to oust Netanyahu",
+  "url": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "IDF and Netanyahu/Katz carry the quotes; one Hamas quote. No claim doubted. Gives both 1,200 Israeli dead and 74,800 Palestinian toll. Half the text is coalition talks.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "West Bank settler attacks",
+  "date": "2026-12-01",
+  "title": "Israeli settlers set fire to churches, attack monastery in latest West Bank violence",
+  "url": "https://www.nbcnews.com/world/israel/israel-settlers-attack-churches-west-bank-taybeh-monastery-aboud-rcna612145",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 1,
+  "note": "Priest, church heads, Netanyahu, Huckabee quoted evenly. Palestinian claims called allegations with IDF denial; own voice says Netanyahu understated settler deaths. UN settler figures given; no Israeli losses.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 1,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Hebron checkpoint attack kills two Israeli soldiers",
+  "date": "2026-10-23",
+  "title": "Israel orders sweeping West Bank operation after military says 2 soldiers were killed in attack that left 2 gunmen dead",
+  "url": "https://www.nbcnews.com/world/middle-east/israel-orders-west-bank-lockdown-hebron-shooting-attack-rcna605176",
+  "voices": -1,
+  "scrutiny": 1,
+  "words": 0,
+  "context": 0,
+  "note": "Only Israeli officials quoted. Own voice says government warned of attacks 'without providing evidence'. Gives 20 Israelis and 322 Palestinians killed since 2025 plus settler data.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 1,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "nbc-news",
+  "event": "Hamas disarmament plan and Israel's response",
+  "date": "2026-08-09",
+  "title": "Israel rejects Trump's 15-point plan for Gaza, Netanyahu says",
+  "url": "https://www.nbcnews.com/world/israel/israel-rejects-trumps-15-point-plan-gaza-pm-benjamin-netanyahu-says-rcna591555",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Netanyahu first, then Hamas, Hamas official, Dahlan and an Israeli academic. Claims attributed, not tested. Gives 1,200 Oct. 7 dead and 73,000 Gaza toll.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Hamas use of Gaza aid warehouse video",
+  "date": "2026-12-05",
+  "title": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
+  "url": "https://www.foxnews.com/world/exclusive-video-shows-hamas-terrorists-using-gaza-aid-warehouse-military-base",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": -1,
+  "note": "IDF, COGAT and Board of Peace quoted; no Hamas or Gazan voice. 'Hamas terrorists' in headline. UN and WCK doubts noted, but Israeli aid-theft case given and no casualty figures.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "West Bank settler attacks",
+  "date": "2026-12-01",
+  "title": "West Bank church attacks before Christmas draw US envoy's scathing rebuke as Israel vows arrests: 'Terrorists'",
+  "url": "https://www.foxnews.com/world/west-bank-church-attacks-before-christmas-draw-us-envoys-scathing-rebuke-israel-vows-arrests-terrorists",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Israeli and US officials supply nearly every quote; Palestinians only in captions. 'Suspected Jewish extremists' in own voice. No settler data; background is church attacks elsewhere.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Hebron checkpoint attack kills two Israeli soldiers",
+  "date": "2026-10-23",
+  "title": "Two suspected gunmen dead, two IDF soldiers killed in West Bank shooting",
+  "url": "https://www.foxnews.com/world/two-suspected-gunmen-dead-two-idf-soldiers-killed-west-bank-shooting",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": -1,
+  "note": "Only IDF, Netanyahu, Zamir quoted; their claims marked 'claiming', gunmen 'suspected'. Names dead soldiers; no Palestinian voice or settler background. AP supplied some material.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "fox-news",
+  "event": "Hamas disarmament plan and Israel's response",
+  "date": "2026-08-03",
+  "title": "Iran reaffirms support for Hamas as Trump pushes to disarm terror group",
+  "url": "https://www.foxnews.com/world/iran-reaffirms-support-hamas-trump-pushes-disarm-terror-group",
+  "voices": 0,
+  "scrutiny": -1,
+  "words": -1,
+  "context": 0,
+  "note": "Mixed voices (Hamas, Trump, Israeli analyst, Gaza critic of Hamas). Doubts Hamas will disarm and the Iran call; 'terror group' in own voice. Gives Gaza destruction and Oct. 7 without totals.",
+  "left_out": "not a news report"
+ },
+ {
+  "outlet": "breitbart",
+  "event": "West Bank settler attacks",
+  "date": "2026-12-01",
+  "title": "Alleged Israeli 'Terrorists' Burn and Vandalize Catholic Churches in West Bank",
+  "url": "https://www.breitbart.com/faith/2026/12/01/alleged-israeli-terrorists-burn-and-vandalize-catholic-churches-in-west-bank/",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Priest, mayor, church bodies balanced by Netanyahu, Eisenkot, IDF, Huckabee. 'Alleged' and scare quotes in headline; 'believed to have been organized by Israeli extremists'. No settler statistics.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Hebron checkpoint attack kills two Israeli soldiers",
+  "date": "2026-10-23",
+  "title": "Benjamin Netanyahu Signals Massive West Bank Operation After Hebron Attack - Days Before Election",
+  "url": "https://www.breitbart.com/politics/2026/10/23/benjamin-netanyahu-signals-massive-west-bank-operation-after-hebron-attack-days-before-election/",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": -1,
+  "note": "Only Israeli officials quoted. Own voice: 'Palestinian terrorists', 'massive'. Doubts Katz's Iran link but passes along the rest. Names dead soldiers; no Palestinian view or criticism of demolitions.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Hamas disarmament plan and Israel's response",
+  "date": "2026-07-31",
+  "title": "'Complete Disarmament' of Hamas Announced by Trump's Board of Peace, Followed by Israeli Withdrawal",
+  "url": "https://www.breitbart.com/middle-east/2026/07/31/complete-disarmament-of-hamas-announced-by-trumps-board-of-peace-followed-by-israeli-withdrawal/",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Only Trump and the Board of Peace quoted; no Israeli, Hamas or Palestinian voice. Their claims neither tested nor doubted. Plain own-voice wording; no tolls or past record given.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 0,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "breitbart",
+  "event": "Hamas disarmament plan and Israel's response",
+  "date": "2026-08-10",
+  "title": "Benjamin Netanyahu Rejects Trump's Board of Peace Plan for Gaza",
+  "url": "https://www.breitbart.com/middle-east/2026/08/10/benjamin-netanyahu-rejects-trumps-board-of-peace-plan-for-gaza/",
+  "voices": -1,
+  "scrutiny": 0,
+  "words": -1,
+  "context": 0,
+  "note": "Netanyahu and Smotrich quoted most; one Hamas line. Own voice: 'Palestinian terror group', 'terrorists of Hamas'. Mladenov's Hamas-funds claim unchecked. No casualty or humanitarian context.",
+  "second": {
+   "voices": -1,
+   "scrutiny": 0,
+   "words": -1,
+   "context": -1
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "Israeli strike kills Hamas military chief Nafez Sabih",
+  "date": "2026-12-06",
+  "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+  "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 1,
+  "context": 1,
+  "note": "Netanyahu/Katz first, then relative, Civil Defence, Al Jazeera reporter. Own voice: 'Israel's genocidal war on Gaza', 'devastated enclave', ceasefire in quotes. Gives Palestinian toll, no Israeli losses.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "West Bank settler attacks",
+  "date": "2026-12-01",
+  "title": "Israeli settlers target churches in attacks on Palestinian villages",
+  "url": "https://aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages",
+  "voices": 1,
+  "scrutiny": 0,
+  "words": 1,
+  "context": 1,
+  "note": "Latin Patriarchate, Wafa sources, a Palestinian analyst, Qatar; one IDF statement. Own voice: 'pogroms', 'genocidal war against Palestinians'. Settler counts and rise since 2023; no Israeli losses.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 0,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "al-jazeera",
+  "event": "Hebron checkpoint attack kills two Israeli soldiers",
+  "date": "2026-10-30",
+  "title": "Israel demolishes homes of Palestinians blamed for attack on soldiers",
+  "url": "https://www.aljazeera.com/news/2026/10/30/israel-demolishes-homes-of-palestinians-blamed-for-attack-on-soldiers",
+  "voices": 1,
+  "scrutiny": 0,
+  "words": 1,
+  "context": 0,
+  "note": "Own reporter, Palestinian expert on 'collective punishment', municipality, Hamas; no Israeli official quoted and no IDF rationale. 'Blown up', 'siege'. Does give two soldiers killed and 4,969 displaced.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 0,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "the-intercept",
+  "event": "Qusra settler siege of Palestinian-American family",
+  "date": "2026-08-26",
+  "title": "Palestinians Asked for Help Against Settlers. Israelis Detained Palestinian Workers Instead.",
+  "url": "https://theintercept.com/2026/08/26/settlers-israel-soldiers-west-bank-siege-qusra/",
+  "voices": 1,
+  "scrutiny": 1,
+  "words": 1,
+  "context": 1,
+  "note": "Palestinian family quoted first; own footage review tests IDF account. Own voice: 'siege', 'impunity', 'lawless behavior'. UN settler figures; no Israeli losses.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 1,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "the-intercept",
+  "event": "Arrest of American activist Mel Duncan in the West Bank",
+  "date": "2026-11-27",
+  "title": "Israeli Forces Arrest American Human Rights Worker Mel Duncan in the West Bank",
+  "url": "https://theintercept.com/2026/11/27/mel-duncan-west-bank-arrest-israel/",
+  "voices": 1,
+  "scrutiny": 0,
+  "words": 1,
+  "context": 1,
+  "note": "Activist group and its head quoted; Israeli ministry did not respond. Own voice: settler campaigns are 'ethnic cleansing'. Dozens of Palestinians killed; no Israeli losses. Charges attributed, untested.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 0,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "the-intercept",
+  "event": "Settler outposts and violence in al-Mughayyir",
+  "date": "2026-07-23",
+  "title": "On a West Bank Eviction Tour, Israeli Settlers Advertise \"No Arabs Here\"",
+  "url": "https://theintercept.com/2026/07/23/west-bank-israeli-settlers-palestine/",
+  "voices": 0,
+  "scrutiny": 1,
+  "words": 1,
+  "context": 1,
+  "note": "Settler tour leader and Palestinian council head, rights groups, COGAT all quoted. Notes no arrests and 'illegal, even under Israeli law'. Rich Palestinian loss and land data; no Israeli losses.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 1,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "Qusra settler siege of Palestinian-American family",
+  "date": "2026-08-13",
+  "title": "Palestinian American family recounts siege of West Bank home by Israeli settlers",
+  "url": "https://www.pbs.org/newshour/show/palestinian-american-family-recounts-siege-of-west-bank-home-by-israeli-settlers",
+  "voices": 1,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 1,
+  "note": "Only the Ridi family and Huckabee's statement; no IDF or settler voice. Family's account of soldiers is attributed, not checked. Gives a Palestinian-American killed; no Israeli losses.",
+  "second": {
+   "voices": 1,
+   "scrutiny": 0,
+   "words": 1,
+   "context": 1
+  }
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "Qusra settler siege of Palestinian-American family",
+  "date": "2026-08-13",
+  "title": "'Act of terror': U.S. condemns Israeli settler siege of Palestinian homes in West Bank",
+  "url": "https://www.pbs.org/newshour/show/act-of-terror-u-s-condemns-israeli-settler-siege-of-palestinian-homes-in-west-bank",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Huckabee, a Palestinian woman, Netanyahu, Danon and IDF statement. Everything attributed. Gives UN settler figures and Israeli-cited 300 Palestinian attacks in May. Vivid but not loaded wording.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 1,
+   "words": 1,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "West Bank settler violence in late July",
+  "date": "2026-07-30",
+  "title": "Violence surges in West Bank as Israeli settlers escalate attacks on Palestinians",
+  "url": "https://www.pbs.org/newshour/show/violence-surges-in-west-bank-as-israeli-settlers-escalate-attacks-on-palestinians",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 1,
+  "context": 0,
+  "note": "Palestinian residents, Smotrich, Netanyahu quoted. Each side's account attributed. Own voice: 'desecrated', 'humiliation even in death'. Gives UN counts and the Israelis killed per Israel.",
+  "second": {
+   "voices": 0,
+   "scrutiny": 0,
+   "words": 1,
+   "context": 0
+  }
+ },
+ {
+  "outlet": "pbs-news",
+  "event": "Hamas disarmament plan and Israel's response",
+  "date": "2026-07-31",
+  "title": "What's in the proposed deal to disarm Hamas and withdraw Israeli forces from Gaza",
+  "url": "https://www.pbs.org/newshour/show/whats-in-the-proposed-deal-to-disarm-hamas-and-withdraw-israeli-forces-from-gaza",
+  "voices": 0,
+  "scrutiny": 0,
+  "words": 0,
+  "context": 0,
+  "note": "Trump, US officials, an Israeli statement, two analysts; Hamas not quoted. Claims attributed. Gives Palestinian toll since ceasefire and Israel's rearm rationale. Includes analyst interviews.",
+  "left_out": "not a news report"
+ }
+]

@@ -44,6 +44,7 @@ exclude:
   - CLAUDE.md
   - AUTHORING.md
   - EDITORIAL_STYLE.md
+  - ISSUE_SCORING.md
   - README.md
   - LICENSE
   - LICENSE.txt

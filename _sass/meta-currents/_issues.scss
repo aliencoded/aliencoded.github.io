@@ -1,0 +1,149 @@
+/* Bias by Issue, Hot Issues, and the fingerprint on each source's entry. Position carries the meaning, so
+   the dots are one colour: these scales are not left versus right. */
+
+.notice {
+  padding: 12px 16px;
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-rule);
+  border-radius: 6px;
+}
+
+.issue-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0;
+
+  &[hidden] { display: none; }
+
+  button {
+    font: inherit;
+    font-size: 0.95rem;
+    padding: 7px 14px;
+    border: 1px solid var(--panel-rule);
+    border-radius: 20px;
+    background: var(--panel-bg);
+    color: var(--panel-text);
+    cursor: pointer;
+
+    &:hover { border-color: $mc-accent; }
+    &[aria-pressed="true"] { background: $mc-accent; border-color: $mc-accent; color: #fff; }
+    &:focus-visible { outline: 2px solid $mc-accent-light; outline-offset: 2px; }
+  }
+}
+
+.issue-view[hidden] { display: none; }
+
+.track-row {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  min-height: 40px;
+
+  @media (max-width: 600px) { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 8px 0 2px; }
+}
+
+.track-row--ends { min-height: 0; margin-top: 8px; }
+.track-row__name { font-weight: 600; }
+
+.track-ends {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 0.82rem;
+  color: var(--panel-muted);
+
+  span:last-child { text-align: right; }
+}
+
+.track {
+  position: relative;
+  display: block;
+  height: 26px;
+  margin: 0 9px;
+
+  i { position: absolute; left: 0; right: 0; top: 12px; height: 2px; background: var(--panel-rule); }
+  b { position: absolute; left: 50%; top: 5px; width: 2px; height: 16px; background: var(--panel-muted); opacity: 0.5; }
+}
+
+.track__range { position: absolute; top: 8px; height: 10px; min-width: 2px; border-radius: 5px; background: $mc-accent-light; opacity: 0.35; }
+
+.track__dot {
+  position: absolute;
+  top: 5px;
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+  border-radius: 50%;
+  background: $mc-accent;
+  box-shadow: 0 0 0 2px $mc-bg;
+
+  [data-theme="dark"] & { background: $mc-accent-light; box-shadow: 0 0 0 2px #0e141c; }
+}
+
+.track-item,
+.hot {
+  border-top: 1px solid var(--panel-rule);
+
+  > summary { cursor: pointer; list-style: none; }
+  > summary::-webkit-details-marker { display: none; }
+  > summary:focus-visible { outline: 2px solid $mc-accent-light; }
+}
+
+.track-item {
+  .track-row__name::before { content: "▸ "; color: var(--panel-muted); }
+  &[open] .track-row__name::before { content: "▾ "; }
+  &[open] { padding-bottom: 12px; }
+}
+
+.issue-stories { font-size: 0.93rem; li { margin-bottom: 10px; } }
+
+.hot {
+  padding: 14px 0;
+
+  h3 { font-size: 1rem !important; font-weight: 700; margin: 14px 0 6px; }
+}
+
+.hot__title {
+  display: block;
+  font-size: 1.12rem;
+  font-weight: 700;
+
+  &::before { content: "▸ "; color: var(--panel-muted); }
+  .hot[open] > summary &::before { content: "▾ "; }
+}
+
+.hot__story {
+  border-top: 1px dashed var(--panel-rule);
+  padding: 4px 0;
+
+  p { margin: 0 0 8px; font-size: 0.93rem; }
+}
+
+.headlines { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 6px; }
+
+.headline {
+  padding: 6px 12px;
+  border-left: 4px solid var(--lean-center);
+  background: var(--panel-bg);
+  font-size: 0.93rem;
+}
+.headline--left { border-color: var(--lean-left); }
+.headline--right { border-color: var(--lean-right); }
+.headline__outlet { font-weight: 700; margin-right: 6px; }
+
+.fingerprint {
+  margin-top: 10px;
+  font-size: 0.88rem;
+
+  summary { cursor: pointer; font-weight: 600; }
+  h3 { font-size: 0.9rem !important; font-weight: 700; margin: 12px 0 0; }
+  .track-ends { font-size: 0.75rem; }
+}
+
+.hot a,
+.track-item a,
+.fingerprint a { color: inherit; text-decoration: underline; }
+
+.hot .perspectives__view p { font-size: 0.95rem; }
