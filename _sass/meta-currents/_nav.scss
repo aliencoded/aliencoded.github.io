@@ -1,5 +1,19 @@
 /* Header dropdown menus (markup: _includes/header.html, items: _data/nav.yml) */
 
+// Logo and menus are one centred group, with the date and search row centred beneath, so the header
+// lines up with both the wide and the narrow pages.
+@media screen and (min-width: 601px) {
+  .site-header__row,
+  .site-header__utility {
+    justify-content: center;
+
+    &::after { display: none; } // the clearfix would count as an extra item and push things left
+  }
+
+  .site-nav { flex: 0 1 auto; }
+  .site-nav .trigger { width: auto; }
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -69,12 +83,15 @@ a.nav-group__toggle {
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
   }
 
-  // Small tablets: keep every menu on one line, and stop the last two running off the right edge.
+  // Small tablets: keep every menu on one line.
   @media (max-width: 780px) {
     .site-header__row { gap: 12px; }
     .site-nav .trigger { gap: 0; flex-wrap: nowrap; }
     .nav-group__toggle { padding: 6px; font-size: 0.95rem; }
+  }
 
+  // Stop the last two menus running off the right edge.
+  @media (max-width: 1000px) {
     .nav-group:last-child .nav-group__menu,
     .nav-group:nth-last-child(2) .nav-group__menu { left: auto; right: 0; }
   }

@@ -47,7 +47,7 @@ All four have `output: true`. Note `site.posts` is unused — `_posts/` and `_dr
 
 - **Section pages** (`_pages/global.markdown`, `tech.markdown`, `business.markdown`, etc.) use `layout: page-card-grid-layout`, declare a `content-category`, and live at `/pages/<name>/`.
 - The **home page** is `/index.markdown` at the repo root, also using `page-card-grid-layout` with `content-category: index`. There is a near-duplicate at `_pages/index.markdown` — this one is effectively dead (it'd resolve to `/pages/meta-currents/`). Treat the root file as the source of truth and leave the duplicate alone unless cleaning up.
-- **Nav** is a row of menus beside the logo (News, Topics, Videos, Media Bias, About) defined in `_data/nav.yml`. The header and footer both render from that file, so add or reorder items there. A group with `items` is a dropdown, and a group with only a `url` (Videos) is a plain link. Behavior is in `assets/js/nav-menu.js`, styles in `_sass/meta-currents/_nav.scss`.
+- **Nav** is a row of menus beside the logo, centred together (News, Topics, Videos, Media Bias, About) defined in `_data/nav.yml`. The header and footer both render from that file, so add or reorder items there. A group with `items` is a dropdown, and a group with only a `url` (Videos) is a plain link. Behavior is in `assets/js/nav-menu.js`, styles in `_sass/meta-currents/_nav.scss`.
 - `navGroup: section` in page front matter no longer drives the menu, but **keep it**: `post-tags.html` and `tag_pages.rb` use it to tell sections from topic tags.
 
 ### How section pages filter content

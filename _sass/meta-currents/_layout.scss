@@ -16,7 +16,7 @@
 .site-header__row {
   display: flex;
   align-items: center;
-  justify-content: flex-start; // menus sit right beside the logo
+  justify-content: flex-start; // centred from 601px up, in _nav.scss
   gap: 28px;
   padding-top: 12px;
   padding-bottom: 12px;
