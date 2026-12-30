@@ -6,7 +6,11 @@ lastUpdated: 2026-05-07 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, basketball, sports, playoffs, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Denver had been eliminated in the first round, and the second-round series had only just begun by May 7, 2026."
+fact_check:
+  - { name: "Al Jazeera", title: "Timberwolves eliminate Nuggets as Knicks demolish Hawks in NBA playoffs", url: "https://www.aljazeera.com/sports/2026/5/1/timberwolves-eliminate-nuggets-as-knicks-demolish-hawks-in-nba-playoffs" }
+  - { name: "NBC New York", title: "NBA playoffs second round: bracket and schedule 2026", url: "https://www.nbcnewyork.com/nba/nba-playoffs-second-round-bracket-schedule-2026/" }
 excerpt: "Denver and Boston punched their tickets to the conference finals this week, while Cleveland and Oklahoma City staved off elimination on the road to force Game 7s and delay the bracket's completion into the weekend."
 ---
 

@@ -6,7 +6,7 @@ lastUpdated: 2026-03-30 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, south-asia, diplomacy, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "New Delhi has begun a quiet but pointed diplomatic push to remind Western and Gulf partners of its own regional weight, as Pakistan's high-profile hosting of the Islamabad peace talks on the Iran war reshapes South Asia's geopolitical optics."
 ---
 

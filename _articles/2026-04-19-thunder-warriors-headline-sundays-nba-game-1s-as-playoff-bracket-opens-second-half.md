@@ -6,7 +6,11 @@ lastUpdated: 2026-04-19 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Oklahoma City opened against Phoenix, not Sacramento, on Sunday, April 19."
+fact_check:
+  - { name: "Wikipedia", title: "2026 NBA playoffs", url: "https://en.wikipedia.org/wiki/2026_NBA_playoffs" }
+  - { name: "Sky Sports", title: "NBA playoffs: Shai Gilgeous-Alexander helps Oklahoma City Thunder begin defence with win", url: "https://www.skysports.com/nba/news/12040/13533937/nba-playoffs-shai-gilgeous-alexander-helps-oklahoma-city-thunder-begin-defence-with-win-as-jayson-tatum-leads-boston-celtics-past-philadelphia-76ers" }
 excerpt: "Four more Game 1s tip Sunday, headlined by Oklahoma City's postseason return against Sacramento and a Warriors-Suns nightcap, after the Lakers stole Saturday's marquee opener in Denver and Boston survived a late Bulls push at TD Garden."
 ---
 

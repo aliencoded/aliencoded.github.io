@@ -6,7 +6,11 @@ lastUpdated: 2026-04-23 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, sanctions, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Araghchi's late-April tour went to Islamabad, Muscat and Moscow, not European capitals."
+fact_check:
+  - { name: "Al Jazeera", title: "Iran’s foreign minister leaves Pakistan, heads to Russia for more talks", url: "https://www.aljazeera.com/news/2026/4/26/irans-foreign-minister-leaves-pakistan-en-route-to-russia-for-more-talks" }
+  - { name: "Dawn", title: "Iran FM to undertake trip to Islamabad, Muscat, and Moscow: IRNA", url: "https://www.dawn.com/news/1994713" }
 excerpt: "Iranian Foreign Minister Abbas Araghchi opened a four-capital European tour in Brussels on Thursday, pressing the bloc to begin lifting wartime sanctions as EU foreign ministers prepared a draft framework for conditional, phased easing."
 ---
 

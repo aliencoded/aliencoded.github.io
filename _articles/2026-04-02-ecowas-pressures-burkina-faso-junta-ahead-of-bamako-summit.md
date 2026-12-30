@@ -6,7 +6,11 @@ lastUpdated: 2026-04-02 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, sahel, ecowas, diplomacy, index]
 image: https://images.unsplash.com/photo-1670641290867-d97debf0e5af?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Burkina Faso, Mali and Niger left ECOWAS in January 2025, so the bloc was not pressing Burkina Faso over a transition ahead of a Bamako summit."
+fact_check:
+  - { name: "Asharq Al-Awsat", title: "Burkina Faso, Mali, Niger Quit West African Bloc ECOWAS", url: "https://english.aawsat.com/world/4818941-burkina-faso-mali-niger-quit-west-african-bloc-ecowas?page=1" }
+  - { name: "AllAfrica", title: "West Africa: Sahel States Exit Ecowas, Launch Regional Passport and Joint Military", url: "https://allafrica.com/stories/202502060018.html" }
 excerpt: "West African leaders pressed Burkina Faso's military government on Thursday to commit to a firm civilian-transition timetable, warning that further delays could trigger fresh sanctions when the bloc convenes in Bamako next week."
 ---
 

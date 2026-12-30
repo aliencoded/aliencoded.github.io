@@ -6,7 +6,7 @@ lastUpdated: 2026-04-17 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, displacement, refugees, index]
 image: https://images.unsplash.com/photo-1594841343391-97ac1b9a950e?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "The first organized convoys of displaced families began rolling east from Iraqi Kurdistan toward home on Friday as the Iran-Israel ceasefire entered its third day, but UN agencies cautioned that the trickle of returns risked outpacing the unexploded-ordnance surveys and medical assessments needed to make villages habitable again."
 ---
 

@@ -6,7 +6,7 @@ lastUpdated: 2026-05-02 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, diplomacy, ceasefire, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Iran released 28 dual nationals at a Doha handover on Saturday in the largest prisoner exchange since the April ceasefire, a move mediators called a confidence builder four days before the Marseille reconstruction conference."
 ---
 

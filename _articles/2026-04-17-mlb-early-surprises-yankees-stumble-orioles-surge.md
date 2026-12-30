@@ -6,7 +6,12 @@ lastUpdated: 2026-04-17 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, mlb, baseball, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "On April 17, 2026 the Yankees were 11-9, the Dodgers 15-4 and the Orioles 10-10."
+fact_check:
+  - { name: "Wikipedia", title: "2026 New York Yankees season", url: "https://en.wikipedia.org/wiki/2026_New_York_Yankees_season" }
+  - { name: "Wikipedia", title: "2026 Los Angeles Dodgers season", url: "https://en.wikipedia.org/wiki/2026_Los_Angeles_Dodgers_season" }
+  - { name: "Wikipedia", title: "2026 Baltimore Orioles season", url: "https://en.wikipedia.org/wiki/2026_Baltimore_Orioles_season" }
 excerpt: "Two weeks into the Major League Baseball season, the Baltimore Orioles own the American League's best record while the New York Yankees and Los Angeles Dodgers have opened with losing marks, scrambling early playoff projections."
 ---
 

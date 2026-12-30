@@ -6,7 +6,7 @@ lastUpdated: 2026-05-01 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, weather, severe-storms, index]
 image: https://images.unsplash.com/photo-1561470508-fd4df1ed90b2?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "A multi-day severe weather outbreak across the lower Mississippi Valley killed at least 14 people, leveled neighborhoods in three states and forced more than 4,200 residents into emergency shelters, officials said Friday."
 ---
 

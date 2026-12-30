@@ -6,7 +6,12 @@ lastUpdated: 2026-04-04 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Oil rose sharply on April 2 and no OPEC+ supply wave had been announced in Vienna; eight members agreed a 206,000 barrel increase on April 5."
+fact_check:
+  - { name: "Saudi Gazette", title: "Oil prices jump, stocks fall amid escalation fears after Trump’s inflammatory speech", url: "https://saudigazette.com.sa/article/660199/world/oil-prices-jump-stocks-fall-amid-escalation-fears-after-trumps-inflammatory-speech" }
+  - { name: "Gulf News", title: "Oil price spike: Brent, WTI jump nearly 5% after Trump's Iran speech", url: "https://gulfnews.com/business/energy/oil-price-spike-brent-wti-jump-nearly-5-after-trumps-iran-speech-1.500493805" }
+  - { name: "Saudi Gazette", title: "OPEC+ countries agree to raise oil output by 206,000 bpd from May", url: "https://saudigazette.com.sa/article/660268" }
 excerpt: "Crude continued its retreat from late-March highs as the OPEC+ production hike fed into physical markets, even as fresh strikes in the Gulf kept a war premium baked into the tape."
 ---
 

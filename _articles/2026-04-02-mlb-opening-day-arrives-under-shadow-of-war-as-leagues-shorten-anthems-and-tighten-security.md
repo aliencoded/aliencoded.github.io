@@ -6,7 +6,11 @@ lastUpdated: 2026-04-02 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, mlb, sports, baseball, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The 2026 MLB season opened on March 25, with most teams starting March 26, not April 2."
+fact_check:
+  - { name: "MLB.com", title: "Everything you need to know about Opening Day 2026", url: "https://www.mlb.com/amp/news/when-is-mlb-opening-day-2026-date-times-matchups.html" }
+  - { name: "Wikipedia", title: "2026 Major League Baseball season", url: "https://en.wikipedia.org/wiki/2026_Major_League_Baseball_season" }
 excerpt: "Major League Baseball opened its 2026 season Thursday with sold-out crowds in 15 cities, a leaguewide moment of silence for U.S. service members killed in the Middle East, and visibly heavier security at every gate."
 ---
 

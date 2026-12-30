@@ -6,7 +6,11 @@ lastUpdated: 2026-04-25 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, ceasefire, reconstruction, diplomacy, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The ceasefire was announced on April 7-8, 2026, between the US and Iran through Pakistan, not on April 15."
+fact_check:
+  - { name: "Axios", title: "U.S. AND IRAN AGREE TO 2-WEEK CEASEFIRE", url: "https://axios.com/2026/04/07/iran-2-week-ceasfire-trump-pakistan" }
+  - { name: "Al Jazeera", title: "How Pakistan managed to get the US and Iran to a ceasefire", url: "https://www.aljazeera.com/features/2026/4/8/how-pakistan-managed-to-get-the-us-and-iran-to-a-ceasefire" }
 excerpt: "Ten days into the Iran-Israel ceasefire, United Nations monitors reported the truce was largely holding even as preliminary damage estimates topped $180 billion across four countries and negotiators in Doha pushed for a more durable framework."
 ---
 

@@ -6,7 +6,11 @@ lastUpdated: 2026-05-09 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, flooding, brazil, south-america, index]
 image: https://images.unsplash.com/photo-1594760467013-64ac2b80b7d3?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Storms did hit Rio Grande do Sul in early May 2026, but reports described a few deaths and several hundred people displaced, not 31 dead and 84,000 homeless."
+fact_check:
+  - { name: "Agência Brasil", title: "Temporal no RS deixa desalojados e provoca danos em 19 cidades", url: "https://agenciabrasil.ebc.com.br/geral/noticia/2026-05/temporal-no-rs-deixa-desalojados-e-provoca-danos-em-19-cidades" }
+  - { name: "Brasil de Fato", title: "Temporais deixam mortos, desaparecidos e desalojados em cidades do Rio Grande do Sul", url: "https://brasildefato.com.br/2026/05/04/temporais-deixam-mortos-desaparecidos-e-desalojados-em-cidades-do-rio-grande-do-sul/" }
 excerpt: "A week of relentless rain across southern Brazil has killed at least 31 people, forced more than 84,000 from their homes and submerged farmland and small towns across the Rio Grande do Sul interior, with the Guaiba River once again rising past historic crest levels in Porto Alegre."
 ---
 

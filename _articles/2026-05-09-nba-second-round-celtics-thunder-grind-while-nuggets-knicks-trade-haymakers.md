@@ -6,7 +6,11 @@ lastUpdated: 2026-05-09 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, playoffs, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Boston was eliminated by Philadelphia in the first round on May 2, so there was no Celtics-Cavaliers second-round series."
+fact_check:
+  - { name: "Al Jazeera", title: "Joel Embiid, 76ers knock out second-seeded Celtics in NBA Playoffs", url: "https://www.aljazeera.com/amp/sports/2026/5/3/joel-embiid-76ers-knock-out-second-seeded-celtics-in-nba-playoffs" }
+  - { name: "Wikipedia", title: "2026 NBA playoffs", url: "https://en.wikipedia.org/wiki/2026_NBA_playoffs" }
 excerpt: "Boston tightened its grip on Cleveland and Oklahoma City pulled even with Minnesota on Friday night, as the NBA's conference semifinals settled into the kind of bruising half-court chess that defines deep playoff runs."
 ---
 

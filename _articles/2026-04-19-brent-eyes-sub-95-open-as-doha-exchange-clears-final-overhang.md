@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "On Sunday evening, April 19, oil prices rose again amid a new US-Iran standoff in the Strait of Hormuz."
+fact_check:
+  - { name: "BNN Bloomberg", title: "Oil prices rise anew after a US-Iran standoff in the Strait of Hormuz strands tankers", url: "https://www.bnnbloomberg.ca/markets/oil/2026/04/19/oil-prices-rise-anew-after-a-us-iran-standoff-in-the-strait-of-hormuz-strands-tankers/" }
+  - { name: "KSAT (AP)", title: "Oil prices rise anew amid a US-Iran standoff in the Strait of Hormuz", url: "https://www.ksat.com/business/2026/04/19/oil-prices-rise-anew-amid-a-us-iran-standoff-in-the-strait-of-hormuz/" }
 excerpt: "Crude futures and global equity contracts pointed to a calm Asian session open Sunday evening after Saturday's prisoner exchange in Doha removed what traders had treated as the last meaningful headline risk in the Iran-Israel ceasefire."
 correction:
   date: 2026-12-14

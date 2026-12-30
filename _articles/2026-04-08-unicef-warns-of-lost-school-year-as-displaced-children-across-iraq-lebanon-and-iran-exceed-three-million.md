@@ -6,7 +6,7 @@ lastUpdated: 2026-04-08 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, children, education, index]
 image: https://images.unsplash.com/photo-1594841343391-97ac1b9a950e?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "More than three million children across Iraq, Lebanon, Iran and Yemen have not been inside a functioning classroom in over a month, UNICEF said Wednesday, warning that the war's youngest casualties were being measured in interrupted brain development and lost literacy."
 ---
 

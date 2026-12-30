@@ -6,7 +6,12 @@ lastUpdated: 2026-04-03 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The real Islamabad meeting, with Saudi, Egyptian and Turkish foreign ministers, was on March 29; by April 3-4 mediation was reported stalled."
+fact_check:
+  - { name: "Al Jazeera", title: "Pakistan maintains ‘delicate balancing act’ as it hosts Iran talks", url: "https://www.aljazeera.com/news/2026/3/29/pakistan-maintains-delicate-balancing-act-as-it-hosts-iran-talks" }
+  - { name: "Shafaq News", title: "US-Iran ceasefire talks reach a dead end", url: "https://shafaq.com/en/Middle-East/US-Iran-ceasefire-talks-reach-a-dead-end" }
+  - { name: "Ynetnews", title: "Iran refuses US ceasefire talks in Islamabad, calls demands unacceptable", url: "https://www.ynetnews.com/article/sk001xkaswg" }
 excerpt: "Senior envoys from Pakistan, Saudi Arabia and Egypt opened coordinated meetings in Islamabad on Friday in an effort to draw Iran and Israel into structured talks, as the regional war entered its second month."
 ---
 

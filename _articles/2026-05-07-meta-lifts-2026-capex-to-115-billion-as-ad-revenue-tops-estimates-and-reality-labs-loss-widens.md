@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, meta, earnings, ai, advertising, index]
 image: https://images.unsplash.com/photo-1691435828932-911a7801adfb?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Meta reported on April 29, 2026: revenue of $56.3 billion and a raised capital spending forecast of $125 billion to $145 billion."
+fact_check:
+  - { name: "Meta", title: "Meta Reports First Quarter 2026 Results", url: "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-First-Quarter-2026-Results/" }
+  - { name: "Yahoo Finance", title: "Meta beats revenue expectations, boosts capital spending forecast for 2026", url: "https://finance.yahoo.com/markets/stocks/articles/meta-beats-revenue-expectations-boosts-213813336.html" }
 excerpt: "Meta Platforms raised its full-year capital spending guide by another $9 billion on Wednesday evening, betting that a recovering ad market gives it cover to keep building AI infrastructure at a record pace."
 correction:
   date: 2026-12-14

@@ -6,7 +6,11 @@ lastUpdated: 2026-05-12 09:05:00 -0500
 author: [MetaCurrents Staff]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
 categories: [articles, business, markets, oil, inflation, index]
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent traded well above $100 a barrel around May 12, 2026, not near $88."
+fact_check:
+  - { name: "Fortune", title: "Price of oil 05/12/2026", url: "https://fortune.com/article/price-of-oil-05-12-2026/?rand=8593" }
+  - { name: "News4Jax (AP)", title: "Asian shares are mixed and oil jumps 4% after Trump rejects Iran's response to ceasefire proposal", url: "https://www.news4jax.com/business/2026/05/11/asian-shares-are-mixed-and-oil-jumps-4-after-trump-rejects-irans-response-to-ceasefire-proposal/" }
 excerpt: "Brent crude steadied just above $88 a barrel on Tuesday and U.S. equity futures held near record territory as investors looked past a quieter earnings docket toward Wednesday's April inflation print and a closely watched International Energy Agency demand revision."
 ---
 

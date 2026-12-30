@@ -6,7 +6,7 @@ lastUpdated: 2026-04-18 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, white-house, congress, middle-east, prisoner-exchange, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "President Donald Trump met returning American detainees on the South Lawn Saturday after a Doha-brokered exchange released roughly forty foreign nationals and the remains of eleven U.S. service members, even as Senate Democrats demanded a written briefing on the deal's terms."
 ---
 

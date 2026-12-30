@@ -6,7 +6,7 @@ lastUpdated: 2026-05-10 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, united-nations, accountability, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "A Belgian-drafted resolution opening a UN Human Rights Council special session in Geneva on Sunday would create an independent investigative mechanism into civilian harm during the seven-week Iran conflict, drawing sharp early opposition from Tehran and quiet U.S. reservations."
 ---
 

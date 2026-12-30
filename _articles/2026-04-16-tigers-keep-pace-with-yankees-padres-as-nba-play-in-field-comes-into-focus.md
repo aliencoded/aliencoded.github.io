@@ -6,7 +6,12 @@ lastUpdated: 2026-04-16 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, mlb, baseball, sports, nba, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Tigers beat Kansas City 2-1 on April 15 to reach 9-9, not 11-3. The NBA regular season had ended on April 12."
+fact_check:
+  - { name: "ESPN", title: "Kansas City Royals @ Detroit Tigers", url: "https://www.espn.com/mlb/boxscore/_/gameId/401814949" }
+  - { name: "Baseball-Reference", title: "Kansas City Royals vs Detroit Tigers Box Score: April 15, 2026", url: "https://www.baseball-reference.com/boxes/DET/DET202604150.shtml" }
+  - { name: "Fox Sports", title: "The NBA's playoff push for this season has hit its final day. Here's a look at what's happening", url: "https://www.foxsports.com/articles/nba/the-nbas-playoff-push-for-this-season-has-hit-its-final-day-heres-a-look-at-whats-happening" }
 excerpt: "Detroit's surprise opening fortnight stretched to 11-3 on Wednesday, holding pace with the Yankees and Padres at the top of the majors. In the NBA, the West's last two play-in seeds remained unsettled with two games left in the regular season."
 ---
 

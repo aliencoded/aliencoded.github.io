@@ -6,7 +6,12 @@ lastUpdated: 2026-04-30 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, playoffs, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "In the real 2026 playoffs the second round was Knicks-76ers, Pistons-Cavaliers, Spurs-Timberwolves and Thunder-Lakers; the Celtics and Nuggets went out in the first round."
+fact_check:
+  - { name: "NBC Chicago", title: "NBA playoffs second round: bracket and schedule 2026", url: "https://www.nbcchicago.com/nba/nba-playoffs-second-round-bracket-schedule-2026/" }
+  - { name: "Al Jazeera", title: "NBA semifinal series: Timberwolves stun Spurs in Game 1; Knicks beat 76ers", url: "https://www.aljazeera.com/sports/2026/5/5/nba-semifinal-series-timberwolves-stun-spurs-in-game-1-knicks-beat-76ers" }
+  - { name: "CBS Sports", title: "Allen ties playoff career high with 22 points as Cavaliers beat Raptors 114-102 to advance", url: "https://www.cbssports.com/nba/gametracker/recap/NBA_20260503_TOR@CLE" }
 excerpt: "Denver and Boston each grabbed 2-0 series leads on Wednesday night as the NBA's conference semifinals opened, while Oklahoma City and Cleveland salvaged splits to head home tied with their higher-seeded opponents."
 ---
 

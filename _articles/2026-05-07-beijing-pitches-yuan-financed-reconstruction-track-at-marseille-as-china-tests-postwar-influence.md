@@ -6,7 +6,12 @@ lastUpdated: 2026-05-07 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, china, reconstruction, diplomacy, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "No sign of a Marseille donor conference was found; in early May 2026 the US and Iran had not agreed to end the war and were still trading proposals."
+fact_check:
+  - { name: "NPR", title: "Iran submits a 14-point response to a U.S. proposal to end the war", url: "https://www.npr.org/2026/05/02/nx-s1-5808924/iran-response-trump-proposal" }
+  - { name: "Al Jazeera", title: "Iran replies to US proposal to end war, Trump finds response ‘unacceptable’", url: "https://www.aljazeera.com/amp/news/2026/5/10/iran-sends-response-to-us-proposal-to-end-war-via-mediator-pakistan" }
+  - { name: "Al Jazeera", title: "Oil prices surge as violence flares in Strait of Hormuz", url: "https://www.aljazeera.com/news/2026/5/5/oil-prices-surge-as-violence-flares-in-strait-of-hormuz" }
 excerpt: "China's vice premier used the Marseille donor conference to unveil a $12 billion yuan-denominated lending facility for Iran and Iraq, a quiet but unmistakable bid to anchor Beijing in a reconstruction architecture being designed largely by European and Gulf capitals."
 ---
 

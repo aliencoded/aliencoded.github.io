@@ -6,7 +6,10 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, asia, labor, may-day, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: event_confirmed
+fact_check:
+  - { name: "Al Jazeera", title: "Rallies under way as workers gather for International Labour Day", url: "https://www.aljazeera.com/economy/2026/5/1/rallies-under-way-as-workers-gather-for-international-labour-day" }
+  - { name: "PBS NewsHour", title: "What to know about May Day as workers face rising costs due to Iran war", url: "https://www.pbs.org/newshour/world/what-to-know-about-may-day-as-workers-face-rising-costs-due-to-iran-war" }
 excerpt: "Hundreds of thousands marched in Paris, Berlin, Rome and across Asian capitals on Friday in International Workers' Day demonstrations that braided traditional labor demands with anger over the cost of the Iran war and unease about an accelerating wave of AI-driven job losses."
 correction:
   date: 2026-12-14

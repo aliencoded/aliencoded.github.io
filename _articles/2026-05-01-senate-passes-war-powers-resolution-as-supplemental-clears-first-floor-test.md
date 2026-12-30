@@ -6,7 +6,11 @@ lastUpdated: 2026-05-01 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, midterms, index]
 image: https://images.unsplash.com/photo-1540908390241-82158ab62887?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Senate did not pass an Iran war powers resolution at this time; its April 30 procedural vote failed 47-50."
+fact_check:
+  - { name: "CBS News", title: "Senate rejects Democrats' 6th Iran war powers resolution ahead of 60-day deadline", url: "https://www.cbsnews.com/news/senate-iran-war-powers-democrats/" }
+  - { name: "Bloomberg Government", title: "Senate Rejects War Powers Bid as Iran Conflict Hits 60 Days", url: "https://news.bgov.com/bloomberg-government-news/senate-rejects-war-powers-bid-as-iran-conflict-hits-60-days" }
 excerpt: "The Senate passed the Kaine-Lee war powers resolution 58-42 on Friday and advanced an $89.4 billion war supplemental past a procedural hurdle, leaving Speaker Mike Johnson to manage two politically combustible votes before the Memorial Day recess."
 ---
 

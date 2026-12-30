@@ -6,7 +6,7 @@ lastUpdated: 2026-04-24 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, reconstruction, diplomacy, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "A two-day donor conference in Geneva closed Friday with $34 billion in initial pledges for postwar rebuilding across Iran, Iraq and Yemen, even as participants clashed over how reconstruction funds would flow to sanctioned Iranian entities."
 ---
 

@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, shipping, middle-east, index]
 image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent fell to about $90 only on April 17, when Iran said the strait was open; a US blockade of Iranian ports was in force."
+fact_check:
+  - { name: "Al Jazeera", title: "As oil prices plunge below $91 after weeks, a new Hormuz crisis emerges", url: "https://www.aljazeera.com/amp/economy/2026/4/18/as-oil-prices-plunge-below-91-after-weeks-a-new-hormuz-crisis-emerges" }
+  - { name: "Al Jazeera", title: "Oil prices surge past $103 a barrel after US announces blockade of Iran", url: "https://www.aljazeera.com/economy/2026/4/13/oil-prices-surge-past-103-a-barrel-after-us-announces-blockade-of-iran" }
 excerpt: "Crude extended its post-ceasefire slide and tanker bookings through the Strait of Hormuz jumped past pre-war levels Thursday, as a second day without major violations convinced traders the Islamabad accord was settling in."
 correction:
   date: 2026-12-14

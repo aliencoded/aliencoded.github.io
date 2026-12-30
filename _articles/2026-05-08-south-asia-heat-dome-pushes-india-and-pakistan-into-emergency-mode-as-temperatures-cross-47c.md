@@ -6,7 +6,11 @@ lastUpdated: 2026-05-08 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, public-health, south-asia, heatwave, index]
 image: https://images.unsplash.com/photo-1594760467013-64ac2b80b7d3?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: event_confirmed
+unverified_note: "A severe early heatwave did hit India and Pakistan in early May 2026; this article's death toll and station readings are not confirmed by these sources."
+fact_check:
+  - { name: "Al Jazeera", title: "'A calamity': Why is a record heatwave sweeping South Asia?", url: "https://www.aljazeera.com/amp/news/2026/5/8/a-calamity-why-is-a-record-heatwave-sweeping-south-asia" }
+  - { name: "Dawn", title: "Intense heatwave puts much of country on alert", url: "https://www.dawn.com/news/1998233" }
 excerpt: "A heat dome covering large stretches of northern India and central Pakistan pushed daytime temperatures above 47 degrees Celsius on Friday, with health officials in both countries reporting at least 84 confirmed heat-related deaths since the start of the week and hospitals in Lahore and Lucknow extending emergency triage protocols."
 ---
 

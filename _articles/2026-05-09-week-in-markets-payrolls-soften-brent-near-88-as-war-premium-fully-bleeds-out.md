@@ -6,7 +6,11 @@ lastUpdated: 2026-05-09 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "In the real week, April payrolls beat forecasts at 115,000, the S&P 500 closed at a record near 7,399, and oil stayed high as the Iran war continued."
+fact_check:
+  - { name: "Yahoo Finance", title: "US stocks rise to records after a solid jobs report overshadows higher oil prices", url: "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-oil-prices-045339377.html" }
+  - { name: "WTOP", title: "How major US stock indexes fared Friday 5/8/2026", url: "https://wtop.com/news/2026/05/how-major-us-stock-indexes-fared-friday-5-8-2026/" }
 excerpt: "A softer April payrolls print, another step lower in crude and a string of forgiving earnings sent Wall Street to within a whisker of its February record, closing a week that effectively erased what was left of the Iran war risk premium."
 ---
 

@@ -6,7 +6,12 @@ lastUpdated: 2026-05-05 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, israel, ceasefire, diplomacy, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "No agreement to ratify existed on May 5, 2026; the US and Iran were still trading proposals, and the Islamabad Memorandum was signed only on June 17."
+fact_check:
+  - { name: "Wikipedia", title: "2026 Iran war ceasefire", url: "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire" }
+  - { name: "NPR", title: "Iran submits a 14-point response to a U.S. proposal to end the war", url: "https://www.npr.org/2026/05/02/nx-s1-5808924/iran-response-trump-proposal" }
+  - { name: "Al Jazeera", title: "Iran replies to US proposal to end war, Trump finds response ‘unacceptable’", url: "https://www.aljazeera.com/amp/news/2026/5/10/iran-sends-response-to-us-proposal-to-end-war-via-mediator-pakistan" }
 excerpt: "Israel's Knesset endorsed the Islamabad ceasefire framework and its 90-day inspection extension by a vote of 64-56 on Tuesday, with Benny Gantz's National Unity bloc supplying the margin that kept Prime Minister Benjamin Netanyahu's government intact on the eve of the Marseille donor conference."
 ---
 

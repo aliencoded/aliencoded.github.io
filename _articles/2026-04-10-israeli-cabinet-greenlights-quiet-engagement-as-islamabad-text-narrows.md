@@ -6,7 +6,11 @@ lastUpdated: 2026-04-10 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, israel, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Israel had already backed the two-week U.S.-Iran ceasefire on April 7-8, saying it did not cover Lebanon."
+fact_check:
+  - { name: "Wikipedia", title: "2026 Iran war ceasefire", url: "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire" }
+  - { name: "OPB", title: "Netanyahu authorizes direct talks with Lebanon in potential boost to ceasefire efforts", url: "https://www.opb.org/article/2026/04/09/netanyahu-authorizes-direct-talks-with-lebanon-in-potential-boost-to-ceasefire-efforts" }
 excerpt: "Israel's security cabinet authorized indirect engagement with the Islamabad mediation track on Friday, clearing the way for U.S. negotiators to relay Israeli positions on verification as the draft text on a conditional halt to the Iran war moved into final language."
 ---
 

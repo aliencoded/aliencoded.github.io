@@ -6,7 +6,11 @@ lastUpdated: 2026-04-05 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, israel, military, index]
 image: https://images.unsplash.com/photo-1640693788837-e1903a5fdb95?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "U.S. deaths in this war were reported at 13 as of early April, not nearly 330."
+fact_check:
+  - { name: "FOX 5 New York", title: "Remembering the 13 service members who died in Iran conflict", url: "https://www.fox5ny.com/news/u-s-service-members-lost-during-iran-conflict" }
+  - { name: "Arab News", title: "Israel defense minister says struck Iran's largest petrochemical facility", url: "https://www.arabnews.com/node/2638959/middle-east" }
 excerpt: "Israeli warplanes struck the Natanz enrichment complex and the Parchin military site in an overnight wave the IDF called its broadest operation of the war, as the U.S. combat death toll climbed toward 330 with two more attacks on bases in Iraq."
 ---
 

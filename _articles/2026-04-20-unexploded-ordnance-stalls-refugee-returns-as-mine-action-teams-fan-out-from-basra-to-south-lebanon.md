@@ -6,7 +6,7 @@ lastUpdated: 2026-04-20 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, reconstruction, mine-action, index]
 image: https://images.unsplash.com/photo-1721390017771-78b4c67d9334?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Five days into the Iran ceasefire, demining teams from four countries began the painstaking work of clearing missile debris, cluster submunitions and damaged ordnance from neighborhoods, fields and roadsides across southern Iraq, southern Lebanon and western Iran."
 ---
 

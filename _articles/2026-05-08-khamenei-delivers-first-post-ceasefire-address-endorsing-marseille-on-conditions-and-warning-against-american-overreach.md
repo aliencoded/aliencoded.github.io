@@ -6,7 +6,10 @@ lastUpdated: 2026-05-08 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, post-war, diplomacy, index]
 image: https://images.unsplash.com/photo-1761789083759-42c4fcb31b7e?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Ayatollah Ali Khamenei was killed in US-Israeli strikes on February 28, 2026, more than two months before this article."
+fact_check:
+  - { name: "NPR", title: "Iran's supreme leader, Ayatollah Ali Khamenei, has been killed", url: "https://www.npr.org/2026/02/28/nx-s1-5730158/israel-iran-strikes-trump" }
 excerpt: "Supreme Leader Ayatollah Ali Khamenei delivered his first major public address since the April 15 ceasefire on Friday, conditionally blessing the Marseille reconstruction framework while warning that Tehran would treat any U.S. attempt to use disbursements for political leverage as a violation of the truce."
 ---
 

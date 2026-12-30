@@ -6,7 +6,12 @@ lastUpdated: 2026-04-05 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, energy, finance, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Oil jumped on April 2 rather than falling on an OPEC+ pledge, and the deadly Saturday salvo and Al-Asad strike the story cites were not reported."
+fact_check:
+  - { name: "Saudi Gazette", title: "Oil prices jump, stocks fall amid escalation fears after Trump’s inflammatory speech", url: "https://saudigazette.com.sa/article/660199/world/oil-prices-jump-stocks-fall-amid-escalation-fears-after-trumps-inflammatory-speech" }
+  - { name: "Saudi Gazette", title: "OPEC+ countries agree to raise oil output by 206,000 bpd from May", url: "https://saudigazette.com.sa/article/660268" }
+  - { name: "Daily Sabah", title: "Iran fires largest missile salvo of war toward central Israel", url: "https://www.dailysabah.com/world/mid-east/iran-fires-largest-missile-salvo-of-war-toward-central-israel/amp" }
 excerpt: "Asia-Pacific futures opened mixed late Sunday as investors weighed an OPEC+-driven retreat in oil prices against a weekend of intensifying strikes in Iraq and northern Israel, with a heavy U.S. earnings and inflation calendar ahead."
 ---
 

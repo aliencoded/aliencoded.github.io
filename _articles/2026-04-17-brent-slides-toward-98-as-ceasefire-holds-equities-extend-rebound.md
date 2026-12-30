@@ -6,7 +6,11 @@ lastUpdated: 2026-04-17 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent fell more than 9% to $90.38 on April 17 after Iran said the Strait of Hormuz was open; the ceasefire dated from April 8."
+fact_check:
+  - { name: "Al Jazeera", title: "As oil prices plunge below $91 after weeks, a new Hormuz crisis emerges", url: "https://www.aljazeera.com/amp/economy/2026/4/18/as-oil-prices-plunge-below-91-after-weeks-a-new-hormuz-crisis-emerges" }
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
 excerpt: "Crude prices fell for a third straight session and U.S. equity futures pointed higher Friday as traders concluded the Iran-Israel ceasefire was likely to hold, despite scattered violations earlier in the week."
 ---
 

@@ -6,7 +6,11 @@ lastUpdated: 2026-05-04 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, fed, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent actually rose nearly 6% on May 4, 2026, to about $114 a barrel amid fighting in the Strait of Hormuz."
+fact_check:
+  - { name: "Al Jazeera", title: "Oil prices surge as violence flares in Strait of Hormuz", url: "https://www.aljazeera.com/news/2026/5/5/oil-prices-surge-as-violence-flares-in-strait-of-hormuz" }
+  - { name: "Argaam", title: "Oil slumps nearly 8%, Brent closes above $101", url: "https://www.argaam.com/en/article/articledetail/id/1902794" }
 excerpt: "Global equities edged into the new week within striking distance of pre-war highs as Brent crude slipped to a fresh three-month low and traders braced for a Federal Reserve meeting and Friday's April jobs report that will likely set the tone through Memorial Day."
 ---
 

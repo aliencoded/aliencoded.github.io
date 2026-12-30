@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Nvidia reported its quarterly results on May 20, not April 30, and Brent crude topped $125 a barrel on April 30."
+fact_check:
+  - { name: "NVIDIA", title: "NVIDIA Announces Financial Results for First Quarter Fiscal 2027", url: "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2027" }
+  - { name: "KSAT", title: "Brent crude tops $125 a barrel on Iran war worries while world stocks retreat", url: "https://www.ksat.com/business/2026/04/30/brent-crude-tops-125-a-barrel-on-iran-war-worries-while-world-stocks-retreat/" }
 excerpt: "Wall Street futures pointed higher Thursday after Nvidia delivered a clean beat and reiterated its capital plan, capping a megacap earnings stretch that has helped the S&P 500 close in on its February peak."
 correction:
   date: 2026-12-14

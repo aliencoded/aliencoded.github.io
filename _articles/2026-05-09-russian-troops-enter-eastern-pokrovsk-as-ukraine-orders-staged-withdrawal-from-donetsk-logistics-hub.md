@@ -6,7 +6,11 @@ lastUpdated: 2026-05-09 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, ukraine, russia, donetsk, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The fight for Pokrovsk was months earlier: Russia claimed to have captured the city on December 1, 2025."
+fact_check:
+  - { name: "Al Jazeera", title: "Russia says it captured Pokrovsk, a key logistics hub in eastern Ukraine", url: "https://www.aljazeera.com/amp/news/2025/12/2/russia-says-it-captured-pokrovsk-a-key-logistics-hub-in-eastern-ukraine" }
+  - { name: "The Moscow Times", title: "Russian Army Claims Capture of Key City of Pokrovsk in Eastern Ukraine", url: "https://www.themoscowtimes.com/2025/12/02/russian-army-claims-capture-of-key-city-of-pokrovsk-in-eastern-ukraine-a91299/pdf" }
 excerpt: "Russian assault units pushed into Pokrovsk's eastern industrial zone on Friday, prompting Kyiv to announce a phased pullback from the Donetsk logistics hub and exposing how thin Ukraine's defensive depth has worn after a six-week resupply lag."
 ---
 

@@ -6,7 +6,11 @@ lastUpdated: 2026-05-08 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, monetary-policy, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "US stocks did set records on May 8, 2026, but after an April jobs report, with the S&P 500 near 7,399, not on an inflation report or Bank of England statement."
+fact_check:
+  - { name: "Yahoo Finance", title: "US stocks rise to records after a solid jobs report overshadows higher oil prices", url: "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-oil-prices-045339377.html" }
+  - { name: "WTOP", title: "How major US stock indexes fared Friday 5/8/2026", url: "https://wtop.com/news/2026/05/how-major-us-stock-indexes-fared-friday-5-8-2026/" }
 excerpt: "U.S. equity futures pushed to a fresh post-ceasefire high Friday morning as a softer April inflation print and an unexpectedly dovish Bank of England statement reinforced the view that the worst of the spring shock is past."
 ---
 

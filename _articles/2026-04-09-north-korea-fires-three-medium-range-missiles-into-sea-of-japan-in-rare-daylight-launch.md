@@ -6,7 +6,11 @@ lastUpdated: 2026-04-09 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, north-korea, security, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "North Korea's launches that week were on April 7 and 8, mostly short-range missiles from the Wonsan area, not three medium-range missiles on April 9."
+fact_check:
+  - { name: "Fox News", title: "South Korea detects North Korean missile launches", url: "https://www.foxnews.com/world/north-korea-fires-missiles-toward-sea-after-ridiculing-souths-hopes-better-ties" }
+  - { name: "Dawn", title: "North Korea fires two rounds of ballistic missiles: Seoul military", url: "https://www.dawn.com/news/1989832" }
 excerpt: "Pyongyang launched three medium-range ballistic missiles eastward from a coastal site early Thursday, the first daylight test in nearly two years and a provocation that allied officials read as an attempt to exploit Washington's preoccupation with the Iran war."
 ---
 

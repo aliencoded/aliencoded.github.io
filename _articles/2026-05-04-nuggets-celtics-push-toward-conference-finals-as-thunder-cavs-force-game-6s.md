@@ -6,7 +6,10 @@ lastUpdated: 2026-05-04 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, playoffs, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Denver had already been eliminated by Minnesota on April 30, 2026, and Boston was tied 3-3 with Philadelphia in a first-round series it then lost."
+fact_check:
+  - { name: "Al Jazeera", title: "Timberwolves eliminate Nuggets as Knicks demolish Hawks in NBA playoffs", url: "https://www.aljazeera.com/sports/2026/5/1/timberwolves-eliminate-nuggets-as-knicks-demolish-hawks-in-nba-playoffs" }
 excerpt: "Denver and Boston moved within one win of their conference finals over the weekend, while Oklahoma City and Cleveland survived elimination scares to stretch their semifinals to a sixth game."
 ---
 

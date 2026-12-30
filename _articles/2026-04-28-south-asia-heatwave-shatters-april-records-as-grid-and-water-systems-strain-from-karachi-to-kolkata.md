@@ -6,7 +6,7 @@ lastUpdated: 2026-04-28 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, south-asia, heatwave, public-health, index]
 image: https://images.unsplash.com/photo-1584820537082-8e19daff36bd?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "A punishing pre-monsoon heatwave pushed temperatures past 47 degrees Celsius across a 2,000-kilometer arc of South Asia on Tuesday, shattering April records in more than two dozen cities and overwhelming hospitals, power grids and municipal water systems from Sindh through the Indo-Gangetic Plain."
 ---
 

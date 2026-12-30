@@ -6,7 +6,11 @@ lastUpdated: 2026-05-01 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent crude was above $100 at the end of April, topping $125 on April 30 and trading around $111 on May 1, not near $93."
+fact_check:
+  - { name: "KSAT", title: "Brent crude tops $125 a barrel on Iran war worries while world stocks retreat", url: "https://www.ksat.com/business/2026/04/30/brent-crude-tops-125-a-barrel-on-iran-war-worries-while-world-stocks-retreat/" }
+  - { name: "KTAR", title: "Asian shares gain with most markets closed for May Day while oil holds steady at $111 a barrel", url: "https://ktar.com/national-news/asian-shares-gain-with-most-markets-closed-for-may-day-while-oil-holds-steady-at-111-a-barrel/5855170/" }
 excerpt: "Wall Street finished April with its best monthly performance since November as Brent crude slid to a fresh post-ceasefire low near $93, even as a softer Chinese factory print and cautious hyperscaler guidance kept Friday's tone in check."
 ---
 

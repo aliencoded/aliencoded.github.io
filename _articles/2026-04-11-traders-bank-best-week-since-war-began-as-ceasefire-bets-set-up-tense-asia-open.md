@@ -6,7 +6,12 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, earnings, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "US stocks did have a strong week to April 10, but a ceasefire had already been agreed on April 7-8, before the Islamabad talks began."
+fact_check:
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
+  - { name: "Al Jazeera", title: "US and Iran fail to reach a deal after marathon talks in Pakistan", url: "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan" }
+  - { name: "SWI swissinfo (Bloomberg)", title: "US Stocks Halt Rally at End of Best Week in 2026: Markets Wrap", url: "https://www.swissinfo.ch/eng/us-stocks-halt-rally-at-end-of-best-week-in-2026%3A-markets-wrap/91234160" }
 excerpt: "Equities posted their strongest week since the Iran war began and Brent shed another $4 as Islamabad inched toward text, leaving Sunday's Asia open as the next major test of a rapidly thinning war-risk premium."
 correction:
   date: 2026-12-14

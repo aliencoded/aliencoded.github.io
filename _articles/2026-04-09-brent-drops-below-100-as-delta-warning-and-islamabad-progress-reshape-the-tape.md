@@ -6,7 +6,11 @@ lastUpdated: 2026-04-09 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, earnings, index]
 image: https://images.unsplash.com/photo-1678532685208-54acdd41187d?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent fell below $100 on April 8 after the ceasefire announcement and traded near $96-98 on April 9; April 9 was not the first break below $100."
+fact_check:
+  - { name: "Bloomberg Law", title: "Oil and Gas Prices Plunge After US and Iran Agree to a Ceasefire", url: "https://news.bloomberglaw.com/bloomberg-government-news/oil-and-gas-prices-plunge-after-us-and-iran-agree-to-a-ceasefire" }
+  - { name: "The Star", title: "Oil set for largest weekly loss in 10 months after ceasefire", url: "https://www.thestar.com.my/business/business-news/2026/04/10/oil-set-for-largest-weekly-loss-in-10-months-after-ceasefire" }
 excerpt: "Crude slipped beneath $100 a barrel for the first time since the Iran war began as Delta cut its outlook and mediators in Islamabad circulated a tighter draft, leaving traders to balance softer growth against a war premium running out of fuel."
 ---
 

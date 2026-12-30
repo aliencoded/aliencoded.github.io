@@ -6,7 +6,7 @@ lastUpdated: 2026-04-20 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, israel, iran, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Two religious-Zionist parties withdrew from Israel's governing coalition Monday, narrowing Prime Minister Benjamin Netanyahu's working majority to a single seat as the Knesset voted to open a formal commission of inquiry into the six-week war with Iran."
 ---
 

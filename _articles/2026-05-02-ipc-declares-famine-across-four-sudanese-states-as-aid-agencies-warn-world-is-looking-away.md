@@ -6,7 +6,11 @@ lastUpdated: 2026-05-02 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, sudan, famine, humanitarian, index]
 image: https://images.unsplash.com/photo-1670641290867-d97debf0e5af?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The May 2026 IPC analysis did not declare famine in any Sudanese state; it warned of a risk of famine in 14 areas."
+fact_check:
+  - { name: "FAO", title: "Risk of Famine persists as nearly 19.5 million people face acute food insecurity in Sudan", url: "https://www.fao.org/newsroom/detail/risk-of-famine-persists-as-nearly-19.5-million-people-face-acute-food-insecurity-in-sudan/en" }
+  - { name: "UNICEF", title: "Risk of Famine persists as nearly 19.5 million people face acute food insecurity in Sudan", url: "https://www.unicef.org/press-releases/risk-famine-persists-nearly-195-million-people-face-acute-food-insecurity-sudan" }
 excerpt: "The IPC formally declared famine in four Sudanese states on Saturday, raising the area under confirmed famine fivefold and prompting U.N. officials to warn that donor attention drifting back from the Iran ceasefire was leaving Sudan's catastrophe critically underfunded."
 ---
 

@@ -6,7 +6,11 @@ lastUpdated: 2026-05-05 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent actually rose nearly 6% on Monday, May 4, 2026, to about $114 a barrel."
+fact_check:
+  - { name: "Al Jazeera", title: "Oil prices surge as violence flares in Strait of Hormuz", url: "https://www.aljazeera.com/news/2026/5/5/oil-prices-surge-as-violence-flares-in-strait-of-hormuz" }
+  - { name: "Argaam", title: "Oil slumps nearly 8%, Brent closes above $101", url: "https://www.argaam.com/en/article/articledetail/id/1902794" }
 excerpt: "Brent crude settled at $92.14 on Monday, its lowest close since February, as a steadier ceasefire and stronger-than-expected first-quarter earnings pushed the S&P 500 back to within striking distance of its pre-war highs."
 ---
 

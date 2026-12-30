@@ -6,7 +6,7 @@ lastUpdated: 2026-04-19 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, ceasefire, reconstruction, iran, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "A day after the Doha prisoner handover, governments turned to the harder work of rebuilding battered cities and ports, with donor pledges, monitoring rules and refugee returns at the top of the agenda."
 ---
 

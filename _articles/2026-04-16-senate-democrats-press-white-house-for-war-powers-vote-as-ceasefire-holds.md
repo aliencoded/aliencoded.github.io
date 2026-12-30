@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, middle-east, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Senate had already voted down a war powers resolution on April 15; the House rejected one on April 16."
+fact_check:
+  - { name: "Al Jazeera", title: "US House votes down latest effort to curtail Trump’s power to wage Iran war", url: "https://www.aljazeera.com/news/2026/4/16/us-house-votes-down-latest-effort-to-curtail-trumps-power-to-wage-iran-war" }
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
 excerpt: "Senate Democrats on Thursday demanded an up-or-down vote on a war powers resolution covering the six-week Iran conflict, arguing the ceasefire that took effect Wednesday should not foreclose congressional review of how the war was waged."
 correction:
   date: 2026-12-14

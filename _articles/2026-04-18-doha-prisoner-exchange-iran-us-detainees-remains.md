@@ -6,7 +6,7 @@ lastUpdated: 2026-04-18 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, diplomacy, prisoner-exchange, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "A choreographed swap at Hamad International Airport delivered roughly 40 detained foreigners and the remains of fallen U.S. troops out of Iran, while Tehran took home dozens of its nationals and Hezbollah-linked detainees held by the United States and Israel."
 ---
 

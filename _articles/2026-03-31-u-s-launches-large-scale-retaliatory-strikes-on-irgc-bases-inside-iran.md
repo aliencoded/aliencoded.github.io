@@ -6,7 +6,11 @@ lastUpdated: 2026-03-31 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, iran, escalation, index]
 image: https://images.unsplash.com/photo-1761789083759-42c4fcb31b7e?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "This story presents the strikes as retaliation for an Ain al-Asad attack killing nine; reporting puts total U.S. war deaths at 13 as of April 8, and no such attack was reported."
+fact_check:
+  - { name: "NBC News", title: "As U.S. and Iran agree to a ceasefire, what's actually in the deal — and will it last?", url: "https://www.nbcnews.com/world/iran/us-iran-agree-ceasefire-actually-deal-will-last-rcna266838" }
+  - { name: "Al Jazeera", title: "At least 15 US troops wounded in Iran strike on Saudi airbase: Reports", url: "https://www.aljazeera.com/news/2026/3/28/at-least-15-us-troops-wounded-in-iran-strike-on-saudi-airbase-reports" }
 excerpt: "U.S. forces struck more than two dozen Islamic Revolutionary Guard Corps targets across western and central Iran overnight, the largest American military operation against Iranian soil since the war began, in retaliation for Monday's deadly attack on Ain al-Asad airbase."
 ---
 

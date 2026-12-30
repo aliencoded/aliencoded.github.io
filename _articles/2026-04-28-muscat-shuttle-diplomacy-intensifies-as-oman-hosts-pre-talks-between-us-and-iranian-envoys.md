@@ -6,7 +6,11 @@ lastUpdated: 2026-04-28 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, oman, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "US-Iran talks were stalled in late April, with the US envoys' trip cancelled; no Muscat preparatory talks were reported."
+fact_check:
+  - { name: "Al Jazeera", title: "Trump cancels US envoys’ trip after Iran’s Araghchi leaves Pakistan", url: "https://www.aljazeera.com/news/2026/4/25/trump-cancels-envoys-trip-to-pakistan-after-irans-araghchi-leaves-country" }
+  - { name: "Dawn", title: "Oil jumps more than 2pc as US-Iran peace talks stall", url: "https://www.dawn.com/news/1995363" }
 excerpt: "Senior US and Iranian envoys arrived in Muscat on Tuesday for two days of indirect preparatory talks, the highest-level American engagement with Tehran since the April 15 ceasefire took effect."
 ---
 

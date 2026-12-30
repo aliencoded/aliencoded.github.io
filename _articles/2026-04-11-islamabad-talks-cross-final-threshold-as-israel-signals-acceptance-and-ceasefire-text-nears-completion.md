@@ -6,7 +6,12 @@ lastUpdated: 2026-04-11 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, israel, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The April 11-12 U.S.-Iran talks in Islamabad ended without agreement; a two-week ceasefire had already been agreed on April 7."
+fact_check:
+  - { name: "Al Jazeera", title: "US and Iran fail to reach a deal after marathon talks in Pakistan", url: "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan" }
+  - { name: "Defense News", title: "US-Iran peace talks end without deal as delegations leave Pakistan", url: "https://www.defensenews.com/pentagon/2026/04/12/us-iran-peace-talks-end-without-deal-as-delegations-leave-pakistan/" }
+  - { name: "NPR", title: "Trump announces 2-week ceasefire in Iran", url: "https://www.npr.org/2026/04/07/nx-s1-5776377/iran-war-updates" }
 excerpt: "Mediators in Islamabad said Saturday that the framework principles document had been initialed by Iranian and U.S. delegations and that Israel had signaled it would not block a joint statement, putting a ceasefire announcement within reach as soon as Sunday."
 ---
 

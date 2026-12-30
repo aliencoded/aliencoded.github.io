@@ -6,7 +6,11 @@ lastUpdated: 2026-05-12 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, weather, public-health, south-asia, index]
 image: https://images.unsplash.com/photo-1594760467013-64ac2b80b7d3?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: event_confirmed
+unverified_note: "A severe heatwave did affect India and Pakistan around May 12, 2026; the Gulf emergency, station records and emergency orders described here are not confirmed."
+fact_check:
+  - { name: "Al Jazeera", title: "'A calamity': Why is a record heatwave sweeping South Asia?", url: "https://www.aljazeera.com/amp/news/2026/5/8/a-calamity-why-is-a-record-heatwave-sweeping-south-asia" }
+  - { name: "Morung Express", title: "Barmer hottest at 47.3 degrees C, heatwave and thunderstorm alerts issued across Rajasthan", url: "https://morungexpress.com/barmer-hottest-at-473-degrees-c-heatwave-and-thunderstorm-alerts-issued-across-rajasthan" }
 excerpt: "A stalled upper-level ridge has driven temperatures past 49 C across Pakistan, northwest India and the lower Gulf, with hospitals in three countries reporting more than 1,900 heat-related admissions in 72 hours and Iraqi returnee districts ordering daytime work bans."
 ---
 

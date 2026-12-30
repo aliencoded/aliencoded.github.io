@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Microsoft did beat estimates on April 29, but Brent crude rose toward $120 a barrel that day rather than slipping below $93."
+fact_check:
+  - { name: "World Oil", title: "Oil nears $120 amid Iran war and ongoing supply shock", url: "https://worldoil.com/news/2026/4/29/oil-nears-120-amid-iran-war-and-ongoing-supply-shock/" }
+  - { name: "GeekWire", title: "Microsoft tops Wall Street expectations, reports accelerating Azure growth and $37B AI run rate", url: "https://geekwire.com/2026/microsoft-tops-wall-street-expectations-reports-accelerating-azure-growth-and-37b-ai-run-rate" }
 excerpt: "Microsoft's after-the-bell Azure beat lifted U.S. equity futures into Wednesday's open, while Brent slipped below $93 on a fresh Libyan output uptick and traders set up for Apple's evening print and Thursday's GDP read."
 correction:
   date: 2026-12-14

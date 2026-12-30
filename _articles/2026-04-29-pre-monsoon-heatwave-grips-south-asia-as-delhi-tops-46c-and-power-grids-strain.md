@@ -6,7 +6,11 @@ lastUpdated: 2026-04-29 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, south-asia, public-health, energy, index]
 image: https://images.unsplash.com/photo-1561470508-fd4df1ed90b2?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Delhi's April 2026 high was reported as 42.8°C on April 25, and rain brought relief on April 29. The wider South Asian heatwave was real."
+fact_check:
+  - { name: "India TV", title: "Delhi boils at 42.8 degrees Celsius amid severe heatwave, records hottest day of the year", url: "https://www.indiatvnews.com/delhi/delhi-boils-at-42-8-degrees-celsius-amid-severe-heatwave-records-hottest-day-of-the-year-check-imd-weather-report-2026-04-25-1038904" }
+  - { name: "News On AIR", title: "Delhi Rains in capital bring relief from sweltering heat", url: "https://newsonair.gov.in/delhi-rains-in-capital-bring-relief-from-sweltering-heat/" }
 excerpt: "A brutal pre-monsoon heatwave pushed temperatures above 46 degrees Celsius across northern India and eastern Pakistan on Wednesday, killing at least 73 people in three days, forcing rolling blackouts in four Indian states and shutting schools from Karachi to Patna."
 ---
 

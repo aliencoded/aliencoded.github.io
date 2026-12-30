@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "On April 22 Brent rose above $100 a barrel rather than falling toward $95; US stocks set records."
+fact_check:
+  - { name: "CommBank", title: "US stocks rally to records even as Brent oil tops $US100", url: "https://www.commbank.com.au/articles/newsroom/2026/04/us-stocks-rally-to-records-even-as-oil-tops-100.html" }
+  - { name: "AJC (AP)", title: "US stocks rise toward more records while Brent oil tops $100 on uncertainty about the Iran war", url: "https://www.ajc.com/news/2026/04/us-stocks-rise-toward-more-records-while-brent-oil-tops-100-on-uncertainty-about-the-iran-war/" }
 excerpt: "Brent crude drifted closer to $95 a barrel on Wednesday as the Iran-Israel ceasefire held into its second week, while Wall Street futures pointed to fresh gains ahead of marquee tech earnings."
 correction:
   date: 2026-12-14

@@ -6,7 +6,11 @@ lastUpdated: 2026-05-11 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, united-nations, diplomacy, iran, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "No such resolution was adopted. On May 11 the war was still unsettled: Trump had just rejected Iran's response to a US peace proposal."
+fact_check:
+  - { name: "News4Jax (AP)", title: "Asian shares are mixed and oil jumps 4% after Trump rejects Iran's response to ceasefire proposal", url: "https://www.news4jax.com/business/2026/05/11/asian-shares-are-mixed-and-oil-jumps-4-after-trump-rejects-irans-response-to-ceasefire-proposal/" }
+  - { name: "Anadolu Agency", title: "US stocks close higher as tech rally offsets Iran war concerns", url: "https://aa.com.tr/en/economy/us-stocks-close-higher-as-tech-rally-offsets-iran-war-concerns/3934364" }
 excerpt: "The UN Security Council on Monday adopted a resolution codifying the Islamabad ceasefire framework and authorizing the Hormuz observer mission for an initial twelve months, with Russia and China abstaining rather than vetoing."
 ---
 

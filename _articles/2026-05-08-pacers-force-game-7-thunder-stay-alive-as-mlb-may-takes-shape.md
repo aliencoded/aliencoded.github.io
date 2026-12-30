@@ -6,7 +6,11 @@ lastUpdated: 2026-05-08 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, basketball, sports, playoffs, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Indiana was not in the second round: the 2026 Eastern semifinals were New York against Philadelphia and Detroit against Cleveland."
+fact_check:
+  - { name: "Al Jazeera", title: "Timberwolves eliminate Nuggets as Knicks demolish Hawks in NBA playoffs", url: "https://www.aljazeera.com/sports/2026/5/1/timberwolves-eliminate-nuggets-as-knicks-demolish-hawks-in-nba-playoffs" }
+  - { name: "NBC New York", title: "NBA playoffs second round: bracket and schedule 2026", url: "https://www.nbcnewyork.com/nba/nba-playoffs-second-round-bracket-schedule-2026/" }
 excerpt: "Indiana shoved Boston to a deciding Game 7 in Indianapolis on Thursday night while Oklahoma City staved off elimination in Minneapolis, leaving two of the NBA's second-round series tied 3-3 with conference final dates already on the calendar."
 ---
 

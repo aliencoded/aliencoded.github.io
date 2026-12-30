@@ -6,7 +6,11 @@ lastUpdated: 2026-04-14 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, mlb, baseball, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Dodgers did lead the majors, but the Yankees were 10-8 on April 16, not 10-3 two days earlier."
+fact_check:
+  - { name: "MLB.com", title: "Final member of Power Rankings Top 5 rocketed up 14 spots", url: "https://www.mlb.com/news/mlb-power-rankings-april-12-2026" }
+  - { name: "ABC7 (ESPN)", title: "MLB Power Rankings Week 3: NL dominates top 10", url: "https://abc7news.com/post/mlb-power-rankings-week-3-nl-dominates-top-10/18897990/" }
 excerpt: "Two weeks into the MLB season, the Dodgers and Yankees have separated from their divisions while the Orioles, Braves and Mariners stumble out of the gate, scrambling preseason forecasts."
 ---
 

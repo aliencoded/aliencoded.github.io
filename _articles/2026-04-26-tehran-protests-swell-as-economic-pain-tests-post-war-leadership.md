@@ -6,7 +6,7 @@ lastUpdated: 2026-04-26 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, iran, middle-east, post-war, index]
 image: https://images.unsplash.com/photo-1761789083759-42c4fcb31b7e?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Tens of thousands marched in Tehran and four other Iranian cities on Sunday as anger over rationing, blackouts and stalled wages spilled into the largest street demonstrations since the ceasefire took hold 11 days ago."
 ---
 

@@ -6,7 +6,12 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent settled at $95.20 on April 10, not near $100, after a two-week ceasefire; direct U.S.-Iran talks began April 11."
+fact_check:
+  - { name: "EnergyNow", title: "Oil Ends Lower Ahead of U.S.-Iran Ceasefire Talks, Posts Steepest Weekly Loss Since 2022", url: "https://energynow.ca/2026/04/oil-ends-lower-ahead-of-u-s-iran-ceasefire-talks-posts-steepest-weekly-loss-since-2022/" }
+  - { name: "The Star", title: "Better days ahead - Oil ends lower ahead of US-Iran ceasefire talks, posts steepest weekly loss since 2022", url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/11/better-days-ahead---oil-ends-lower-ahead-of-us-iran-ceasefire-talks-posts-steepest-weekly-loss-since-2022" }
+  - { name: "NPR", title: "Trump announces 2-week ceasefire in Iran", url: "https://www.npr.org/2026/04/07/nx-s1-5776377/iran-war-updates" }
 excerpt: "Crude tested the $100 line on Friday as both Tehran and Washington filed written responses to the Islamabad framework, and global equities pushed toward erasing the war's drawdown despite a Houthi tanker strike overnight."
 correction:
   date: 2026-12-14

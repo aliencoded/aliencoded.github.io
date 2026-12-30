@@ -6,7 +6,11 @@ lastUpdated: 2026-05-05 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, ukraine, russia, eu, index]
 image: https://images.unsplash.com/photo-1561101904-da649fcbf03f?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Russia announced it had taken Toretsk on February 7, 2025, more than a year before this article; Ukraine disputed the claim at the time."
+fact_check:
+  - { name: "Kyiv Post", title: "Russia Says Captured Key Mining Town of Toretsk in East Ukraine", url: "https://www.kyivpost.com/amp/post/46766" }
+  - { name: "Yahoo News", title: "Russia says it has captured strategic city of Toretsk, Ukraine denies it", url: "https://www.yahoo.com/news/russia-says-taken-control-city-131149698.html" }
 excerpt: "Russian forces declared the eastern Donetsk town of Toretsk fully under their control on Tuesday, prompting Ukraine to commit fresh reserves to neighboring Kostiantynivka and pushing EU foreign ministers to authorize an emergency air-defense package within 72 hours."
 ---
 

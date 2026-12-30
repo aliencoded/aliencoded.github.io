@@ -6,7 +6,7 @@ lastUpdated: 2026-04-02 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, europe, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Foreign ministers of France, Germany and the United Kingdom met Iran's chief nuclear negotiator in Geneva on Thursday, opening a European side-track to the Islamabad mediation that focuses narrowly on verification of Iranian enrichment activity."
 ---
 

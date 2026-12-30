@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, white-house, congress, middle-east, war-powers, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "The first Sunday talk shows after the Doha prisoner exchange found Washington arguing less over whether the Iran war is over and more over what its bills, its commission and its war powers fight should look like."
 correction:
   date: 2026-12-14

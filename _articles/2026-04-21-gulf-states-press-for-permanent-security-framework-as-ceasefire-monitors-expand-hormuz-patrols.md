@@ -6,7 +6,7 @@ lastUpdated: 2026-04-21 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, gulf, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Saudi Arabia and the UAE urged Washington and Tehran on Monday to convert the six-day-old ceasefire into a permanent regional security pact, as UN monitors expanded their patrols across the Strait of Hormuz."
 ---
 

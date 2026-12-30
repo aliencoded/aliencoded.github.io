@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent did fall sharply on May 6, 2026, but closed above $101 a barrel, not below $90."
+fact_check:
+  - { name: "Argaam", title: "Oil slumps nearly 8%, Brent closes above $101", url: "https://www.argaam.com/en/article/articledetail/id/1902794" }
+  - { name: "Al Jazeera", title: "Oil prices surge as violence flares in Strait of Hormuz", url: "https://www.aljazeera.com/news/2026/5/5/oil-prices-surge-as-violence-flares-in-strait-of-hormuz" }
 excerpt: "Brent crude closed below $90 a barrel for the first time since February as steady ceasefire compliance and strong first-quarter earnings drove the S&P 500 within a percentage point of erasing its wartime losses."
 correction:
   date: 2026-12-14

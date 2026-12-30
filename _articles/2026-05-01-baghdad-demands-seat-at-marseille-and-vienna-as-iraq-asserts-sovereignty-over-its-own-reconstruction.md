@@ -6,7 +6,7 @@ lastUpdated: 2026-05-01 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iraq, reconstruction, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Iraqi Prime Minister Mohammed Shia al-Sudani demanded Friday that Baghdad be seated as a full party at next week's Marseille reconstruction conference, warning that no aid package covering Iraqi territory would be accepted unless it ran through Iraqi ministries."
 ---
 

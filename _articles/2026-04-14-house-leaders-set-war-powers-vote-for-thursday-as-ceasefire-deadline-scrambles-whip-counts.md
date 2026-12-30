@@ -6,7 +6,11 @@ lastUpdated: 2026-04-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, middle-east, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The House did vote on April 16 and rejected a war powers resolution 213-214; a similar Senate measure had failed the day before."
+fact_check:
+  - { name: "Al Jazeera", title: "US House votes down latest effort to curtail Trump’s power to wage Iran war", url: "https://www.aljazeera.com/news/2026/4/16/us-house-votes-down-latest-effort-to-curtail-trumps-power-to-wage-iran-war" }
+  - { name: "PBS News", title: "House rejects effort to withdraw U.S. forces from Iran war", url: "https://www.pbs.org/newshour/politics/house-rejects-effort-to-withdraw-u-s-forces-from-iran-war" }
 excerpt: "House leaders scheduled a Thursday floor vote on the Senate-passed Iran war powers resolution, setting up an extraordinary clash with the White House just hours after the Islamabad ceasefire is due to take effect."
 ---
 

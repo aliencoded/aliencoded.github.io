@@ -6,7 +6,11 @@ lastUpdated: 2026-04-24 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, nuclear, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "As of late June 2026, the IAEA was still seeking access to Iran's enrichment sites; we found no report of an April return to Natanz."
+fact_check:
+  - { name: "NPR", title: "Dispute widens over Iran nuclear inspections", url: "https://www.npr.org/2026/06/24/g-s1-129770/iaea-iran-nuclear-inspections-grossi" }
+  - { name: "Al Jazeera", title: "IAEA demands verification of Iran nuclear ambitions amid ‘statement war’", url: "https://www.aljazeera.com/news/2026/6/26/iaea-demands-strong-verification-of-irans-nuclear-programme" }
 excerpt: "International atomic inspectors set foot inside Iran's bombed Natanz complex Friday for the first time since the war began, as Vienna talks restarted a verification track that diplomats called the most fragile pillar of the nine-day-old ceasefire."
 ---
 

@@ -6,7 +6,11 @@ lastUpdated: 2026-04-12 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "No ceasefire was announced on April 12. Talks had failed, and oil jumped above $100 after the US announced a blockade of Iran."
+fact_check:
+  - { name: "Al Jazeera", title: "US and Iran fail to reach a deal after marathon talks in Pakistan", url: "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan" }
+  - { name: "Al Jazeera", title: "Oil prices surge past $103 a barrel after US announces blockade of Iran", url: "https://www.aljazeera.com/economy/2026/4/13/oil-prices-surge-past-103-a-barrel-after-us-announces-blockade-of-iran" }
 excerpt: "Brent crude tumbled more than 8% in early Asian trade and U.S. equity futures jumped after negotiators in Islamabad announced a ceasefire to take effect April 15, the largest single-session repricing of war risk in six weeks."
 ---
 

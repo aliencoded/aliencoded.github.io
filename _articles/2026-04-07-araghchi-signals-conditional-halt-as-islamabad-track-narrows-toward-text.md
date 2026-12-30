@@ -6,7 +6,11 @@ lastUpdated: 2026-04-07 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "A two-week U.S.-Iran ceasefire was announced on April 7, and Araghchi said Iran agreed to it."
+fact_check:
+  - { name: "NPR", title: "Trump announces 2-week ceasefire in Iran", url: "https://www.npr.org/2026/04/07/nx-s1-5776377/iran-war-updates" }
+  - { name: "Wikipedia", title: "2026 Iran war ceasefire", url: "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire" }
 excerpt: "Iranian Foreign Minister Abbas Araghchi told a state broadcaster Tuesday that Tehran was prepared to discuss a conditional halt to strikes, the most explicit opening yet from Iran since the Islamabad mediation track began."
 ---
 

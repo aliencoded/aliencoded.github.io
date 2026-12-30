@@ -6,7 +6,11 @@ lastUpdated: 2026-04-10 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, middle-east, white-house, index]
 image: https://images.unsplash.com/photo-1540908390241-82158ab62887?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Senate did not pass an Iran war powers resolution on April 10; on April 15 it rejected the fourth attempt, 47-52."
+fact_check:
+  - { name: "CBS News", title: "Senate rejects 4th attempt to curb Trump's war powers in Iran", url: "https://www.cbsnews.com/news/senate-war-powers-vote-iran-tammy-duckworth/" }
+  - { name: "Anchorage Daily News", title: "Senate Republicans again reject effort to block Trump from striking Iran", url: "https://www.adn.com/nation-world/2026/04/15/senate-republicans-again-reject-effort-to-block-trump-from-striking-iran/" }
 excerpt: "The Senate passed the Kaine-Lee-Murphy war powers resolution 56-43 on Friday, the chamber's sharpest institutional pushback against the Iran war to date, even as the White House signaled a veto and pointed to fragile Islamabad talks."
 ---
 

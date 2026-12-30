@@ -6,7 +6,11 @@ lastUpdated: 2026-04-28 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, sanctions, diplomacy, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "US-Iran talks were reported stalled at the time; no sanctions roadmap was agreed in Geneva in late April."
+fact_check:
+  - { name: "Al Jazeera", title: "Trump cancels US envoys’ trip after Iran’s Araghchi leaves Pakistan", url: "https://www.aljazeera.com/news/2026/4/25/trump-cancels-envoys-trip-to-pakistan-after-irans-araghchi-leaves-country" }
+  - { name: "Dawn", title: "Oil jumps more than 2pc as US-Iran peace talks stall", url: "https://www.dawn.com/news/1995363" }
 excerpt: "Negotiators in Geneva on Monday produced a draft framework for phased sanctions relief tied to Iranian compliance with inspections, while Tehran and the IAEA finalized terms for the agency's return to nuclear sites untouched by Israeli strikes."
 ---
 

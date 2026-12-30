@@ -6,7 +6,11 @@ lastUpdated: 2026-04-15 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, india, diplomacy, reconstruction, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Indian ministers did visit Gulf states after the April 8 ceasefire, including Qatar on April 9-10 and the UAE on April 11-12."
+fact_check:
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
+  - { name: "Arab News", title: "India’s top ministers visit Gulf countries to boost energy security", url: "https://www.arabnews.com/node/2639552/world" }
 excerpt: "Hours after the Iran-Israel ceasefire took effect, India dispatched senior envoys to four Gulf capitals to press its case for energy contracts, reconstruction work and labor agreements that have favored other regional players."
 ---
 

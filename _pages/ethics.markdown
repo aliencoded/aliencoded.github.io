@@ -42,10 +42,10 @@ We use AI tools to help research, summarize and draft some articles. Those artic
 We do our best to have a person review these articles, but not every one is reviewed by a person before it is published. If you find a mistake, please tell us and we will correct it.
 </p>
 
-<h3 id="unverified">Articles marked "Unverified"</h3>
+<h3 id="unverified">Articles marked "Unverified" or "Conflicts with real reporting"</h3>
 
 <p>
-In spring 2026 we published AI-written articles without listing their sources. Some of the events, people, quotes and numbers in them may be invented. We are checking them, and those we have not fully confirmed carry an "Unverified" notice that says what we found.
+In spring 2026 we published AI-written articles without listing their sources. Some of the events, people, quotes and numbers in them may be invented. In December 2026 we checked 315 of them against real reporting, using AI tools. Most described events that did not happen that way, or that we could not find reported anywhere. We keep them online with a warning that says what we found and links to the real reporting. The check looked at each article's main event, not at every detail, so please tell us if we got one wrong.
 </p>
 
 <h2>Comments and feedback</h2>

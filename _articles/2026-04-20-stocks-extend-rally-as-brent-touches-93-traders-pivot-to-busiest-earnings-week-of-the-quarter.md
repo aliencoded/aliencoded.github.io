@@ -6,7 +6,10 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, middle-east, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "On April 20 Brent rose to about $95 as Hormuz tensions flared, and the S&P 500 slipped 0.2% from its record."
+fact_check:
+  - { name: "BNN Bloomberg", title: "Oil prices rise and US stocks give back a bit of their record-breaking rally", url: "https://bnnbloomberg.ca/markets/oil/2026/04/20/oil-prices-rise-and-us-stocks-give-back-a-bit-of-their-record-breaking-rally" }
 excerpt: "Global equities pushed higher and Brent crude touched a fresh post-war low Monday as investors absorbed a peaceful weekend in the Gulf and pivoted attention toward more than 175 S&P 500 earnings reports due over the next ten sessions."
 correction:
   date: 2026-12-14

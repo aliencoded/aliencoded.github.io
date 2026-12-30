@@ -6,7 +6,11 @@ lastUpdated: 2026-05-09 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, israel, post-war, elections, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Netanyahu announced no July election. A dissolution bill got a preliminary vote on May 20, and the election was set for October 27, 2026."
+fact_check:
+  - { name: "Al Jazeera", title: "Israeli lawmakers advance bill to dissolve parliament", url: "https://www.aljazeera.com/amp/news/2026/5/20/israeli-lawmakers-advance-bill-to-dissolve-parliament" }
+  - { name: "The National", title: "Israeli MPs vote to dissolve Knesset, paving way for potential early elections", url: "https://www.thenationalnews.com/news/mena/2026/05/20/israeli-mps-vote-to-dissolve-knesset-paving-way-for-potential-early-elections/" }
 excerpt: "Prime Minister Benjamin Netanyahu announced early Israeli elections in a Saturday night address from Jerusalem after a two-week effort to draw the National Unity bloc into a wartime cabinet collapsed over the Islamabad framework and a looming Knesset confidence vote."
 ---
 

@@ -6,7 +6,7 @@ lastUpdated: 2026-05-02 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, gulf, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Saudi and Emirati negotiators pushed Iran on Saturday to accept a tougher inspections regime as the second round of Doha framework talks opened, with mediators hoping to convert the April ceasefire into a durable security architecture."
 ---
 

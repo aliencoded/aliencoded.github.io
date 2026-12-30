@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, earnings, semiconductors, index]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "AMD did report a record data-center quarter on May 5, 2026, but with $5.8 billion in data-center revenue, up 57%, and $10.3 billion in total revenue."
+fact_check:
+  - { name: "AMD", title: "AMD Reports First Quarter 2026 Financial Results", url: "https://ir.amd.com/news-events/press-releases/detail/1284/amd-reports-first-quarter-2026-financial-results" }
+  - { name: "Yahoo Finance", title: "AMD Q1 2026 earnings: Revenue up 38%, stock jumps 18%", url: "https://finance.yahoo.com/markets/stocks/articles/amd-q1-2026-earnings-revenue-203331768.html" }
 excerpt: "Advanced Micro Devices posted record data-center revenue and lifted full-year guidance after the close Tuesday, citing MI400 accelerator shipments to three of the four largest U.S. cloud providers and a backlog stretching into the back half of 2027."
 correction:
   date: 2026-12-14

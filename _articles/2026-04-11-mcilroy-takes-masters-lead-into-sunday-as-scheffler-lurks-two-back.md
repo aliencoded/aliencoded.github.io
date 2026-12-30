@@ -6,7 +6,11 @@ lastUpdated: 2026-04-11 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, masters, golf, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "After the third round McIlroy and Cameron Young were tied for the lead at 11 under; Scheffler was four shots back."
+fact_check:
+  - { name: "Golf Channel", title: "Masters 2026 leaderboard: results and scores from Round 3", url: "https://www.golfchannel.com/pga-tour/news/masters-2026-leaderboard-results-and-scores-from-round-3" }
+  - { name: "CBS Sports", title: "It's never over at Augusta National, and no one knows that better than Rory McIlroy", url: "https://cbssports.com/golf/news/masters-2026-never-over-augusta-national-rory-mcilroy" }
 excerpt: "Rory McIlroy carded a six-under 66 on a wind-shifted Saturday at Augusta National to seize a two-stroke lead over Scottie Scheffler heading into the final round of the 90th Masters Tournament."
 ---
 

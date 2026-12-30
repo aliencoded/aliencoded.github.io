@@ -6,7 +6,7 @@ lastUpdated: 2026-05-03 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, us-politics, defense, index]
 image: https://images.unsplash.com/photo-1649457741403-afc8160a1280?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "A bipartisan Senate Armed Services report released Saturday put the total direct U.S. cost of the six-week Iran war at $218 billion, citing rushed procurement and gaps in oversight as drivers of overruns."
 ---
 

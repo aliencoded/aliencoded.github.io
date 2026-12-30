@@ -6,7 +6,12 @@ lastUpdated: 2026-03-31 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, ncaa, basketball, mlb, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The 2026 men's Final Four was in Indianapolis, not San Antonio, with Arizona, Michigan, Illinois and UConn; Duke and Tennessee were not in it."
+fact_check:
+  - { name: "NPR", title: "The Final Four is set with UConn stunning Duke to join Illinois, Arizona and Michigan", url: "https://www.npr.org/2026/03/29/nx-s1-5765506/final-four-ncaa-2026" }
+  - { name: "CBS News", title: "Fighting Illini soak in the moment in Indianapolis as they prepare for Final Four matchup vs. Connecticut", url: "https://www.cbsnews.com/chicago/news/fighting-illini-final-four-preparations-indianapolis-lucas-oil-stadium/" }
+  - { name: "Wikipedia", title: "2026 NCAA Division I men's basketball championship game", url: "https://en.wikipedia.org/wiki/2026_NCAA_Division_I_men%27s_basketball_championship_game" }
 excerpt: "Coaches from Duke, Michigan, Tennessee and UConn faced reporters in San Antonio on Tuesday as the Alamodome opened for closed walkthroughs, while baseball clubs completed final travel ahead of Thursday's Opening Day slate."
 ---
 

@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, antitrust, labor, hyperscalers, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "The Federal Trade Commission served civil investigative demands Friday on six of the largest U.S. AI employers, formalizing a labor-market probe."
 correction:
   date: 2026-12-14

@@ -6,7 +6,12 @@ lastUpdated: 2026-04-09 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, middle-east, budget, index]
 image: https://images.unsplash.com/photo-1540908390241-82158ab62887?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "No war supplemental was before the Senate in April: the White House sent its $87.6 billion request in late June. A war powers measure failed 47-52 on April 15."
+fact_check:
+  - { name: "Defense News", title: "White House asks Congress for $87.6 billion, mostly for Iran war", url: "https://www.defensenews.com/congress/2026/06/24/white-house-asks-congress-for-876-billion-mostly-for-iran-war/" }
+  - { name: "Axios", title: "Trump asks Congress for $87.6B, mostly for Iran war", url: "https://www.axios.com/2026/06/25/trump-white-house-congress-request-iran-war-us-farmers-ebola" }
+  - { name: "CBS News", title: "Senate rejects 4th attempt to curb Trump's war powers in Iran", url: "https://www.cbsnews.com/news/senate-war-powers-vote-iran-tammy-duckworth/" }
 excerpt: "The Senate opened floor debate Thursday on the Trump administration's $67.4 billion Iran war supplemental, with a separate war powers resolution from Sens. Kaine, Lee and Murphy on a parallel track that leadership now expects to reach a vote by Friday."
 ---
 

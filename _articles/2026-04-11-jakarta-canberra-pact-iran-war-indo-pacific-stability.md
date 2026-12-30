@@ -6,7 +6,7 @@ lastUpdated: 2026-04-11 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, indo-pacific, australia, indonesia, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Indonesia and Australia signed an unusually broad maritime and diplomatic coordination pact in Jakarta on Saturday, citing the cascading effects of the Iran war on Indo-Pacific shipping lanes, fuel security and the regional refugee picture."
 ---
 

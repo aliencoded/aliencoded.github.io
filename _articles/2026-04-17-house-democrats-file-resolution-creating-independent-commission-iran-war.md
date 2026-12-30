@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, oversight, middle-east, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Sixty-one House Democrats and four Republicans introduced a resolution Friday establishing a 9/11-style commission to review intelligence, strike decisions and casualty management during the six-week Iran war, intensifying a post-ceasefire fight over accountability."
 correction:
   date: 2026-12-14

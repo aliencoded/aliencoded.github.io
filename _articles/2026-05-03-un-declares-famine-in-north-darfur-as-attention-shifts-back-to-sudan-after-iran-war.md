@@ -6,7 +6,11 @@ lastUpdated: 2026-05-03 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, sudan, humanitarian, index]
 image: https://images.unsplash.com/photo-1670641290867-d97debf0e5af?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Famine in El Fasher was confirmed in a November 2025 analysis, after the Rapid Support Forces had seized the city; it was not first declared in May 2026."
+fact_check:
+  - { name: "NPR", title: "Sudan's war spreads famine in Darfur and Kordofan as 375,000 starve", url: "https://www.npr.org/2025/11/03/g-s1-96318/famine-spreads-to-two-more-areas-in-sudan-global-hunger-authority-says" }
+  - { name: "UNICEF", title: "Famine conditions confirmed in Sudan’s Al Fasher and Kadugli but hunger and malnutrition ease where conflict subsides", url: "https://www.unicef.org/sudan/press-releases/famine-conditions-confirmed-sudans-al-fasher-and-kadugli-hunger-and-malnutrition" }
 excerpt: "The U.N.'s food security body formally declared famine across three localities of North Darfur on Sunday, the first such classification on the African continent in seven years, as donors scramble to redirect attention after months of Iran-war fundraising."
 ---
 

@@ -6,7 +6,11 @@ lastUpdated: 2026-04-13 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, mlb, baseball, sports, nba, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Dodgers had the majors' best record that week; on April 16 the Yankees were 10-8 and the Padres 12-6."
+fact_check:
+  - { name: "MLB.com", title: "Final member of Power Rankings Top 5 rocketed up 14 spots", url: "https://www.mlb.com/news/mlb-power-rankings-april-12-2026" }
+  - { name: "ABC7 (ESPN)", title: "MLB Power Rankings Week 3: NL dominates top 10", url: "https://abc7news.com/post/mlb-power-rankings-week-3-nl-dominates-top-10/18897990/" }
 excerpt: "Two weeks into the 2026 season, the Yankees and Padres own the majors' best records while the Tigers continue a surprise run. The NBA regular season heads into its final week with playoff seeding still unsettled."
 ---
 

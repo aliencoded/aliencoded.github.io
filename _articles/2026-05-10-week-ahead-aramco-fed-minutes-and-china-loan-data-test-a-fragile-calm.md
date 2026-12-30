@@ -6,7 +6,11 @@ lastUpdated: 2026-05-10 09:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Aramco had already reported on May 10, and the S&P 500 was at record highs, not below a pre-war peak; it closed above 7,400 on May 11."
+fact_check:
+  - { name: "Arab News", title: "Aramco Q1 profit jumps 26% to $33.6bn, declares $21.9bn dividend", url: "https://www.arabnews.com/node/2642996/business-economy" }
+  - { name: "Anadolu Agency", title: "US stocks close higher as tech rally offsets Iran war concerns", url: "https://aa.com.tr/en/economy/us-stocks-close-higher-as-tech-rally-offsets-iran-war-concerns/3934364" }
 excerpt: "Investors enter a make-or-break stretch this week, with Saudi Aramco earnings, the April Fed minutes and fresh Chinese credit data all landing as markets sit within a whisker of erasing the entire wartime drawdown."
 ---
 

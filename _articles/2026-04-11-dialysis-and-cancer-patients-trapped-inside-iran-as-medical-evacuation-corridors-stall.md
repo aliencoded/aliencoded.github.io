@@ -6,7 +6,7 @@ lastUpdated: 2026-04-11 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, health, iran, index]
 image: https://images.unsplash.com/photo-1626695436783-d942d5928174?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "An estimated 38,000 dialysis patients and tens of thousands of cancer and transplant patients inside Iran have gone weeks without reliable treatment, the World Health Organization said Saturday, as proposed medical-evacuation corridors remained stalled."
 ---
 

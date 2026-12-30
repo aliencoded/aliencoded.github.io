@@ -6,7 +6,7 @@ lastUpdated: 2026-04-09 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, iraq, index]
 image: https://images.unsplash.com/photo-1594841343391-97ac1b9a950e?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "A UNHCR field assessment released Thursday found that roughly one in nine Iranian families reaching the Tamarchin crossing into Iraqi Kurdistan had arrived without at least one member, exposing a quieter but harder displacement channel than the well-documented Turkish route."
 ---
 

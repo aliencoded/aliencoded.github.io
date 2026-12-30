@@ -6,7 +6,11 @@ lastUpdated: 2026-04-30 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, ukraine, russia, eu, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Russia claimed to have captured Pokrovsk in December 2025, and analysts assessed in February 2026 that it had likely taken the whole city."
+fact_check:
+  - { name: "Al Jazeera", title: "Russia says it captured Pokrovsk, a key logistics hub in eastern Ukraine", url: "https://aljazeera.com/news/2025/12/2/russia-says-it-captured-pokrovsk-a-key-logistics-hub-in-eastern-ukraine" }
+  - { name: "Euromaidan Press", title: "ISW: Russia appears to have seized Pokrovsk after two-year battle – but gains stall beyond the ruins", url: "https://euromaidanpress.com/2026/02/26/russia-appears-to-have-seized-pokrovsk-after-two-year-battle/" }
 excerpt: "Russian forces drew within three kilometers of Pokrovsk on Thursday as EU ambassadors cleared a long-stalled air-defense tranche for Kyiv, capping six weeks in which Moscow exploited Western preoccupation with the Gulf."
 ---
 

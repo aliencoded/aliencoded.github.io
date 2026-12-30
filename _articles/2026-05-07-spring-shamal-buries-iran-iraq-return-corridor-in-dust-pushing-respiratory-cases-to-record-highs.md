@@ -6,7 +6,7 @@ lastUpdated: 2026-05-07 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, climate, public-health, index]
 image: https://images.unsplash.com/photo-1594841343391-97ac1b9a950e?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "A 36-hour shamal that swept the Iran-Iraq frontier this week reduced visibility to below 200 meters across returnee transit camps and drove respiratory admissions to the highest levels recorded since the April 15 ceasefire, aid agencies said Thursday."
 ---
 

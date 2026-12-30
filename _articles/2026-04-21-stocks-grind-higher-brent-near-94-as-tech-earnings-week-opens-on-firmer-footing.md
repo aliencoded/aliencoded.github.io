@@ -6,7 +6,11 @@ lastUpdated: 2026-04-21 09:05:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "On April 21 Brent rose 3.14% to close at $98.48 and the S&P 500 fell 0.63%."
+fact_check:
+  - { name: "CNBC", title: "Stock market news for April 21, 2026", url: "https://www.cnbc.com/2026/04/20/stock-market-today-live-updates.html" }
+  - { name: "PBS NewsHour", title: "Doubts about the U.S.-Iran ceasefire push oil prices toward $100 and slow stocks", url: "https://www.pbs.org/newshour/economy/doubts-about-the-u-s-iran-ceasefire-push-oil-prices-toward-100-and-slow-stocks" }
 excerpt: "Global equities edged higher and crude prices slipped to fresh post-ceasefire lows Tuesday as investors entered the busiest week of first-quarter earnings with the Iran ceasefire holding into its seventh day."
 ---
 

@@ -6,7 +6,11 @@ lastUpdated: 2026-05-05 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, war-powers, midterms, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The White House did not send Congress its Iran war supplemental request until June 24, 2026, and it was for $87.6 billion."
+fact_check:
+  - { name: "Al Jazeera", title: "Trump White House requests $87.6bn in spending, including for Iran war", url: "https://www.aljazeera.com/news/2026/6/24/trump-white-house-requests-87-6bn-in-spending-including-for-iran-war" }
+  - { name: "Defense News", title: "White House asks Congress for $87.6 billion, mostly for Iran war", url: "https://www.defensenews.com/congress/2026/06/24/white-house-asks-congress-for-876-billion-mostly-for-iran-war/" }
 excerpt: "House Republicans split openly Tuesday as Speaker Mike Johnson convened a closed-door conference meeting to corral votes for the $89.4 billion war supplemental and decide whether to schedule a floor vote on the Senate-passed war powers resolution before Memorial Day."
 ---
 

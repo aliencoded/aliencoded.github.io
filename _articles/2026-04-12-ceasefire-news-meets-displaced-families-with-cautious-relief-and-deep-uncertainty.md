@@ -6,7 +6,11 @@ lastUpdated: 2026-04-12 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, displacement, index]
 image: https://images.unsplash.com/photo-1721390017772-12182f8b685b?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The United States and Iran agreed a two-week ceasefire on April 7-8; talks in Islamabad on April 11-12 ended without a deal."
+fact_check:
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
+  - { name: "Al Jazeera", title: "US and Iran fail to reach a deal after marathon talks in Pakistan", url: "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan" }
 excerpt: "Word of the Islamabad ceasefire reached displacement camps from Erbil to the Bekaa within minutes Sunday, but aid workers said relief among the more than four million people uprooted by six weeks of war was tempered by fear of a fragile pause and a long road home."
 ---
 

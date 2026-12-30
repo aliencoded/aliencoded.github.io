@@ -6,7 +6,12 @@ lastUpdated: 2026-04-13 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, ceasefire, index]
 image: https://images.unsplash.com/photo-1761789083759-42c4fcb31b7e?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "A ceasefire had been in place since April 8; there was no Wednesday April 15 start."
+fact_check:
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
+  - { name: "Al Jazeera", title: "US and Iran fail to reach a deal after marathon talks in Pakistan", url: "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan" }
+  - { name: "Al Jazeera", title: "Oil prices surge past $103 a barrel after US announces blockade of Iran", url: "https://www.aljazeera.com/economy/2026/4/13/oil-prices-surge-past-103-a-barrel-after-us-announces-blockade-of-iran" }
 excerpt: "A burst of last-minute attacks rattled the Iran-Israel ceasefire framework Monday, even as mediators in Islamabad insisted the Wednesday halt remains on track and both governments publicly reaffirmed the timetable."
 ---
 

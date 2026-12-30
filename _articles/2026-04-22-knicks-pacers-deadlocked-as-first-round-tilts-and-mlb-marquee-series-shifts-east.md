@@ -6,7 +6,11 @@ lastUpdated: 2026-04-22 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, basketball, baseball, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Knicks played the Atlanta Hawks, not the Indiana Pacers, in the first round."
+fact_check:
+  - { name: "Wikipedia", title: "2026 NBA playoffs", url: "https://en.wikipedia.org/wiki/2026_NBA_playoffs" }
+  - { name: "Pulse Sports", title: "NBA Playoffs: Lakers take Game 1 against Rockets, Nuggets, Cavs win big", url: "https://www.pulsesports.ng/story/nba-playoffs-lakers-take-game-1-against-rockets-nuggets-cavs-win-big-2026041907532815323" }
 excerpt: "The Knicks and Pacers split their first two games at Madison Square Garden as the NBA's first round headed to Indianapolis tied at one apiece, while the Yankees opened a three-game series in Detroit that pairs the American League's two best run differentials."
 ---
 

@@ -6,7 +6,12 @@ lastUpdated: 2026-04-21 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, mlb, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Lakers played Houston, not Denver; the April 20 Game 2 in Denver was won by Minnesota, 119-114."
+fact_check:
+  - { name: "Wikipedia", title: "2026 NBA playoffs", url: "https://en.wikipedia.org/wiki/2026_NBA_playoffs" }
+  - { name: "Sky Sports", title: "NBA playoffs: LeBron James and Luke Kennard lead LA Lakers to shock win over Houston Rockets in Game 1", url: "https://www.skysports.com/nba/news/12040/13533626/nba-playoffs-lebron-james-and-luke-kennard-lead-la-lakers-to-shock-win-over-houston-rockets-in-game-one-with-kevin-durant-absent" }
+  - { name: "KSAT (AP)", title: "Edwards and Randle rally Timberwolves past Nuggets 119-114 to even series at 1 apiece", url: "https://www.ksat.com/sports/2026/04/21/edwards-and-randle-rally-timberwolves-past-nuggets-119-114-to-even-series-at-1-apiece/" }
 excerpt: "LeBron James and the Los Angeles Lakers stole homecourt from the top-seeded Denver Nuggets on Monday night, evening their first-round series at one game apiece and giving the NBA its most consequential road win of the opening weekend."
 ---
 

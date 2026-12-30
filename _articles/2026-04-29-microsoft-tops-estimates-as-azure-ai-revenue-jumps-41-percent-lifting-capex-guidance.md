@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, earnings, hyperscalers, cloud, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Microsoft did beat estimates, but reported $82.9 billion revenue and 40% Azure growth, and expected roughly $190 billion in calendar 2026 capital spending."
+fact_check:
+  - { name: "Microsoft", title: "Microsoft Cloud and AI strength fuels third quarter results", url: "https://news.microsoft.com/source/2026/04/29/microsoft-cloud-and-ai-strength-fuels-third-quarter-results/" }
+  - { name: "GeekWire", title: "Microsoft tops Wall Street expectations, reports accelerating Azure growth and $37B AI run rate", url: "https://geekwire.com/2026/microsoft-tops-wall-street-expectations-reports-accelerating-azure-growth-and-37b-ai-run-rate" }
 excerpt: "Redmond beat on the top and bottom line and raised full-year data center spending to $96 billion, easing investor fears that state pushback would slow AI buildouts."
 correction:
   date: 2026-12-14

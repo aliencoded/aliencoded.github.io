@@ -6,7 +6,11 @@ lastUpdated: 2026-04-23 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, eu, iran-war, reconstruction, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The EU foreign ministers met in Luxembourg on Tuesday, April 21; no pledge of Hormuz monitors or a 2.4 billion euro package was found."
+fact_check:
+  - { name: "Council of the EU", title: "Foreign Affairs Council, 21 April 2026", url: "https://www.consilium.europa.eu/en/meetings/fac/2026/04/21" }
+  - { name: "EEAS", title: "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas at the press conference", url: "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press%C2%A0remarks%C2%A0-high-representative-kaja-kallas%C2%A0-press-conference_en" }
 excerpt: "European foreign ministers meeting in Luxembourg agreed Thursday to contribute up to 60 naval personnel to the UN observer mission in the Strait of Hormuz and to anchor a 2.4 billion euro initial reconstruction package for Iraq and Yemen."
 ---
 

@@ -6,7 +6,7 @@ lastUpdated: 2026-04-20 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, gulf, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Foreign ministers from six Gulf states gathered in Doha on Monday to draft a post-war security framework, with mediators from Pakistan, Egypt and Turkey joining to extend the fragile Iran-Israel ceasefire into a durable arrangement."
 ---
 

@@ -6,7 +6,7 @@ lastUpdated: 2026-04-08 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, caucasus, azerbaijan, armenia, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Azerbaijan, Armenia and Georgia are recalibrating their public postures on the Iran-Israel war as displaced Iranian Azeris stream across the Astara crossing and Baku faces fresh scrutiny over its long-standing security ties to Israel."
 ---
 

@@ -6,7 +6,10 @@ lastUpdated: 2026-04-10 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, mlb, baseball, sports, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Orioles hosted the San Francisco Giants, not the New York Yankees, at Camden Yards on April 10."
+fact_check:
+  - { name: "ESPN", title: "San Francisco Giants @ Baltimore Orioles", url: "https://www.espn.com/mlb/boxscore/_/gameId/401814883" }
 excerpt: "The Orioles and Yankees opened a three-game weekend series at Camden Yards on Friday night as the AL East's two early front-runners separated themselves from the field, while the Dodgers cooled in Philadelphia and the Astros began to settle."
 ---
 

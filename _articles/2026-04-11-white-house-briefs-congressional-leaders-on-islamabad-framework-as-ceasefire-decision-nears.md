@@ -7,7 +7,11 @@ author: [MetaCurrents Staff]
 sourceProvider: MetaCurrents Staff
 categories: [articles, us, congress, white-house, iran-war, middle-east, index]
 image: https://images.unsplash.com/photo-1649457741403-afc8160a1280?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The United States and Iran agreed a two-week ceasefire on April 7-8; talks in Islamabad on April 11-12 ended without a deal."
+fact_check:
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
+  - { name: "Al Jazeera", title: "US and Iran fail to reach a deal after marathon talks in Pakistan", url: "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan" }
 excerpt: "Senior administration officials walked the Gang of Eight through the draft Islamabad framework Saturday, telling lawmakers a ceasefire announcement could come within days as war powers critics on Capitol Hill demanded a binding role in any final terms."
 correction:
   date: 2026-12-14

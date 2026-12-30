@@ -6,7 +6,12 @@ lastUpdated: 2026-04-01 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, opec, middle-east, index]
 image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "No emergency OPEC+ meeting took place in Vienna on April 1; eight OPEC+ members agreed a 206,000 barrel-a-day increase on April 5."
+fact_check:
+  - { name: "Saudi Gazette", title: "OPEC+ countries agree to raise oil output by 206,000 bpd from May", url: "https://saudigazette.com.sa/article/660268" }
+  - { name: "Rigzone", title: "OPEC+ Decides to Boost Production in May", url: "https://www.rigzone.com/news/opec_decides_to_boost_production_in_may-6-apr-2026-183384-article/" }
+  - { name: "AOL", title: "Oil jumps over 4% after Trump says U.S. to keep up attacks on Iran", url: "https://www.aol.com/articles/oil-prices-drop-hopes-us-002853629.html" }
 excerpt: "Crude futures slipped in early trading Wednesday as traders braced for an emergency OPEC+ session in Vienna expected to authorize a sizable production hike, while equity index futures clawed back a sliver of last week's losses."
 ---
 

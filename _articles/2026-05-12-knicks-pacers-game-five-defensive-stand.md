@@ -6,7 +6,11 @@ lastUpdated: 2026-05-12 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, sports, playoffs, basketball, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Knicks' 2026 second-round opponent was Philadelphia, not Indiana."
+fact_check:
+  - { name: "Al Jazeera", title: "Joel Embiid, 76ers knock out second-seeded Celtics in NBA Playoffs", url: "https://www.aljazeera.com/amp/sports/2026/5/3/joel-embiid-76ers-knock-out-second-seeded-celtics-in-nba-playoffs" }
+  - { name: "Wikipedia", title: "2026 NBA playoffs", url: "https://en.wikipedia.org/wiki/2026_NBA_playoffs" }
 excerpt: "New York held off a late Indiana surge to take a 3-2 series lead in the Eastern Conference semifinals, with Jalen Brunson scoring 34 and OG Anunoby forcing three turnovers in the final two minutes."
 ---
 

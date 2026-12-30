@@ -6,7 +6,11 @@ lastUpdated: 2026-04-27 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, sanctions, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "US-Iran talks were stalled then: Trump cancelled his envoys' trip to Pakistan on April 25. No eight-state Muscat round was reported."
+fact_check:
+  - { name: "Al Jazeera", title: "Trump cancels US envoys’ trip after Iran’s Araghchi leaves Pakistan", url: "https://www.aljazeera.com/news/2026/4/25/trump-cancels-envoys-trip-to-pakistan-after-irans-araghchi-leaves-country" }
+  - { name: "Dawn", title: "Oil jumps more than 2pc as US-Iran peace talks stall", url: "https://www.dawn.com/news/1995363" }
 excerpt: "Deputy foreign ministers from eight states reconvened in Muscat on Monday for the first formal round of post-resolution talks, with sanctions sequencing and a second prisoner exchange leading an agenda that diplomats called the hardest yet."
 ---
 

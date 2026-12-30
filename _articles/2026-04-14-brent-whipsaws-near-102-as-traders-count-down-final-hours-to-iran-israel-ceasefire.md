@@ -6,7 +6,12 @@ lastUpdated: 2026-04-14 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, earnings, index]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The ceasefire was already in its second week, and there was no overnight missile exchange before an April 15 start."
+fact_check:
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
+  - { name: "PBS News", title: "Wall Street hits record as S&P 500 continues 2-week rally boosted by hopes for Iran war’s end", url: "https://www.pbs.org/newshour/economy/wall-street-hits-record-as-sp-500-continues-2-week-rally-boosted-by-hopes-for-iran-wars-end" }
+  - { name: "ABC News", title: "S&P 500 closes at record high as US-Iran ceasefire enters second week", url: "https://abcnews.com/Business/sp-500-hits-record-high-us-iran-ceasefire/story?id=132056503" }
 excerpt: "Crude oscillated in a four-dollar band and global equities traded mixed Tuesday as traders weighed the overnight ballistic salvo from Iran and an Israeli strike on a Khorasan enrichment site against a ceasefire clock now inside its final 15 hours."
 ---
 

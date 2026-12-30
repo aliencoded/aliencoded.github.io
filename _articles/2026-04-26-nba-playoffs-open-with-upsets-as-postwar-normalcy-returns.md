@@ -6,7 +6,12 @@ lastUpdated: 2026-04-26 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, sports, basketball, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Sacramento did not play Oklahoma City; the Thunder's first-round opponent was Phoenix."
+fact_check:
+  - { name: "CBS Sports", title: "NBA playoff winners and losers: Victor Wembanyama dazzles in debut, No. 1 Pistons in trouble vs. Magic?", url: "https://www.cbssports.com/nba/news/nba-playoff-winners-and-losers-game-1-april-19/" }
+  - { name: "Deadspin", title: "NBA roundup: Lakers rally for OT win, 3-0 lead on Rockets", url: "https://deadspin.com/nba-roundup-lakers-rally-for-ot-win-3-0-lead-on-rockets/" }
+  - { name: "Al Jazeera", title: "Joel Embiid, 76ers knock out second-seeded Celtics in NBA Playoffs", url: "https://www.aljazeera.com/sports/2026/5/3/joel-embiid-76ers-knock-out-second-seeded-celtics-in-nba-playoffs" }
 excerpt: "The first weekend of the NBA postseason delivered a pair of road wins by lower seeds, the strongest playoff television numbers since 2023 and the return of full-capacity crowds following six weeks of wartime restrictions."
 ---
 

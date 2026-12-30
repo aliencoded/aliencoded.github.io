@@ -6,7 +6,11 @@ lastUpdated: 2026-04-26 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent was about $105 on April 24 and rose to around $108 on April 27 as US-Iran talks stalled."
+fact_check:
+  - { name: "Dawn", title: "Oil jumps more than 2pc as US-Iran peace talks stall", url: "https://www.dawn.com/news/1995363" }
+  - { name: "Gulf News", title: "Oil jumps as US–Iran talks stall, Hormuz tanker squeeze", url: "https://gulfnews.com/business/energy/oil-jumps-more-than-2-monday-as-usiran-talks-stall-hormuz-tanker-squeeze-1.500520118" }
 excerpt: "With the Iran ceasefire holding into its 12th day, oil has unwound most of its March spike and global equities head into a heavy earnings week with a recovered, but skittish, footing."
 ---
 

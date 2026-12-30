@@ -6,7 +6,7 @@ lastUpdated: 2026-04-27 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, japan, south-korea, australia, energy, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Japan, South Korea and Australia signed a three-way energy security framework in Tokyo on Monday that locks in long-tenor LNG and crude supply, the most concrete Asian response yet to the supply scare triggered by the Iran war."
 ---
 

@@ -6,7 +6,7 @@ lastUpdated: 2026-04-07 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, sahel, ecowas, index]
 image: https://images.unsplash.com/photo-1670641308198-a466142b6b6f?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "The junta-led governments of Mali, Burkina Faso and Niger announced a roadmap on Tuesday for a shared currency intended to replace the CFA franc, marking the boldest step yet by the Alliance of Sahel States to detach from West Africa's regional financial system."
 ---
 

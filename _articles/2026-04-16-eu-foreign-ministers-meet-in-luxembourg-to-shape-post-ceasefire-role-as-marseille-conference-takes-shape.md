@@ -6,7 +6,11 @@ lastUpdated: 2026-04-16 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, diplomacy, iran-war, reconstruction, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "EU foreign ministers met in Luxembourg on April 21, not April 16."
+fact_check:
+  - { name: "Council of the EU", title: "Foreign Affairs Council, 21 April 2026", url: "https://www.consilium.europa.eu/en/meetings/fac/2026/04/21" }
+  - { name: "EEAS", title: "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas at the press conference", url: "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press%C2%A0remarks%C2%A0-high-representative-kaja-kallas%C2%A0-press-conference_en" }
 excerpt: "European foreign ministers gathered in Luxembourg on Thursday to settle the bloc's posture toward a ceasefire it had no hand in brokering, agreeing on a verification contribution, a refugee framework and a Marseille reconstruction conference set for May."
 ---
 

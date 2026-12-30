@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, ai, ai-moratorium, tech-policy, congress, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The White House released its AI policy framework on March 20, 2026; it urged Congress to preempt burdensome state AI laws."
+fact_check:
+  - { name: "The White House", title: "National Policy Framework for Artificial Intelligence Legislative Recommendations", url: "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf" }
+  - { name: "Roll Call", title: "White House AI framework calls for preemption of state laws", url: "https://rollcall.com/2026/03/20/white-house-ai-framework-calls-for-preemption-of-state-laws/" }
 excerpt: "The White House circulated its own AI framework while New York and California lawmakers fast-tracked state-level pauses on frontier training."
 correction:
   date: 2026-12-14

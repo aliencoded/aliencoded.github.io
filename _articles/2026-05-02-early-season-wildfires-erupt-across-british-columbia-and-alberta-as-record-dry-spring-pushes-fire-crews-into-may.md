@@ -6,7 +6,11 @@ lastUpdated: 2026-05-02 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, wildfires, canada, public-health, index]
 image: https://images.unsplash.com/photo-1584820537082-8e19daff36bd?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Early May reports described a quiet start to Canada's fire season; a May 5 update listed two out-of-control fires in British Columbia and none in Alberta."
+fact_check:
+  - { name: "Thompson Rivers University", title: "Fire weather weekly outlook May 9-14, 2026", url: "https://www.tru.ca/wildfire/research/canada-fire-weather-outlook/may-9-14.html" }
+  - { name: "WECC", title: "Weekly Wildfire Update May 5", url: "https://www.wecc.org/sites/default/files/documents/program/2026/Weekly%20Wildfire%20Update%20May%205%20%281%29.pdf" }
 excerpt: "More than 110 active wildfires were burning across British Columbia and Alberta on Saturday, with smoke plumes drifting south into Washington, Idaho and Montana, after the driest April on record in the Canadian Prairies set the stage for what officials are calling the earliest serious fire start in a generation."
 ---
 

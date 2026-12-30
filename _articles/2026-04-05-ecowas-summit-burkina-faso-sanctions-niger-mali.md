@@ -6,7 +6,7 @@ lastUpdated: 2026-04-05 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, ecowas, sahel, burkina-faso, index]
 image: https://images.unsplash.com/photo-1670641308198-a466142b6b6f?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "West African leaders meeting in Accra warned Burkina Faso, Mali and Niger that secondary banking sanctions could follow within weeks unless the juntas accept a phased transition, even as Russian security contractors expanded their presence in Ouagadougou."
 ---
 

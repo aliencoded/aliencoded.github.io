@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Oil did not drift to about $103 amid continuing war: Brent plunged to around $95 after the two-week ceasefire announced on April 7."
+fact_check:
+  - { name: "Bloomberg Law", title: "Oil and Gas Prices Plunge After US and Iran Agree to a Ceasefire", url: "https://news.bloomberglaw.com/bloomberg-government-news/oil-and-gas-prices-plunge-after-us-and-iran-agree-to-a-ceasefire" }
+  - { name: "NPR", title: "Trump announces 2-week ceasefire in Iran", url: "https://www.npr.org/2026/04/07/nx-s1-5776377/iran-war-updates" }
 excerpt: "Crude eased for a third straight session as Pakistan-hosted diplomacy gained traction, but a Houthi missile salvo and overnight strikes on Iranian gas infrastructure kept the rally in equities tentative."
 correction:
   date: 2026-12-14

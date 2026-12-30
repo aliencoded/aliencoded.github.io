@@ -6,7 +6,12 @@ lastUpdated: 2026-04-24 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The opening-round matchups described did not happen; for example, Boston played Philadelphia and the Lakers played Houston."
+fact_check:
+  - { name: "CBS Sports", title: "NBA playoff winners and losers: Victor Wembanyama dazzles in debut, No. 1 Pistons in trouble vs. Magic?", url: "https://www.cbssports.com/nba/news/nba-playoff-winners-and-losers-game-1-april-19/" }
+  - { name: "Deadspin", title: "NBA roundup: Lakers rally for OT win, 3-0 lead on Rockets", url: "https://deadspin.com/nba-roundup-lakers-rally-for-ot-win-3-0-lead-on-rockets/" }
+  - { name: "Al Jazeera", title: "Joel Embiid, 76ers knock out second-seeded Celtics in NBA Playoffs", url: "https://www.aljazeera.com/sports/2026/5/3/joel-embiid-76ers-knock-out-second-seeded-celtics-in-nba-playoffs" }
 excerpt: "Lower seeds stole two of the first four games in the opening round of the NBA playoffs this week, while early MLB standings reshuffled expectations across both leagues after a frantic three weeks of regular-season play."
 ---
 

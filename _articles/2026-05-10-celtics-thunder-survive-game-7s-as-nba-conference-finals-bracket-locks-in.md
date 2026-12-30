@@ -6,7 +6,11 @@ lastUpdated: 2026-05-10 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, basketball, sports, playoffs, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Celtics had already been eliminated by Philadelphia in a first-round Game 7 on May 2; they did not beat Indiana in a second-round Game 7."
+fact_check:
+  - { name: "Al Jazeera", title: "Joel Embiid, 76ers knock out second-seeded Celtics in NBA Playoffs", url: "https://www.aljazeera.com/amp/sports/2026/5/3/joel-embiid-76ers-knock-out-second-seeded-celtics-in-nba-playoffs" }
+  - { name: "Wikipedia", title: "2026 NBA playoffs", url: "https://en.wikipedia.org/wiki/2026_NBA_playoffs" }
 excerpt: "Boston outlasted Indiana in a defensive Game 7 at TD Garden and Oklahoma City rode a 44-point night from Shai Gilgeous-Alexander past Minnesota in Paycom Center, completing a conference finals bracket the NBA had not seen in nearly a decade."
 ---
 

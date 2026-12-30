@@ -6,7 +6,11 @@ lastUpdated: 2026-04-16 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, ceasefire, iran, index]
 image: https://images.unsplash.com/photo-1761789083759-42c4fcb31b7e?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The ceasefire began on April 8, not April 15, and no such Houthi or Iraqi strikes on April 16 are reported."
+fact_check:
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
+  - { name: "Al Jazeera", title: "US and Iran fail to reach a deal after marathon talks in Pakistan", url: "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan" }
 excerpt: "A Houthi missile intercepted over the southern Red Sea and a rocket launched from a militia base in western Iraq tested the day-old ceasefire on Thursday, but all parties moved swiftly to condemn the strikes and reaffirm the truce."
 ---
 

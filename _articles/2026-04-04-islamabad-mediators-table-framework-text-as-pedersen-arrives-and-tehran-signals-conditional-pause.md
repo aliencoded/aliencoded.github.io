@@ -6,7 +6,11 @@ lastUpdated: 2026-04-04 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "On April 4, 2026, reports said the Pakistan-led effort had stalled, with Iran unwilling to meet U.S. officials in Islamabad."
+fact_check:
+  - { name: "Shafaq News", title: "US-Iran ceasefire talks reach a dead end", url: "https://shafaq.com/en/Middle-East/US-Iran-ceasefire-talks-reach-a-dead-end" }
+  - { name: "Ynetnews", title: "Iran refuses US ceasefire talks in Islamabad, calls demands unacceptable", url: "https://www.ynetnews.com/article/sk001xkaswg" }
 excerpt: "Pakistani, Saudi and Egyptian mediators on Saturday formally tabled a five-page framework text in Islamabad and welcomed the UN regional envoy, as Iran's foreign minister signaled openness to a conditional pause in strikes."
 ---
 

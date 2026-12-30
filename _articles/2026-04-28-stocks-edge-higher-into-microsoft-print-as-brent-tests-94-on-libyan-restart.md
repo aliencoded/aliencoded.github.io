@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent crude was about $111 a barrel on April 28, not below $94, with the Strait of Hormuz still largely shut."
+fact_check:
+  - { name: "Gulf News", title: "Tensions push WTI near $100, Brent above $111 as Hormuz risk hangs over global energy markets", url: "https://gulfnews.com/business/energy/tensions-push-wti-near-100-brent-above-111-as-hormuz-tensions-hang-over-global-energy-markets-1.500522546" }
+  - { name: "Pakistan Today", title: "Oil prices rise as no end to Iran war stand off seems in sight", url: "https://profit.pakistantoday.com.pk/2026/04/28/oil-prices-rise-as-no-end-to-iran-war-stand-off-seems-in-sight" }
 excerpt: "U.S. equity futures pointed to a modestly firmer open Tuesday ahead of Microsoft's after-the-bell results, while Brent slid through $94 as a long-delayed Libyan field restart added barrels to a market already absorbing the post-ceasefire glut."
 correction:
   date: 2026-12-14

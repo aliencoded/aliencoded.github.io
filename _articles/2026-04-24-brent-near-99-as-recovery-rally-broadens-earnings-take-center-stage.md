@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent crude was trading around $105 a barrel at the time, not below $99."
+fact_check:
+  - { name: "Radio Algerie", title: "Oil : Brent Crude Exceeds $105 per Barrel", url: "https://news.radioalgerie.dz/en/node/84623" }
+  - { name: "OilPrice.com", title: "Brent Holds at 105 as Iran Talks Temper Rally", url: "https://oilprice.com/Energy/Energy-General/Brent-Holds-at-105-as-Iran-Talks-Temper-Rally.amp.html" }
 excerpt: "Brent crude slipped below $99 a barrel Friday as a fragile Gulf calm and rising inventories pulled energy lower, while the S&P 500 closed within 1.2% of its pre-war high on broad earnings-driven gains."
 correction:
   date: 2026-12-14

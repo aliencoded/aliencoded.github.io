@@ -6,7 +6,7 @@ lastUpdated: 2026-05-12 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, ukraine, russia, european-union, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "EU foreign ministers in Brussels agreed Tuesday to channel the full windfall profits from frozen Russian state assets to Ukraine on an accelerated schedule, a 17.4 billion euro decision driven by the loss of Pokrovsk and intended to land in Kyiv's accounts before summer."
 ---
 

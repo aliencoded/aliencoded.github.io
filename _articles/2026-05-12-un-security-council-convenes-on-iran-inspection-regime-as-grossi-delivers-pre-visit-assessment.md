@@ -6,7 +6,11 @@ lastUpdated: 2026-05-12 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, united-nations, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "No agreed inspection regime existed: IAEA reports later in 2026 said inspectors still lacked access to verify Iran's nuclear material."
+fact_check:
+  - { name: "Al-Monitor", title: "UN nuclear watchdog raises proliferation fears over Iran sites", url: "https://www.al-monitor.com/originals/2026/06/un-nuclear-watchdog-raises-proliferation-fears-over-iran-sites" }
+  - { name: "Al Jazeera", title: "IAEA calls for access to Iran nuclear sites over proliferation concerns", url: "https://www.aljazeera.com/news/2026/9/2/urgent-need-for-access-to-iranian-sites-cautions-un-nuclear-watchdog" }
 excerpt: "The UN Security Council convened a special briefing Tuesday on the Iran inspection regime as IAEA chief Rafael Grossi presented a pre-visit assessment ahead of the first on-site verification at Natanz, scheduled for May 19."
 ---
 

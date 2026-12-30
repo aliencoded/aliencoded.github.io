@@ -6,7 +6,11 @@ lastUpdated: 2026-05-12 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, nuclear, diplomacy, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Inspectors had no such access: IAEA reports in June and September 2026 said the agency lacked access to verify Iran's nuclear material."
+fact_check:
+  - { name: "Al-Monitor", title: "UN nuclear watchdog raises proliferation fears over Iran sites", url: "https://www.al-monitor.com/originals/2026/06/un-nuclear-watchdog-raises-proliferation-fears-over-iran-sites" }
+  - { name: "Al Jazeera", title: "IAEA calls for access to Iran nuclear sites over proliferation concerns", url: "https://www.aljazeera.com/news/2026/9/2/urgent-need-for-access-to-iranian-sites-cautions-un-nuclear-watchdog" }
 excerpt: "The UN nuclear watchdog told its Board of Governors that Israeli strikes and emergency inspections have set Iran's enrichment program back by years, while warning that a meaningful quantity of near-weapons-grade uranium remains unaccounted for."
 ---
 

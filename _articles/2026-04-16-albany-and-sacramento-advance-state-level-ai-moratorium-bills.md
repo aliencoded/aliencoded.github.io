@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, ai-moratorium, state-policy, energy, index]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Lawmakers in New York and California pushed competing data-center pause bills through committee Thursday, opening a second front against hyperscaler buildouts as industry lobbyists scramble to fight on two coasts at once."
 correction:
   date: 2026-12-14

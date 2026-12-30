@@ -6,7 +6,11 @@ lastUpdated: 2026-04-28 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, middle-east, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Senate rejected a war powers measure 47-50 on April 30; a House-passed resolution cleared the Senate 50-48 on June 23."
+fact_check:
+  - { name: "CBS News", title: "Senate rejects Democrats' 6th Iran war powers resolution ahead of 60-day deadline", url: "https://www.cbsnews.com/news/senate-iran-war-powers-democrats/" }
+  - { name: "CBS News", title: "Senate adopts House-passed Iran resolution in symbolic rebuke of Trump", url: "https://www.cbsnews.com/news/senate-house-pass-iran-war-powers-resolution-trump/" }
 excerpt: "Senators voted 54-46 Tuesday evening to advance the Kaine-Murphy war powers resolution on Iran, a wider-than-expected bipartisan margin that delivers President Trump the first significant rebuke of his second-term foreign policy and complicates the parallel fight over the $89 billion war supplemental."
 ---
 

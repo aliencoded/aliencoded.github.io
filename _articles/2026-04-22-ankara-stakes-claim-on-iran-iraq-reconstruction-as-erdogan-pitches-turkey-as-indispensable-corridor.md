@@ -6,7 +6,7 @@ lastUpdated: 2026-04-22 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, turkey, reconstruction, middle-east, diplomacy, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "President Erdogan opened a two-day regional reconstruction forum in Ankara on Wednesday, pressing the case for Turkish construction firms, road corridors and ports to anchor the rebuild of Iran and Iraq before the Marseille donor conference convenes next month."
 ---
 

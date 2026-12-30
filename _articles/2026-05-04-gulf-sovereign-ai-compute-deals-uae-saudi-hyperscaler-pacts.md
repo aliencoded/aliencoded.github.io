@@ -6,7 +6,7 @@ lastUpdated: 2026-05-04 15:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, gulf, data-centers, sovereign-cloud, index]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "The UAE and Saudi Arabia signed a combined $42 billion in sovereign AI compute agreements with three U.S. hyperscalers Monday, channeling post-war Gulf ambition into a build that bypasses state-level moratorium fights in California and New York."
 ---
 

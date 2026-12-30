@@ -6,7 +6,11 @@ lastUpdated: 2026-04-06 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Pakistan floated a two-phase ceasefire proposal on April 5, which Iran rejected; a two-week U.S.-Iran ceasefire followed on April 7."
+fact_check:
+  - { name: "Wikipedia", title: "2026 Iran war ceasefire", url: "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire" }
+  - { name: "NPR", title: "Trump announces 2-week ceasefire in Iran", url: "https://www.npr.org/2026/04/07/nx-s1-5776377/iran-war-updates" }
 excerpt: "Pakistan, Saudi Arabia and Egypt jointly released a four-page set of framework principles in Islamabad on Monday, asking Iran and Israel to respond within ten days as the war entered its sixth week."
 ---
 

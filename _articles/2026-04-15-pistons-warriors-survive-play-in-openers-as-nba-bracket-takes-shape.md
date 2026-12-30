@@ -6,7 +6,12 @@ lastUpdated: 2026-04-15 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The April 14 play-in games were won by Charlotte over Miami and Portland over Phoenix. Detroit was the East's No. 1 seed and did not play in."
+fact_check:
+  - { name: "Al Jazeera", title: "Avdija scores 41 as Trail Blazers upset Suns in NBA West play-in", url: "https://www.aljazeera.com/sports/2026/4/15/avdija-scores-41-as-trail-blazers-upset-suns-in-nba-west-play-in" }
+  - { name: "Fox Sports", title: "LaMelo Ball's layup, Miles Bridges' block at buzzer give Hornets 127-126 win over Heat in play-in", url: "https://www.foxsports.com/articles/nba/lamelo-balls-layup-miles-bridges-block-at-buzzer-give-hornets-127126-win-over-heat-in-playin" }
+  - { name: "NBA.com", title: "Starting 5 Daily Newsletter", url: "https://www.nba.com/news/starting-5-hawks-clinch-ant-locks-down-rockets-wembys-40-east-top-4-set" }
 excerpt: "The Detroit Pistons and Golden State Warriors advanced out of Tuesday's NBA play-in openers, setting up Friday elimination games as the league's first-round bracket comes into focus before Saturday's tip-off."
 ---
 

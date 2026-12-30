@@ -6,7 +6,7 @@ lastUpdated: 2026-04-24 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, diplomacy, reconstruction, iran-war, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "France confirmed Friday that an Iranian deputy foreign minister would attend the Marseille reconstruction conference next month, completing a guest list European diplomats called the most ideologically diverse Mediterranean gathering on a Middle East file in a generation."
 ---
 

@@ -6,7 +6,12 @@ lastUpdated: 2026-04-25 09:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The S&P 500 closed at a record near 7,165 on April 24, and Brent was about $105, not $98."
+fact_check:
+  - { name: "Virginia Business", title: "S&P 500, Nasdaq close at records on tech lift, Iran peace talk hopes", url: "https://virginiabusiness.com/sp-500-nasdaq-records-tech-rally-iran-peace/" }
+  - { name: "Yahoo Finance", title: "Stock Market Today, April 24: S&P 500 and Nasdaq Set New Highs on Tech Surge", url: "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-april-24-213435896.html" }
+  - { name: "OilPrice.com", title: "Brent Holds at 105 as Iran Talks Temper Rally", url: "https://oilprice.com/Energy/Energy-General/Brent-Holds-at-105-as-Iran-Talks-Temper-Rally.amp.html" }
 excerpt: "Global equities closed their best week since January and Brent crude settled at $97.85 as the Iran-Israel ceasefire entered a 10th day and a wave of megacap earnings reassured investors about enterprise spending."
 ---
 

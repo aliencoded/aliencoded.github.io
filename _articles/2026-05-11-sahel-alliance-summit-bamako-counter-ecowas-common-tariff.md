@@ -6,7 +6,7 @@ lastUpdated: 2026-05-11 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, sahel, burkina-faso, mali, niger, ecowas, index]
 image: https://images.unsplash.com/photo-1670641290867-d97debf0e5af?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Mali, Burkina Faso and Niger agreed Monday to a unified external tariff, a joint border force and a shared diplomatic mission in Moscow, presenting a coordinated answer to the June 15 ECOWAS ultimatum on civilian transitions."
 ---
 

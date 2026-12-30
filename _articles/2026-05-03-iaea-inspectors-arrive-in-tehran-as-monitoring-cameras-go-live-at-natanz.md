@@ -6,7 +6,11 @@ lastUpdated: 2026-05-03 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, diplomacy, iaea, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "IAEA inspectors did not return to Natanz; the agency was still seeking access to Iran's bombed nuclear sites in June and September."
+fact_check:
+  - { name: "Al Jazeera", title: "UN watchdog, Western nations call on Iran to restart nuclear cooperation", url: "https://www.aljazeera.com/amp/news/2026/6/8/un-watchdog-western-nations-call-on-iran-to-restart-nuclear-cooperation" }
+  - { name: "Al Jazeera", title: "IAEA calls for access to Iran nuclear sites over proliferation concerns", url: "https://www.aljazeera.com/news/2026/9/2/urgent-need-for-access-to-iranian-sites-cautions-un-nuclear-watchdog" }
 excerpt: "An advance team of International Atomic Energy Agency inspectors arrived in Tehran on Sunday and certified the reactivation of surveillance cameras at the Natanz enrichment plant, the first concrete step under the Iran-IAEA accord finalized in Geneva last week."
 ---
 

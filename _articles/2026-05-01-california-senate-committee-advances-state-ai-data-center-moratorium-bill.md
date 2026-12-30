@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, california, regulation, energy, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "A California Senate committee voted Thursday to advance a state bill imposing a moratorium on new AI training data centers above 200 megawatts, as similar measures circulate in New York, Connecticut and Oregon."
 correction:
   date: 2026-12-14

@@ -6,7 +6,10 @@ lastUpdated: 2026-04-19 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, weather, severe-storms, public-health, index]
 image: https://images.unsplash.com/photo-1561470508-fd4df1ed90b2?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The April 17-18 tornado outbreak was centered on the Midwest; no outbreak killing dozens in Mississippi and Alabama on April 19 is recorded."
+fact_check:
+  - { name: "Wikipedia", title: "Tornadoes of 2026", url: "https://en.wikipedia.org/wiki/Tornadoes_of_2026" }
 excerpt: "At least 31 people were killed and more than 200 injured after a violent tornado outbreak tore through the lower Mississippi Valley overnight Saturday into Sunday, leveling neighborhoods in Greenwood, Indianola and the western suburbs of Tuscaloosa and stretching emergency-response systems already drawn down by months of war-related federal redeployments."
 ---
 

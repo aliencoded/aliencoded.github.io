@@ -6,7 +6,11 @@ lastUpdated: 2026-04-12 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Seeds were still open on April 12, but Detroit, not Boston, was the East's No. 1 seed and the top four East places were already set."
+fact_check:
+  - { name: "Fox Sports", title: "The NBA's playoff push for this season has hit its final day. Here's a look at what's happening", url: "https://www.foxsports.com/articles/nba/the-nbas-playoff-push-for-this-season-has-hit-its-final-day-heres-a-look-at-whats-happening" }
+  - { name: "NBA.com", title: "Starting 5 Daily Newsletter", url: "https://www.nba.com/news/starting-5-hawks-clinch-ant-locks-down-rockets-wembys-40-east-top-4-set" }
 excerpt: "Four Eastern Conference seedings and three Western Conference slots remain undecided heading into the NBA's final Sunday slate, with the league's play-in tournament opening Tuesday in Indianapolis and Los Angeles."
 ---
 

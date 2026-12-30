@@ -6,7 +6,11 @@ lastUpdated: 2026-04-23 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, weather, severe-storms, index]
 image: https://images.unsplash.com/photo-1561470508-fd4df1ed90b2?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The major tornado on April 23 struck Enid, Oklahoma, with injuries but no reported deaths; no deadly Arkansas or Tennessee outbreak was found."
+fact_check:
+  - { name: "CBS News", title: "Tornado roars through Enid, Oklahoma, destroys homes, forces Air Force base to close", url: "https://www.cbsnews.com/news/tornado-roars-through-parts-of-oklahoma/" }
+  - { name: "iHeart", title: "Massive Tornado Carved A Path Of Destruction Across Oklahoma For 30 Minutes", url: "https://www.iheart.com/content/2026-04-24-massive-tornado-carved-a-path-of-destruction-across-oklahoma-for-30-minutes/" }
 excerpt: "A sprawling line of supercells tore through eastern Arkansas and western Tennessee overnight, killing at least 14 people and reducing parts of two small towns to debris fields, emergency officials said Thursday."
 ---
 

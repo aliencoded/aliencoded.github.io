@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, midterms, ai-policy, iran-war, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Senators and White House surrogates fanned out across the Sunday programs to defend dueling war-cost accountings and stake early claims on the November map."
 correction:
   date: 2026-12-14

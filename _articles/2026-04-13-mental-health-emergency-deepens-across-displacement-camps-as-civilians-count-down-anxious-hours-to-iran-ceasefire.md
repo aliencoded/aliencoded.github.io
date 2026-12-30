@@ -6,7 +6,11 @@ lastUpdated: 2026-04-13 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, mental-health, displacement, index]
 image: https://images.unsplash.com/photo-1721390017771-78b4c67d9334?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The United States and Iran agreed a two-week ceasefire on April 7-8; talks in Islamabad on April 11-12 ended without a deal."
+fact_check:
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
+  - { name: "Al Jazeera", title: "US and Iran fail to reach a deal after marathon talks in Pakistan", url: "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan" }
 excerpt: "Aid agencies warned Monday that the 72-hour gap between the Islamabad ceasefire announcement and its scheduled Wednesday start was producing a sharp spike in acute anxiety and trauma cases across displacement sites, with last-minute strikes shaking civilians who had begun, briefly, to hope."
 ---
 

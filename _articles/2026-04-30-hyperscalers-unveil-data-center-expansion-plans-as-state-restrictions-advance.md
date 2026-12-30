@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, data-centers, energy, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Late-April earnings reports put big tech companies' planned 2026 capital spending at roughly $700 billion or more, far above the combined $84 billion described here."
+fact_check:
+  - { name: "Tom's Hardware", title: "Big Tech’s AI spending plans reach $725 billion", url: "https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion" }
+  - { name: "Yahoo Finance", title: "Hyperscalers Hit $700 Billion in 2026 AI Spending Plans", url: "https://finance.yahoo.com/sectors/technology/articles/hyperscalers-hit-700-billion-2026-111243744.html" }
 excerpt: "The largest cloud providers detailed multi-billion-dollar data center buildouts, even as new state-level restrictions advanced in Albany and Sacramento."
 correction:
   date: 2026-12-14

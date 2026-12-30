@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, war-powers, middle-east, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The April 26 Sunday shows were dominated by the shooting at the White House Correspondents' Association dinner the night before."
+fact_check:
+  - { name: "NPR", title: "Trump says 'consequential' presidents face more danger after WHCA dinner shooting", url: "https://www.npr.org/2026/04/27/nx-s1-5800133/trump-says-consequential-presidents-face-more-danger-after-whca-dinner-shooting" }
+  - { name: "ABC News", title: "Blanche: System worked to protect Trump in shooting at correspondents’ dinner", url: "https://www.goodmorningamerica.com/news/story/blanche-system-worked-protect-trump-shooting-correspondents-dinner-132396466" }
 excerpt: "With a Senate war powers vote set for the coming week, the Sunday political shows became the first big stress test of how Washington intends to litigate the Iran war after the shooting stopped."
 correction:
   date: 2026-12-14

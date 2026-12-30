@@ -6,7 +6,11 @@ lastUpdated: 2026-04-25 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, china, iran, oil, index]
 image: https://images.unsplash.com/photo-1678532685208-54acdd41187d?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "In April 2026 Chinese refiners were reported paying premiums, not steep discounts, for Iranian oil, amid a US blockade of Iranian ports."
+fact_check:
+  - { name: "Yahoo Finance (Reuters)", title: "China's teapots buy Iranian oil at premiums to Brent for first time in years, sources say", url: "https://finance.yahoo.com/news/chinas-teapots-buy-iranian-oil-043401829.html" }
+  - { name: "Al Jazeera", title: "US sanctions China’s ‘teapot’ refinery for buying Iranian oil", url: "https://www.aljazeera.com/news/2026/4/25/us-sanctions-chinas-teapot-refinery-for-buying-iranian-oil" }
 excerpt: "Chinese independent refiners restarted Iranian crude lifting at the steepest discounts in three years this week, ship-tracking and trade data showed Saturday, as Beijing moved to lock in cheap barrels while Tehran's economy reeled from the war."
 ---
 

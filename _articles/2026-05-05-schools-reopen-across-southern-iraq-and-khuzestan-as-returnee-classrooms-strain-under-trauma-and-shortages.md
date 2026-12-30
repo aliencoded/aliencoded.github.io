@@ -6,7 +6,11 @@ lastUpdated: 2026-05-05 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, humanitarian, middle-east, education, post-war-recovery, index]
 image: https://images.unsplash.com/photo-1721390017772-12182f8b685b?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Reporting from May 2026 said Iranian schools were still closed, with classes held online."
+fact_check:
+  - { name: "Al-Monitor", title: "Three months of classes held online in Iran because of war", url: "https://www.al-monitor.com/originals/2026/05/three-months-classes-held-online-iran-because-war" }
+  - { name: "Annahar", title: "Iranian families weigh safety and strain as schools remain closed after war", url: "https://en.annahar.com/en/313379/three-months-of-remote-learning-in-iran-schools-remain-closed-until-further-notice" }
 excerpt: "Provincial education ministries in southern Iraq and Iran's Khuzestan province reopened more than 1,800 schools to returning displaced families on Monday, with aid agencies warning that overcrowded rooms, missing teachers and untreated trauma threaten to swamp the rollout."
 ---
 

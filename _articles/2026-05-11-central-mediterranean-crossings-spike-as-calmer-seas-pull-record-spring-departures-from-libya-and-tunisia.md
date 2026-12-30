@@ -6,7 +6,11 @@ lastUpdated: 2026-05-11 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, migration, mediterranean, libya, tunisia, humanitarian, index]
 image: https://images.unsplash.com/photo-1721390017772-12182f8b685b?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Arrivals in Italy did not spike: by late May 2026 they were about 10,000, roughly half the number for the same period of 2025."
+fact_check:
+  - { name: "UNHCR", title: "Italy weekly sea arrivals Update - 25 May 2026", url: "https://data.unhcr.org/en/documents/details/122599" }
+  - { name: "Il Sole 24 Ore", title: "Migrant arrivals down by 54 per cent but 1200 deaths recorded", url: "https://en.ilsole24ore.com/art/migrant-arrivals-down-by-54-per-cent-but-1200-deaths-recorded-AJXC1aqC" }
 excerpt: "Italian and Maltese authorities recorded more than 9,400 central Mediterranean arrivals in the first ten days of May, a four-year high for the period, as calmer seas and easing winds reopened a smuggling corridor that had been throttled for most of the Iran war winter."
 ---
 

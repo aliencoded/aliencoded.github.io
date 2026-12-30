@@ -6,7 +6,11 @@ lastUpdated: 2026-03-30 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, iraq, escalation, index]
 image: https://images.unsplash.com/photo-1728320696422-74eff3ea0a21?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Reporting puts total U.S. deaths in the war at 13 as of late March and April 8; no March 30 attack killing nine Americans at Ain al-Asad was reported."
+fact_check:
+  - { name: "NBC News", title: "As U.S. and Iran agree to a ceasefire, what's actually in the deal — and will it last?", url: "https://www.nbcnews.com/world/iran/us-iran-agree-ceasefire-actually-deal-will-last-rcna266838" }
+  - { name: "Al Jazeera", title: "At least 15 US troops wounded in Iran strike on Saudi airbase: Reports", url: "https://www.aljazeera.com/news/2026/3/28/at-least-15-us-troops-wounded-in-iran-strike-on-saudi-airbase-reports" }
 excerpt: "A predawn barrage of Iranian ballistic missiles and drones struck Ain al-Asad airbase in western Iraq on Monday, killing at least nine American service members and wounding more than 40 in what U.S. officials called the deadliest single attack of the month-old war."
 ---
 

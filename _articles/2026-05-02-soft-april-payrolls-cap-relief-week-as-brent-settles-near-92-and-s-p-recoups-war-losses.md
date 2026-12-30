@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, jobs, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The April jobs report came out on May 8 and beat expectations with 115,000 jobs, and Brent crude was about $111 on May 1, not $92."
+fact_check:
+  - { name: "FOX Business", title: "US economy added 115,000 jobs in April, beating expectations", url: "https://foxbusiness.com/economy/us-jobs-report-april-2026" }
+  - { name: "KTAR", title: "Asian shares gain with most markets closed for May Day while oil holds steady at $111 a barrel", url: "https://ktar.com/national-news/asian-shares-gain-with-most-markets-closed-for-may-day-while-oil-holds-steady-at-111-a-barrel/5855170/" }
 excerpt: "A cooler-than-expected April jobs report, three blockbuster tech prints and a Brent benchmark drifting toward $92 left global investors closing the first post-ceasefire month with the S&P 500 back above its February highs."
 correction:
   date: 2026-12-14

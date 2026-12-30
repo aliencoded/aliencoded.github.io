@@ -6,7 +6,11 @@ lastUpdated: 2026-04-09 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Detroit Pistons had clinched the Eastern Conference's top seed on April 4; the Boston Celtics did not take it."
+fact_check:
+  - { name: "AOL", title: "Pistons clinch No. 1 seed in East; who will they play in playoffs?", url: "https://www.aol.com/news/pistons-clinch-no-1-seed-012339851.html" }
+  - { name: "ESPN", title: "'Gritty' Pistons clinch East's top seed despite missing Cade Cunningham", url: "https://www.espn.co.uk/nba/story/_/id/48400930/gritty-pistons-clinch-east-top-seed-missing-cade-cunningham" }
 excerpt: "With five nights left in the NBA regular season, five seedings across both conferences remain mathematically live, setting up a final stretch that could send the Lakers into a 5-versus-4 showdown with Denver and push the Magic into the East's top six for the first time since 2010."
 ---
 

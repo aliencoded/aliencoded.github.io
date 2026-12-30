@@ -6,7 +6,7 @@ lastUpdated: 2026-03-31 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, yemen, refugees, index]
 image: https://images.unsplash.com/photo-1721390017771-78b4c67d9334?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Aid agencies warned Tuesday that the opening of a Yemeni front in the Iran war has knocked out water and grid power for more than 1.6 million people in Houthi-held areas, with cholera surveillance teams already reporting suspect cases in Hodeidah."
 ---
 

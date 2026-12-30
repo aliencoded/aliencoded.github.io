@@ -6,7 +6,11 @@ lastUpdated: 2026-05-04 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, burkina-faso, ecowas, sahel, index]
 image: https://images.unsplash.com/photo-1670641308198-a466142b6b6f?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Burkina Faso formally left ECOWAS on January 29, 2025, along with Mali and Niger."
+fact_check:
+  - { name: "Al Jazeera", title: "Military governments lead West African trio out of ECOWAS regional bloc", url: "https://www.aljazeera.com/amp/news/2025/1/29/military-governments-lead-west-african-trio-out-of-ecowas-regional-bloc" }
+  - { name: "Ahram Online", title: "Burkina Faso, Mali and Niger officially leave West Africa bloc", url: "https://english.ahram.org.eg/News/539454.aspx" }
 excerpt: "West African leaders gave Ouagadougou's junta six weeks to publish a binding electoral calendar, the bloc's sharpest move yet against the Sahel breakaway states amid worsening insurgent violence."
 ---
 

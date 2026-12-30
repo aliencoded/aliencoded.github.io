@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, earnings, hyperscalers, capex, index]
 image: https://images.unsplash.com/photo-1680992044138-ce4864c2b962?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Microsoft, Alphabet and Meta reported on April 29, after this article's date; combined 2026 spending plans with Amazon reached about $725 billion."
+fact_check:
+  - { name: "Yahoo Finance", title: "'Magnificent 7' earnings rush reveals AI spending surge, with hyperscaler capex set to reach $725 billion in 2026", url: "https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html" }
+  - { name: "Tom's Hardware", title: "Big Tech’s AI spending plans reach $725 billion", url: "https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion" }
 excerpt: "Microsoft, Alphabet and Meta Platforms collectively guided to more than $215 billion in 2026 data-center capital spending this week, raising their pre-war commitments."
 correction:
   date: 2026-12-14

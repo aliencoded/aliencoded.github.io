@@ -6,7 +6,7 @@ lastUpdated: 2026-04-21 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, ceasefire, index]
 image: https://images.unsplash.com/photo-1761789083759-42c4fcb31b7e?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Iran's parliament opened an emergency session in Tehran on Tuesday to confront a collapsing currency, soaring food prices and the first audible calls from inside the system for an accounting of the war, just six days into the ceasefire with Israel."
 ---
 

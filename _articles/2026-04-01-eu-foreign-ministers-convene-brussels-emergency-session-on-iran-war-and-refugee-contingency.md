@@ -6,7 +6,7 @@ lastUpdated: 2026-04-01 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, diplomacy, middle-east, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "European Union foreign ministers gathered in Brussels on Wednesday for an emergency session on the Iran war, focused on Strait of Hormuz shipping protection, refugee contingencies in the Levant, and a coordinated diplomatic line to support the Islamabad peace track."
 ---
 

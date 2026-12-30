@@ -6,7 +6,11 @@ lastUpdated: 2026-05-12 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, basketball, baseball, playoffs, sports, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Celtics could not have beaten Cleveland: Philadelphia eliminated them in the first round on May 2."
+fact_check:
+  - { name: "Al Jazeera", title: "Joel Embiid, 76ers knock out second-seeded Celtics in NBA Playoffs", url: "https://www.aljazeera.com/amp/sports/2026/5/3/joel-embiid-76ers-knock-out-second-seeded-celtics-in-nba-playoffs" }
+  - { name: "Wikipedia", title: "2026 NBA playoffs", url: "https://en.wikipedia.org/wiki/2026_NBA_playoffs" }
 excerpt: "Boston punched the first conference-final ticket of the postseason Monday night, sending Cleveland home in five games, while Oklahoma City and Minnesota prepared for a pivotal Game 5 at Paycom Center on Tuesday."
 ---
 

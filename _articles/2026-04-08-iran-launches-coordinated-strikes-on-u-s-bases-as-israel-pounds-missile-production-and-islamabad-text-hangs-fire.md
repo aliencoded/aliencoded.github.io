@@ -6,7 +6,11 @@ lastUpdated: 2026-04-08 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, israel, military, index]
 image: https://images.unsplash.com/photo-1728320696422-74eff3ea0a21?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "A two-week U.S.-Iran ceasefire was announced on April 7, and U.S. deaths in the war were reported at 13 as of early April."
+fact_check:
+  - { name: "NPR", title: "Trump announces 2-week ceasefire in Iran", url: "https://www.npr.org/2026/04/07/nx-s1-5776377/iran-war-updates" }
+  - { name: "FOX 5 New York", title: "Remembering the 13 service members who died in Iran conflict", url: "https://www.fox5ny.com/news/u-s-service-members-lost-during-iran-conflict" }
 excerpt: "Iranian and allied forces struck five U.S. installations across Iraq and the Gulf in a coordinated overnight assault that killed at least nine American service members, even as Israeli jets again hit missile-production sites and mediators in Islamabad waited for Tehran's written reply."
 ---
 

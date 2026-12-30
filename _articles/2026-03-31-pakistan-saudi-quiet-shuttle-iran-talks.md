@@ -6,7 +6,7 @@ lastUpdated: 2026-03-31 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Pakistani and Saudi mediators conducted back-to-back meetings in Tehran and Jerusalem on Tuesday, pushing a draft framework for de-escalation as the Iran-Israel conflict entered its second month with no halt in strikes."
 ---
 

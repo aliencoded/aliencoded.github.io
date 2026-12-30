@@ -6,7 +6,12 @@ lastUpdated: 2026-04-01 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, oil, opec, energy, markets, index]
 image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Eight OPEC+ members agreed on April 5, 2026 to raise May output targets by 206,000 barrels a day, not 1.5 million in Vienna."
+fact_check:
+  - { name: "Saudi Gazette", title: "OPEC+ countries agree to raise oil output by 206,000 bpd from May", url: "https://saudigazette.com.sa/article/660268" }
+  - { name: "Rigzone", title: "OPEC+ Decides to Boost Production in May", url: "https://www.rigzone.com/news/opec_decides_to_boost_production_in_may-6-apr-2026-183384-article/" }
+  - { name: "The Star", title: "OPEC+ to ramp up oil output in May amid global energy crisis", url: "https://www.thestar.com.my/news/world/2026/04/06/opec-to-ramp-up-oil-output-in-may-amid-global-energy-crisis" }
 excerpt: "OPEC+ ministers meeting in emergency session in Vienna agreed Tuesday to add roughly 1.5 million barrels a day to global supply over the coming six weeks, the alliance's largest coordinated production response since the pandemic and a direct intervention in the Iran war's grip on energy markets."
 ---
 

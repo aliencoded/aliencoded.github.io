@@ -2,19 +2,31 @@
   Warning for older AI-written articles published without sources.
   unverified: unchecked | event_confirmed | not_found | contradicted
   unverified_note: optional sentence on what the check found.
+  fact_check: real reporting the article was checked against. These are not the article's own sources.
 {%- endcomment -%}
 <aside class="perspectives unverified" aria-labelledby="unverified-heading">
-  <h2 id="unverified-heading">Unverified article</h2>
   {% case page.unverified %}
-  {% when "event_confirmed" %}
-  <p>An AI wrote this article without listing sources. We have since found reporting on the main event, linked below. We have not confirmed the rest, and some people, quotes, numbers and details may be invented.</p>
-  {% when "not_found" %}
-  <p>An AI wrote this article without listing sources. We looked for reporting on it and found none. The event, people, quotes and numbers in it may be invented.</p>
   {% when "contradicted" %}
-  <p>An AI wrote this article without listing sources. Reporting we found, linked below, conflicts with what it says. Do not treat it as news.</p>
+  <h2 id="unverified-heading">This article conflicts with real reporting</h2>
+  <p>An AI wrote this article without sources. Its main claims do not match the reporting we found. Do not treat it as news.</p>
+  {% when "not_found" %}
+  <h2 id="unverified-heading">Unverified article</h2>
+  <p>An AI wrote this article without sources. We looked for reporting on this event and found none. The event, people, quotes and numbers in it may be invented.</p>
+  {% when "event_confirmed" %}
+  <h2 id="unverified-heading">Partly unverified article</h2>
+  <p>An AI wrote this article without sources. We have since found reporting on the main event, but have not confirmed the rest. Some people, quotes, numbers and details may be invented.</p>
   {% else %}
+  <h2 id="unverified-heading">Unverified article</h2>
   <p>An AI wrote this article without listing sources, and we have not checked it yet. Some of the events, people, quotes and numbers in it may be invented.</p>
   {% endcase %}
-  {% if page.unverified_note %}<p>{{ page.unverified_note }}</p>{% endif %}
+  {% if page.unverified_note %}<p><strong>What we found:</strong> {{ page.unverified_note | escape }}</p>{% endif %}
+  {% if page.fact_check.size > 0 %}
+  <p><strong>Real reporting we checked this against:</strong></p>
+  <ul class="meter-links">
+    {% for s in page.fact_check %}
+      <li><a href="{{ s.url }}" target="_blank" rel="noopener noreferrer">{{ s.title | escape }}</a> ({{ s.name | escape }})</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
   <p class="perspectives__note">Please do not rely on or quote this article. <a href="{{ '/pages/ethics/' | relative_url }}#unverified">Why we label articles this way</a></p>
 </aside>

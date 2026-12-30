@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, energy, finance, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Brent crude steadied near $112 a barrel and global equities opened the week mixed Monday as traders weighed a fresh round of weekend strikes against signs that mediators in Islamabad were closing on a framework to halt the Iran war."
 correction:
   date: 2026-12-14

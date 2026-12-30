@@ -6,7 +6,11 @@ lastUpdated: 2026-03-30 09:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, energy, finance, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Gold traded around $4,500 an ounce at the end of March 2026, far above $3,400, and was heading for its worst month since 2008."
+fact_check:
+  - { name: "Kitco", title: "Gold rises over 3%, but on track for worst month since 2008", url: "https://www.kitco.com/news/off-the-wire/2026-03-31/gold-rises-over-3-track-worst-month-2008" }
+  - { name: "Trading Economics", title: "Gold Tops $4,570 but Heads for Worst Monthly Drop Since 2008", url: "https://tradingeconomics.com/commodity/gold/news/537895" }
 excerpt: "Spot gold surged past $3,400 an ounce and European equities slid more than 2 percent at Monday's open as the Iran war drove a fresh global rotation into safe-haven assets ahead of OPEC+ consultations in Vienna."
 ---
 

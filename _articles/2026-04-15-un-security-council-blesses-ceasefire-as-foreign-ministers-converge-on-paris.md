@@ -6,7 +6,12 @@ lastUpdated: 2026-04-15 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, ceasefire, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "No Security Council vote endorsing a ceasefire on April 15 is reported; on April 7 Russia and China vetoed a resolution on the Strait of Hormuz."
+fact_check:
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
+  - { name: "Al Jazeera", title: "US and Iran fail to reach a deal after marathon talks in Pakistan", url: "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan" }
+  - { name: "Al Jazeera", title: "Russia and China block UN resolution on Strait of Hormuz", url: "https://aljazeera.com/news/2026/4/7/russia-and-china-block-un-resolution-on-strait-of-hormuz" }
 excerpt: "The U.N. Security Council voted 14-0-1 Wednesday morning to endorse the Islamabad ceasefire framework as foreign ministers from a dozen capitals converged on Paris for a hastily called conference on verification, sanctions and the shape of post-war diplomacy."
 ---
 

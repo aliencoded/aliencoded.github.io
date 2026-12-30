@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, midterms, white-house, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "On the real May 10 Sunday shows the Iran war was unresolved, with a fragile ceasefire, recent exchanges of fire and the Strait of Hormuz still largely blocked."
+fact_check:
+  - { name: "CBS News", title: "Full transcript of \"Face the Nation with Margaret Brennan,\" May 10, 2026", url: "https://www.cbsnews.com/news/face-the-nation-full-transcript-05-10-2026" }
+  - { name: "ABC News", title: "'This Week' Transcript 5-10-26: Amb. Mike Waltz, Dr. Michael Osterholm & Adm. William McRaven", url: "https://abcnews.com/Politics/week-transcript-5-10-26-amb-mike-waltz/story?id=132817455" }
 excerpt: "Lawmakers used the Sunday talk circuit to litigate the war's price tag, with both parties testing midterm themes nearly four weeks after the Iran ceasefire took hold."
 correction:
   date: 2026-12-14

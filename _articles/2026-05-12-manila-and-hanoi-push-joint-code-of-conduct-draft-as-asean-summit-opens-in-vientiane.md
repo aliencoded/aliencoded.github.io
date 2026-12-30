@@ -6,7 +6,11 @@ lastUpdated: 2026-05-12 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, asean, south-china-sea, philippines, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The 2026 ASEAN summit was held in Cebu, Philippines, and had ended by May 9; it did not open in Vientiane on May 12."
+fact_check:
+  - { name: "ASEAN", title: "Secretary-General of ASEAN attends the Plenary Session of the 48th ASEAN Summit in Cebu, Philippines", url: "https://asean.org/secretary-general-of-asean-attends-the-plenary-session-of-the-48th-asean-summit-in-cebu-philippines" }
+  - { name: "The Star", title: "Asean caps Cebu Summit with unity call amid global uncertainty", url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/09/asean-caps-cebu-summit-with-unity-call-amid-global-uncertainty" }
 excerpt: "The Philippines and Vietnam tabled a joint maritime code-of-conduct draft on the opening day of the ASEAN summit, an unusually direct challenge to Beijing as Southeast Asian leaders sought to redirect attention to regional disputes after the Iran war."
 ---
 

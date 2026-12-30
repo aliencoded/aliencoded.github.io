@@ -6,7 +6,12 @@ lastUpdated: 2026-04-15 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The S&P 500 did close at a record on April 15, up 0.8%, but the ceasefire was then in its second week."
+fact_check:
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
+  - { name: "ABC News", title: "S&P 500 closes at record high as US-Iran ceasefire enters second week", url: "https://abcnews.com/Business/sp-500-hits-record-high-us-iran-ceasefire/story?id=132056503" }
+  - { name: "PBS News", title: "Wall Street hits record as S&P 500 continues 2-week rally boosted by hopes for Iran war’s end", url: "https://www.pbs.org/newshour/economy/wall-street-hits-record-as-sp-500-continues-2-week-rally-boosted-by-hopes-for-iran-wars-end" }
 excerpt: "Global equities staged their sharpest one-day rally in nearly two years and Brent crude shed more than 6% as the Iran-Israel ceasefire formally took effect at midnight GMT, ending six weeks of regional warfare."
 ---
 

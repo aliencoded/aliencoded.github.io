@@ -6,7 +6,11 @@ lastUpdated: 2026-04-15 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, ceasefire, diplomacy, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The United States and Iran agreed a two-week ceasefire on April 7-8; talks in Islamabad on April 11-12 ended without a deal."
+fact_check:
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
+  - { name: "Al Jazeera", title: "US and Iran fail to reach a deal after marathon talks in Pakistan", url: "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan" }
 excerpt: "A six-week war between Iran and an Israeli-American coalition paused at 00:00 GMT Wednesday under terms brokered in Islamabad, with U.N. observers deploying along the Strait of Hormuz as the first day held without major incident."
 ---
 

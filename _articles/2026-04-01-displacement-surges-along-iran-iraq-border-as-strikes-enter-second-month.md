@@ -6,7 +6,7 @@ lastUpdated: 2026-04-01 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, index]
 image: https://images.unsplash.com/photo-1721390017772-12182f8b685b?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Aid agencies estimated more than 480,000 people have been displaced inside Iran and along the Iraqi border since strikes began a month ago, with shelter capacity in three provinces already exceeded."
 ---
 

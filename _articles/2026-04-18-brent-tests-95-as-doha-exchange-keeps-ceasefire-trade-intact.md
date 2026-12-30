@@ -6,7 +6,11 @@ lastUpdated: 2026-04-18 09:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Oil fell sharply to around $90 or lower on April 17 after Iran declared the Strait of Hormuz open; April 18 was a Saturday, when markets were closed."
+fact_check:
+  - { name: "World Oil", title: "Iran reopens Strait of Hormuz during ceasefire, oil prices plunge", url: "https://www.worldoil.com/news/2026/4/17/iran-reopens-strait-of-hormuz-during-ceasefire-oil-prices-plunge/" }
+  - { name: "Dawn", title: "Oil tumbles 11pc as supply fears ease", url: "https://www.dawn.com/news/1992769/oil-tumbles-11pc-as-supply-fears-ease" }
 excerpt: "Brent crude slid toward $95 a barrel and European bourses opened firmer Saturday as traders priced in a smooth start to the Doha prisoner exchange, the most concrete test yet of the four-day-old Iran ceasefire."
 ---
 

@@ -6,7 +6,12 @@ lastUpdated: 2026-04-04 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, iran, israel, index]
 image: https://images.unsplash.com/photo-1640693788837-e1903a5fdb95?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Israel hit a petrochemical complex in Mahshahr on April 4, but the Tel Aviv barrage killing 16 that this story says prompted 27-target strikes was not reported."
+fact_check:
+  - { name: "Wikipedia", title: "Portal:Current events/2026 April 4", url: "https://en.wikipedia.org/wiki/Portal:Current_events/2026_April_4" }
+  - { name: "Daily Sabah", title: "Iran fires largest missile salvo of war toward central Israel", url: "https://www.dailysabah.com/world/mid-east/iran-fires-largest-missile-salvo-of-war-toward-central-israel/amp" }
+  - { name: "NBC News", title: "As U.S. and Iran agree to a ceasefire, what's actually in the deal — and will it last?", url: "https://www.nbcnews.com/world/iran/us-iran-agree-ceasefire-actually-deal-will-last-rcna266838" }
 excerpt: "Israeli warplanes and standoff munitions hit at least 27 sites across Iran in a sweeping overnight operation that targeted enrichment infrastructure near Natanz, IRGC command nodes and the Bandar Abbas oil-export terminal, officials in Tel Aviv and Tehran said."
 ---
 

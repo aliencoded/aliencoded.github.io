@@ -6,7 +6,11 @@ lastUpdated: 2026-04-10 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "A two-week ceasefire had been agreed on April 7, and U.S.-Iran talks in Islamabad began April 11; Iran was not merely signaling a possible pause on April 10."
+fact_check:
+  - { name: "NPR", title: "Trump announces 2-week ceasefire in Iran", url: "https://www.npr.org/2026/04/07/nx-s1-5776377/iran-war-updates" }
+  - { name: "Al Jazeera", title: "US and Iran fail to reach a deal after marathon talks in Pakistan", url: "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan" }
 excerpt: "Mediators in Islamabad circulated a draft of 'framework principles' Friday as Iran's foreign minister signaled openness to a conditional halt in strikes, raising the strongest hope yet for a ceasefire in a war now in its sixth week."
 ---
 

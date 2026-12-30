@@ -6,7 +6,7 @@ lastUpdated: 2026-05-06 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, midterms, index]
 image: https://images.unsplash.com/photo-1540908390241-82158ab62887?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "The House on Wednesday adopted the Holloway resolution establishing an independent commission to investigate the conduct of the U.S. war against Iran, 248-184, after 37 Republicans broke with leadership on a measure Speaker Mike Johnson had tried for three weeks to bottle up."
 ---
 

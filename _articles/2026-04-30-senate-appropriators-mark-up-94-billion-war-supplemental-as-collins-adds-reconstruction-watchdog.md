@@ -6,7 +6,11 @@ lastUpdated: 2026-04-30 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, war-costs, supplemental, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The White House did not send its Iran war funding request, for $87.6 billion, to Congress until June 24, 2026."
+fact_check:
+  - { name: "PBS NewsHour", title: "White House seeks $87.6B from Congress for Iran war costs, U.S. farmers and Ebola response", url: "https://www.pbs.org/newshour/politics/white-house-seeks-87-6b-from-congress-for-iran-war-costs-u-s-farmers-and-ebola-response" }
+  - { name: "Defense News", title: "White House asks Congress for $87.6 billion, mostly for Iran war", url: "https://www.defensenews.com/congress/2026/06/24/white-house-asks-congress-for-876-billion-mostly-for-iran-war/" }
 excerpt: "The Senate Appropriations Committee opened markup of a $94.1 billion Iran war supplemental Thursday morning, bolting on roughly $4.7 billion in mental health funding and a Senate-confirmed inspector general for reconstruction over administration objections."
 ---
 

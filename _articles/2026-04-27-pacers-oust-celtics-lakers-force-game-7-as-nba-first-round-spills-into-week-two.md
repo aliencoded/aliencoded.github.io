@@ -6,7 +6,11 @@ lastUpdated: 2026-04-27 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Boston was eliminated on May 2 by the Philadelphia 76ers in seven games, not by the Pacers in five."
+fact_check:
+  - { name: "Al Jazeera", title: "Joel Embiid, 76ers knock out second-seeded Celtics in NBA Playoffs", url: "https://www.aljazeera.com/sports/2026/5/3/joel-embiid-76ers-knock-out-second-seeded-celtics-in-nba-playoffs" }
+  - { name: "CBS News", title: "Philadelphia 76ers defeat Boston Celtics in Game 7, advance to Eastern Conference Semifinals", url: "https://www.cbsnews.com/boston/news/philadelphia-76ers-boston-celtics-game-7/" }
 excerpt: "Indiana eliminated the top-seeded Boston Celtics in five games at TD Garden, the Lakers survived in Phoenix to force a decisive Game 7, and three first-round series will now run into next week, pushing the NBA's conference semifinal schedule back."
 ---
 

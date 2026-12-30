@@ -6,7 +6,7 @@ lastUpdated: 2026-04-30 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, midterms, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "A House discharge petition seeking to create an independent Iran war commission cleared the 218-signature threshold Thursday morning after four Republicans added their names, stripping Speaker Mike Johnson of his ability to keep the measure off the floor."
 ---
 

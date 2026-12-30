@@ -6,7 +6,11 @@ lastUpdated: 2026-05-12 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, war-powers, midterms, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The war funding request was not sent to Congress until late June, so there was no Senate committee vote on it on May 12."
+fact_check:
+  - { name: "PBS News", title: "WATCH: Hegseth, Caine defend Trump's funding request to Congress as Iran war reignites", url: "https://www.pbs.org/newshour/amp/politics/watch-live-hegseth-caine-testify-on-trumps-funding-request-before-senate-as-iran-war-reignites" }
+  - { name: "ABC7", title: "Hegseth estimates Iran war has cost $37.5 billion as he defends funding request to Congress", url: "https://abc7.com/story/hegseth-is-facing-questions-senators-funding-iran-war/19551350/" }
 excerpt: "Senate Appropriations reported the $94.1 billion war supplemental to the floor on a 23-5 vote Tuesday after a bruising hearing in which Veterans Affairs Secretary Patrick Hagan acknowledged a backlog of more than 11,000 unresolved post-deployment claims from the Iran campaign."
 ---
 

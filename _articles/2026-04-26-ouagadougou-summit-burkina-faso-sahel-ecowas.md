@@ -6,7 +6,11 @@ lastUpdated: 2026-04-26 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, sahel, ecowas, index]
 image: https://images.unsplash.com/photo-1670641308198-a466142b6b6f?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The alliance's Ouagadougou summit, its third, was held in December 2026; no April summit was reported."
+fact_check:
+  - { name: "Al Jazeera", title: "Burkina Faso leader vows AES alliance crackdown on armed groups in Sahel", url: "https://www.aljazeera.com/news/2025/12/24/burkina-faso-leader-vows-sahel-alliance-crackdown-on-armed-groups" }
+  - { name: "Ahram Online (AP)", title: "Sahel junta leaders vow to fight attempts to ‘destabilise’ their alliance as security worsens", url: "https://english.ahram.org.eg/News/586602.aspx" }
 excerpt: "Captain Ibrahim Traore convened the leaders of Mali and Niger in Ouagadougou on Sunday to formalize a new Sahel security pact, in a move that further isolates the three juntas from ECOWAS and Paris."
 ---
 

@@ -6,7 +6,11 @@ lastUpdated: 2026-05-09 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, midterms, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "No such Senate vote happened. The administration sent its Iran war supplemental request to Congress in late June, and senators were still holding hearings on it in July."
+fact_check:
+  - { name: "PBS News", title: "WATCH: Hegseth, Caine defend Trump's funding request to Congress as Iran war reignites", url: "https://www.pbs.org/newshour/amp/politics/watch-live-hegseth-caine-testify-on-trumps-funding-request-before-senate-as-iran-war-reignites" }
+  - { name: "ABC7", title: "Hegseth estimates Iran war has cost $37.5 billion as he defends funding request to Congress", url: "https://abc7.com/story/hegseth-is-facing-questions-senators-funding-iran-war/19551350/" }
 excerpt: "The Senate cleared a $94.6 billion Iran war supplemental late Friday by 67-33, sending to a divided House a package that bundles munitions replenishment with the certification language the White House has spent two weeks trying to strip."
 ---
 

@@ -6,7 +6,11 @@ lastUpdated: 2026-04-27 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, israel, ceasefire, post-war, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Itamar Ben-Gvir was still Israel's national security minister on May 20, 2026; no April resignation was reported."
+fact_check:
+  - { name: "CBS News", title: "Netanyahu rebukes Israeli security minister after video shows degrading treatment of Gaza flotilla activists", url: "https://www.cbsnews.com/news/netanyahu-rebukes-israeli-minister-after-video-shows-degrading-treatment-of-gaza-flotilla-activists/" }
+  - { name: "JTA", title: "Itamar Ben-Gvir draws criticism from Netanyahu for video taunting detained flotilla activists", url: "https://www.jta.org/2026/05/20/israel/itamar-ben-gvir-draws-criticism-from-netanyahu-for-video-taunting-detained-flotilla-activists" }
 excerpt: "Two far-right ministers quit Prime Minister Benjamin Netanyahu's cabinet on Monday in protest of the Islamabad ceasefire, leaving the Israeli government with a one-seat Knesset majority and clouding the post-war diplomatic track 12 days into the truce."
 ---
 

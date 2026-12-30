@@ -6,7 +6,12 @@ lastUpdated: 2026-04-18 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The real Saturday openers were Cavaliers-Raptors, Nuggets-Timberwolves, Knicks-Hawks and Lakers-Rockets; Boston and Oklahoma City opened Sunday."
+fact_check:
+  - { name: "Wikipedia", title: "2026 NBA playoffs", url: "https://en.wikipedia.org/wiki/2026_NBA_playoffs" }
+  - { name: "Sky Sports", title: "NBA playoffs: LeBron James and Luke Kennard lead LA Lakers to shock win over Houston Rockets in Game 1", url: "https://www.skysports.com/nba/news/12040/13533626/nba-playoffs-lebron-james-and-luke-kennard-lead-la-lakers-to-shock-win-over-houston-rockets-in-game-one-with-kevin-durant-absent" }
+  - { name: "Pulse Sports", title: "NBA Playoffs: Lakers take Game 1 against Rockets, Nuggets, Cavs win big", url: "https://www.pulsesports.ng/story/nba-playoffs-lakers-take-game-1-against-rockets-nuggets-cavs-win-big-2026041907532815323" }
 excerpt: "The NBA's first round begins Saturday with four Game 1s, top seeds Boston and Oklahoma City opening at home, and a Lakers-Nuggets matchup that survived the play-in chaos as the marquee draw of the opening weekend."
 ---
 

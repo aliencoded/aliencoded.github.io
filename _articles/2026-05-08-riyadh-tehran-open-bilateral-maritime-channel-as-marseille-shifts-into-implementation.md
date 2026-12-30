@@ -6,7 +6,7 @@ lastUpdated: 2026-05-08 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, gulf, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Saudi Arabia and Iran agreed Friday to open a direct bilateral channel on maritime security in the Persian Gulf, the first standing Riyadh-Tehran working group since the April ceasefire and a discreet sequel to the Marseille pledging conference."
 ---
 

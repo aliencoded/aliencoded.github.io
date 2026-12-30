@@ -6,7 +6,7 @@ lastUpdated: 2026-04-04 13:00:00 -0500
 author: [MetaCurrents Staff]
 image: https://images.unsplash.com/photo-1626695436783-d942d5928174?q=80&w=1600&auto=format&fit=crop
 categories: [articles, global, middle-east, humanitarian, yemen, displacement, index]
-unverified: unchecked
+unverified: not_found
 excerpt: "A cholera outbreak that resurfaced in February has accelerated through camps around Hodeidah as U.S. and Saudi strikes on Houthi launch sites drive a second wave of displacement, with aid agencies warning that water systems are days from failure."
 ---
 

@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, war-costs, midterms, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The White House sent its war funding request on June 24, 2026, for $87.6 billion, not in April."
+fact_check:
+  - { name: "Al Jazeera", title: "Trump White House requests $87.6bn in spending, including for Iran war", url: "https://www.aljazeera.com/news/2026/6/24/trump-white-house-requests-87-6bn-in-spending-including-for-iran-war" }
+  - { name: "Defense News", title: "White House asks Congress for $87.6 billion, mostly for Iran war", url: "https://www.defensenews.com/congress/2026/06/24/white-house-asks-congress-for-876-billion-mostly-for-iran-war/" }
 excerpt: "The Trump administration formally requested $89.4 billion in emergency war-related spending Friday, opening a fight that has split Republicans between hawks who want more and fiscal conservatives demanding offsets before any floor vote."
 correction:
   date: 2026-12-14

@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, earnings, oil, index]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Tesla reported results on April 22 and raised its spending plans; Bank of America had reported on April 15, not April 23."
+fact_check:
+  - { name: "Yahoo Finance", title: "Tesla Q1 analyst reaction: Capex rise a surprise but needed for AI, Optimus, robotaxi, chip fab build-out", url: "https://finance.yahoo.com/markets/stocks/article/tesla-q1-analyst-reaction-capex-rise-a-surprise-but-needed-for-ai-optimus-robotaxi-chip-fab-build-out-145253241.html" }
+  - { name: "BNN Bloomberg", title: "Bank of America beat profit estimates as trading, investment banking shine", url: "https://www.bnnbloomberg.ca/business/2026/04/15/bank-of-america-beat-profit-estimates-as-trading-investment-banking-shine/" }
 excerpt: "U.S. equity futures wobbled into the cash open Thursday as a mixed batch of overnight earnings underscored that corporate guidance, not the receding Iran-Israel war, has become the dominant input for spring positioning."
 correction:
   date: 2026-12-14

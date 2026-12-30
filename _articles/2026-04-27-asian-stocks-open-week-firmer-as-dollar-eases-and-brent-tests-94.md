@@ -6,7 +6,11 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent rose to around $108 a barrel on April 27 as US-Iran talks stalled; it was not near $94."
+fact_check:
+  - { name: "Dawn", title: "Oil jumps more than 2pc as US-Iran peace talks stall", url: "https://www.dawn.com/news/1995363" }
+  - { name: "Gulf News", title: "Oil jumps as US–Iran talks stall, Hormuz tanker squeeze", url: "https://gulfnews.com/business/energy/oil-jumps-more-than-2-monday-as-usiran-talks-stall-hormuz-tanker-squeeze-1.500520118" }
 excerpt: "Global equities advanced and crude slipped to a five-week low at Monday's open as investors moved past the Iran war premium and lined up for results from Microsoft, Apple and Nvidia in the busiest stretch of earnings season."
 correction:
   date: 2026-12-14

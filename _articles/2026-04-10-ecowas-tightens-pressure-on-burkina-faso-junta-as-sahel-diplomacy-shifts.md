@@ -6,7 +6,7 @@ lastUpdated: 2026-04-10 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, sahel, ecowas, diplomacy, index]
 image: https://images.unsplash.com/photo-1670641308198-a466142b6b6f?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "West African leaders intensified financial restrictions on Burkina Faso's military government Friday, demanding a credible electoral calendar within 90 days as French withdrawal reshapes regional security."
 ---
 

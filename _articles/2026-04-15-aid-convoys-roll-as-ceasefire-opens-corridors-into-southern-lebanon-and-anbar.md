@@ -6,7 +6,11 @@ lastUpdated: 2026-04-15 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, aid-corridors, index]
 image: https://images.unsplash.com/photo-1626695436783-d942d5928174?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The April 8 ceasefire did not end the fighting in Lebanon; a separate Israel-Hezbollah truce began around April 16-17."
+fact_check:
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
+  - { name: "Al Jazeera", title: "Displaced Lebanese wary as ceasefire between Israel and Hezbollah begins", url: "https://www.aljazeera.com/news/2026/4/16/displaced-lebanese-wary-as-ceasefire-between-israel-and-hezbollah-begins" }
 excerpt: "The first U.N.-coordinated aid convoys crossed into southern Lebanon and western Iraq within hours of the Iran ceasefire taking effect Wednesday, as agencies raced to stabilize more than four million displaced people and to assess return corridors that have been closed for weeks."
 ---
 

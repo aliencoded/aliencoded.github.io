@@ -6,7 +6,11 @@ lastUpdated: 2026-03-31 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, energy, finance, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "On March 31, 2026, the Dow surged more than 1,100 points on hopes of an end to the war; OPEC+ was not meeting in Vienna."
+fact_check:
+  - { name: "Newser", title: "Stocks Just Had Their Best Day Since Last Spring", url: "https://www.newser.com/story/386462/stocks-just-had-their-best-day-since-last-spring.html" }
+  - { name: "WECT", title: "The Dow surges more than 1,100 points as Wall Street soars to its best day since last spring", url: "https://www.wect.com/2026/03/31/dow-surges-more-than-1100-points-wall-street-soars-its-best-day-since-last-spring/?outputType=amp" }
 excerpt: "U.S. stocks opened narrowly mixed Tuesday as Brent crude pulled back below $124 a barrel on reports that OPEC+ ministers in Vienna were closing in on a production hike of 1.4 million barrels a day or more."
 ---
 

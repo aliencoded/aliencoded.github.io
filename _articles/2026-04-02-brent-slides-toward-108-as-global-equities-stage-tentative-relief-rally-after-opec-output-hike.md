@@ -6,7 +6,12 @@ lastUpdated: 2026-04-02 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, energy, finance, index]
 image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Oil prices jumped on April 2, 2026 after a Trump speech on Iran; OPEC+ had not announced a 1.5 million barrel increase."
+fact_check:
+  - { name: "Saudi Gazette", title: "Oil prices jump, stocks fall amid escalation fears after Trump’s inflammatory speech", url: "https://saudigazette.com.sa/article/660199/world/oil-prices-jump-stocks-fall-amid-escalation-fears-after-trumps-inflammatory-speech" }
+  - { name: "Gulf News", title: "Oil price spike: Brent, WTI jump nearly 5% after Trump's Iran speech", url: "https://gulfnews.com/business/energy/oil-price-spike-brent-wti-jump-nearly-5-after-trumps-iran-speech-1.500493805" }
+  - { name: "Saudi Gazette", title: "OPEC+ countries agree to raise oil output by 206,000 bpd from May", url: "https://saudigazette.com.sa/article/660268" }
 excerpt: "Brent crude fell for a second day toward $108 a barrel and European equities opened firmer on Thursday as traders digested OPEC+'s 1.5 million-barrel output hike, though strategists warned the relief rally remained hostage to the Iran war."
 ---
 

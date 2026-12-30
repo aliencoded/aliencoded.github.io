@@ -6,7 +6,7 @@ lastUpdated: 2026-05-03 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, africa, drought, food-security, index]
 image: https://images.unsplash.com/photo-1584820537082-8e19daff36bd?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "An unusually dry March-May rainy season across Somalia, eastern Ethiopia and northern Kenya has pushed more than 11 million people into acute food insecurity, U.N. agencies said Sunday, warning that the region is on the brink of a fourth consecutive failed rainfall cycle."
 ---
 

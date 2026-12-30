@@ -6,7 +6,11 @@ lastUpdated: 2026-05-04 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, midterms, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Senate had not passed an Iran war powers resolution by then; it rejected one 47-50 on April 30, 2026, and the House tied 212-212 on May 14."
+fact_check:
+  - { name: "CBS News", title: "Senate rejects Democrats' 6th Iran war powers resolution ahead of 60-day deadline", url: "https://www.cbsnews.com/amp/news/senate-iran-war-powers-democrats/" }
+  - { name: "CBS News", title: "House vote on Iran war powers resolution fails for third time", url: "https://www.cbsnews.com/news/house-iran-war-powers-resolution/" }
 excerpt: "House Democrats filed a discharge petition Monday to force a floor vote on the Senate-passed Iran war powers resolution, opening the week with 174 signatures and a public commitment from at least six Republicans to add their names by Wednesday."
 ---
 

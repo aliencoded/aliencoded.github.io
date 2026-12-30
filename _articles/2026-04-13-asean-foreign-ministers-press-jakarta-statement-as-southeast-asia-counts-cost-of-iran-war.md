@@ -6,7 +6,11 @@ lastUpdated: 2026-04-13 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, asean, southeast-asia, diplomacy, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "ASEAN foreign ministers did issue a statement on April 13, after an online meeting, welcoming the ceasefire already agreed on April 7-8. It was not from Jakarta."
+fact_check:
+  - { name: "ASEAN", title: "ASEAN Chair’s statement on the outcomes of the second special ASEAN Foreign Ministers’ Meeting", url: "https://asean.org/asean-chairs-statement-on-the-outcomes-of-the-second-special-asean-foreign-ministers-meeting-on-the-situation-in-the-middle-east" }
+  - { name: "The Star (Malaysia)", title: "Asean foreign ministers want the US and Iran to push for a permanent resolution", url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/13/asean-foreign-ministers-want-the-us-and-iran-to-push-for-a-permanent-resolution" }
 excerpt: "Southeast Asian foreign ministers issued a joint Jakarta statement Monday welcoming the Islamabad ceasefire and pledging coordinated logistics for the return of an estimated 1.4 million regional workers stranded across the Gulf."
 ---
 

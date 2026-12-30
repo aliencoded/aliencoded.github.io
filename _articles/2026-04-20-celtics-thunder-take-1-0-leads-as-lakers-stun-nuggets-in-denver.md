@@ -6,7 +6,12 @@ lastUpdated: 2026-04-20 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Lakers played Houston, not Denver, in the first round; Denver won its opener against Minnesota."
+fact_check:
+  - { name: "Wikipedia", title: "2026 NBA playoffs", url: "https://en.wikipedia.org/wiki/2026_NBA_playoffs" }
+  - { name: "Sky Sports", title: "NBA playoffs: LeBron James and Luke Kennard lead LA Lakers to shock win over Houston Rockets in Game 1", url: "https://www.skysports.com/nba/news/12040/13533626/nba-playoffs-lebron-james-and-luke-kennard-lead-la-lakers-to-shock-win-over-houston-rockets-in-game-one-with-kevin-durant-absent" }
+  - { name: "KSAT (AP)", title: "Edwards and Randle rally Timberwolves past Nuggets 119-114 to even series at 1 apiece", url: "https://www.ksat.com/sports/2026/04/21/edwards-and-randle-rally-timberwolves-past-nuggets-119-114-to-even-series-at-1-apiece/" }
 excerpt: "Six of the NBA's eight first-round series split their openers over the weekend, but the headline came from Denver, where the eighth-seeded Lakers stole Game 1 from the Nuggets and shifted the West's opening narrative heading into Monday's Game 2 slate."
 ---
 

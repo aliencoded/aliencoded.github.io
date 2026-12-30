@@ -6,7 +6,11 @@ lastUpdated: 2026-04-03 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, iran, israel, index]
 image: https://images.unsplash.com/photo-1761789083759-42c4fcb31b7e?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "NBC News reported on April 8 that 23 people had died in Israel in the whole war; no April 3 barrage of 180 projectiles with heavy casualties was reported."
+fact_check:
+  - { name: "Daily Sabah", title: "Iran fires largest missile salvo of war toward central Israel", url: "https://www.dailysabah.com/world/mid-east/iran-fires-largest-missile-salvo-of-war-toward-central-israel/amp" }
+  - { name: "NBC News", title: "As U.S. and Iran agree to a ceasefire, what's actually in the deal — and will it last?", url: "https://www.nbcnews.com/world/iran/us-iran-agree-ceasefire-actually-deal-will-last-rcna266838" }
 excerpt: "More than 180 Iranian missiles and drones streaked toward Israeli cities overnight in the largest single salvo of the five-week war, even as a fresh strike on a U.S. logistics base in western Iraq pushed American combat deaths past 290."
 ---
 

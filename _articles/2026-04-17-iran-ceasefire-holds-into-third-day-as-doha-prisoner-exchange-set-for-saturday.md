@@ -6,7 +6,11 @@ lastUpdated: 2026-04-17 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, ceasefire, diplomacy, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The US-Iran ceasefire was announced on April 7-8, 2026, so April 17 was well past its third day."
+fact_check:
+  - { name: "Al Jazeera", title: "No date set for US-Iran talks, as Pakistan pushes to keep diplomacy alive", url: "https://www.aljazeera.com/news/2026/4/16/no-date-set-for-us-iran-talks-as-pakistan-pushes-to-keep-diplomacy-alive" }
+  - { name: "Wikipedia", title: "2026 Iran war ceasefire", url: "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire" }
 excerpt: "The Iran-Israel ceasefire passed its third full day Friday despite two minor violations, as Qatari mediators announced a prisoner exchange in Doha Saturday that will include the remains of fallen U.S. service members."
 ---
 

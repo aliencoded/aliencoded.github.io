@@ -6,7 +6,12 @@ lastUpdated: 2026-05-04 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, iaea, ceasefire, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "No inspection deal existed in early May 2026, when the US and Iran were still exchanging proposals; in November the UN watchdog was still urging Iran to allow inspections."
+fact_check:
+  - { name: "NPR", title: "Iran submits a 14-point response to a U.S. proposal to end the war", url: "https://www.npr.org/2026/05/02/nx-s1-5808924/iran-response-trump-proposal" }
+  - { name: "Al Jazeera", title: "Iran replies to US proposal to end war, Trump finds response ‘unacceptable’", url: "https://www.aljazeera.com/amp/news/2026/5/10/iran-sends-response-to-us-proposal-to-end-war-via-mediator-pakistan" }
+  - { name: "Al Jazeera", title: "UN watchdog calls on Iran to reopen nuclear facilities to inspection", url: "https://www.aljazeera.com/news/2026/11/13/un-watchdog-calls-on-iran-to-reopen-nuclear-facilities-to-inspection" }
 excerpt: "A joint technical committee convened at IAEA headquarters in Vienna on Monday to write the operating procedures behind the Iran-Israel inspection regime, with the first on-site visit to Natanz tentatively penciled in for May 19."
 ---
 

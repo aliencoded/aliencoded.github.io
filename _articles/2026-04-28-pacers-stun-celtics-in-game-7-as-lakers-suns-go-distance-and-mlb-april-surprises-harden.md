@@ -6,7 +6,11 @@ lastUpdated: 2026-04-28 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, basketball, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Boston lost Game 7 on May 2 to the Philadelphia 76ers, 109-100; the Pacers were not the opponent."
+fact_check:
+  - { name: "Al Jazeera", title: "Joel Embiid, 76ers knock out second-seeded Celtics in NBA Playoffs", url: "https://www.aljazeera.com/sports/2026/5/3/joel-embiid-76ers-knock-out-second-seeded-celtics-in-nba-playoffs" }
+  - { name: "CBS News", title: "Philadelphia 76ers defeat Boston Celtics in Game 7, advance to Eastern Conference Semifinals", url: "https://www.cbsnews.com/boston/news/philadelphia-76ers-boston-celtics-game-7/" }
 excerpt: "Indiana eliminated the East's top seed at TD Garden on Monday night, Phoenix forced a Game 7 in Los Angeles against LeBron James and the Lakers, and Detroit's surge to 18-7 cemented an MLB April standings table few analysts saw coming."
 ---
 

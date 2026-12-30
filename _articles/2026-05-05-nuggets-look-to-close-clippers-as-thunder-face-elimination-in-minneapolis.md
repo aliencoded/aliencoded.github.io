@@ -6,7 +6,10 @@ lastUpdated: 2026-05-05 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, playoffs, mlb, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Denver had already been eliminated by Minnesota on April 30, 2026, losing the first-round series 4-2."
+fact_check:
+  - { name: "Al Jazeera", title: "Timberwolves eliminate Nuggets as Knicks demolish Hawks in NBA playoffs", url: "https://www.aljazeera.com/sports/2026/5/1/timberwolves-eliminate-nuggets-as-knicks-demolish-hawks-in-nba-playoffs" }
 excerpt: "Denver hosts the Clippers on Tuesday night with a Western Conference finals berth in reach, while the Thunder travel to Minneapolis facing elimination and the Cavaliers and Bucks set up a winner-take-all Game 7 in Cleveland."
 ---
 

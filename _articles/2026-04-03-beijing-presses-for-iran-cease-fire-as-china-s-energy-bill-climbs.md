@@ -6,7 +6,7 @@ lastUpdated: 2026-04-03 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, china, iran-war, diplomacy, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "China called Friday for an immediate halt to the fighting between Israel, the United States and Iran, signaling a sharper diplomatic posture as Beijing's oil import bill swelled and refiners drew down strategic stockpiles for a third consecutive week."
 ---
 

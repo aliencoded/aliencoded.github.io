@@ -6,7 +6,12 @@ lastUpdated: 2026-05-04 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, gulf, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "In early May 2026 the US and Iran were still exchanging proposals to end the war, with fighting around the Strait of Hormuz and no agreement in place."
+fact_check:
+  - { name: "NPR", title: "Iran submits a 14-point response to a U.S. proposal to end the war", url: "https://www.npr.org/2026/05/02/nx-s1-5808924/iran-response-trump-proposal" }
+  - { name: "Al Jazeera", title: "Oil prices surge as violence flares in Strait of Hormuz", url: "https://www.aljazeera.com/news/2026/5/5/oil-prices-surge-as-violence-flares-in-strait-of-hormuz" }
+  - { name: "Al Jazeera", title: "Iran replies to US proposal to end war, Trump finds response ‘unacceptable’", url: "https://www.aljazeera.com/amp/news/2026/5/10/iran-sends-response-to-us-proposal-to-end-war-via-mediator-pakistan" }
 excerpt: "Mediators in Doha closed the first round of framework talks with a chairs' statement Monday that committed Iran to reinstall IAEA cameras at two declared sites within 30 days and set a verification calendar running through August."
 ---
 

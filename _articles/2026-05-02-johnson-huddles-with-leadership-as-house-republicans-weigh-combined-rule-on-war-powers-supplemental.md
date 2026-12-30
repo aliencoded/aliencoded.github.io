@@ -6,7 +6,11 @@ lastUpdated: 2026-05-02 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, midterms, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The Senate had not passed a war powers resolution for the House to take up; its April 30 procedural vote failed 47-50."
+fact_check:
+  - { name: "CBS News", title: "Senate rejects Democrats' 6th Iran war powers resolution ahead of 60-day deadline", url: "https://www.cbsnews.com/news/senate-iran-war-powers-democrats/" }
+  - { name: "Bloomberg Government", title: "Senate Rejects War Powers Bid as Iran Conflict Hits 60 Days", url: "https://news.bgov.com/bloomberg-government-news/senate-rejects-war-powers-bid-as-iran-conflict-hits-60-days" }
 excerpt: "Speaker Mike Johnson gathered his leadership team in the Capitol on Saturday to map a path through three converging Iran-war votes, with the most actively discussed option a single rule pairing the Senate-passed war powers resolution, the Holloway commission and the $89.4 billion supplemental."
 ---
 

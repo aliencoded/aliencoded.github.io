@@ -6,7 +6,11 @@ lastUpdated: 2026-04-17 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, burkina-faso, ecowas, sahel, index]
 image: https://images.unsplash.com/photo-1670641308198-a466142b6b6f?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Burkina Faso had already left ECOWAS in January 2025, and French military operations there officially ended in February 2023."
+fact_check:
+  - { name: "Africanews", title: "ECOWAS confirms exit of the Alliance of Sahel States from the regional bloc", url: "https://www.africanews.com/2025/01/29/ecowas-confirms-exit-of-the-alliance-of-sahel-states-from-the-regional-bloc//" }
+  - { name: "Africanews", title: "Burkina announces French army operation officially over", url: "https://www.africanews.com/amp/2023/02/20/burkina-announces-french-army-operation-officially-over/" }
 excerpt: "West African leaders meeting in Abuja imposed fresh financial restrictions on Ouagadougou and demanded a credible transition timetable, hours after the last French logistics personnel departed northern Burkina Faso."
 ---
 

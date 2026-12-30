@@ -6,7 +6,12 @@ lastUpdated: 2026-04-14 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, ceasefire, index]
 image: https://images.unsplash.com/photo-1721390017771-78b4c67d9334?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "A ceasefire had been in place since April 8, so trucks were not waiting for one to start on April 15."
+fact_check:
+  - { name: "Al Jazeera", title: "US-Iran ceasefire deal: What are the terms, and what’s next?", url: "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" }
+  - { name: "Al Jazeera", title: "US and Iran fail to reach a deal after marathon talks in Pakistan", url: "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan" }
+  - { name: "Al Jazeera", title: "Aid groups bidding to boost relief shipments into Iran", url: "https://www.aljazeera.com/amp/news/2026/4/14/aid-groups-bidding-to-boost-relief-shipments-into-iran" }
 excerpt: "Hundreds of aid trucks idled at crossings into Iran, Iraq and southern Lebanon on Tuesday as international agencies raced to pre-position supplies for the first hours after the Islamabad ceasefire takes effect at midnight Wednesday."
 ---
 

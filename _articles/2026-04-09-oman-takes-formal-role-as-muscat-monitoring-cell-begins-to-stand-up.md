@@ -6,7 +6,7 @@ lastUpdated: 2026-04-09 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Oman accepted a formal role Thursday as host of a multinational monitoring cell envisioned in the Islamabad framework, with Omani officers to chair a 'sequenced quiet' verification arrangement that mediators hope can underwrite a conditional halt to the Iran war."
 ---
 

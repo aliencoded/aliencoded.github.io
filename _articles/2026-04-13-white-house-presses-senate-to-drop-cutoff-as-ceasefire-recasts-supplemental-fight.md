@@ -6,7 +6,11 @@ lastUpdated: 2026-04-13 12:00:00 -0500
 author: [MetaCurrents Staff]
 image: https://images.unsplash.com/photo-1649457741403-afc8160a1280?q=80&w=1600&auto=format&fit=crop
 categories: [articles, us, congress, war-powers, middle-east, white-house, index]
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The White House had not yet given Congress a war funding figure in April; it requested $87.6 billion in June."
+fact_check:
+  - { name: "NPR", title: "Republicans in Congress brace for a fight over the Iran war price tag", url: "https://www.npr.org/2026/04/10/nx-s1-5780016/iran-war-funding-republicans-congress" }
+  - { name: "Defense News", title: "White House asks Congress for $87.6 billion, mostly for Iran war", url: "https://www.defensenews.com/congress/2026/06/24/white-house-asks-congress-for-876-billion-mostly-for-iran-war/" }
 excerpt: "The White House on Monday urged Senate negotiators to strip a Sept. 30 combat cutoff from the $67.4 billion Iran war supplemental, arguing the weekend's ceasefire announcement had made the deadline both unnecessary and destabilizing as the truce approaches."
 ---
 

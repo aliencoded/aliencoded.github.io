@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, middle-east, war-powers, index]
 image: https://images.unsplash.com/photo-1649457741403-afc8160a1280?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Senators from both parties used Sunday morning television to press the Trump administration for a clearer Iran war strategy, as the U.S. casualty count approached 340 and Islamabad talks reached a delicate phase."
 correction:
   date: 2026-12-14

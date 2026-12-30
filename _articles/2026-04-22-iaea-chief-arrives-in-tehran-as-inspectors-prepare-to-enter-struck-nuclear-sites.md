@@ -6,7 +6,11 @@ lastUpdated: 2026-04-22 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, iaea, ceasefire, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "As of late June 2026, inspectors' access to Iran's bombed nuclear sites was still in dispute; we found no report of an April visit to Tehran by its chief."
+fact_check:
+  - { name: "Al Jazeera", title: "IAEA demands verification of Iran nuclear ambitions amid ‘statement war’", url: "https://www.aljazeera.com/news/2026/6/26/iaea-demands-strong-verification-of-irans-nuclear-programme" }
+  - { name: "Euronews", title: "IAEA chief says nuclear inspections of Iran’s enrichment sites going to happen", url: "https://www.euronews.com/2026/06/24/iaea-chief-says-nuclear-inspections-of-irans-enrichment-sites-going-to-happen-despite-tehr" }
 excerpt: "International Atomic Energy Agency Director-General Rafael Grossi arrived in Tehran on Wednesday at the head of a fourteen-member inspection team, the agency's first visit to Iran since the ceasefire and its first to nuclear sites struck during six weeks of war."
 ---
 

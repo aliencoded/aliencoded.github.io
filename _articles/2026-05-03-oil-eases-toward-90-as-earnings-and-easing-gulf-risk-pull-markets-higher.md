@@ -6,7 +6,11 @@ lastUpdated: 2026-05-03 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "Brent crude was well above $100 a barrel at the start of May, around $111 on May 1, not below $93."
+fact_check:
+  - { name: "KTAR", title: "Asian shares gain with most markets closed for May Day while oil holds steady at $111 a barrel", url: "https://ktar.com/national-news/asian-shares-gain-with-most-markets-closed-for-may-day-while-oil-holds-steady-at-111-a-barrel/5855170/" }
+  - { name: "Yahoo Finance", title: "US stocks rally to the finish of their best month since 2020, even as oil prices whipsaw", url: "https://finance.yahoo.com/markets/commodities/articles/brent-crude-tops-125-barrel-043400066.html" }
 excerpt: "Brent crude has slid below $93 a barrel and U.S. equity futures are pointing higher heading into a heavy week of earnings, as investors take fresh comfort from a holding Gulf ceasefire and softer producer guidance."
 ---
 

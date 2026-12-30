@@ -6,7 +6,7 @@ lastUpdated: 2026-04-16 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, south-asia, health, heatwave, index]
 image: https://images.unsplash.com/photo-1584820537082-8e19daff36bd?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "An early-season heatwave pushed daytime temperatures above 46 degrees Celsius across a 1,400-mile band of South Asia on Thursday, killing at least 71 people across India, Pakistan and Bangladesh and prompting school closures from Sindh to West Bengal."
 ---
 

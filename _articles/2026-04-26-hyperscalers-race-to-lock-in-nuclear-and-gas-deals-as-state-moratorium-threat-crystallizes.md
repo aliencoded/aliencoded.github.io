@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, energy, data-centers, state-policy, index]
 image: https://images.unsplash.com/photo-1691435828932-911a7801adfb?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "With Albany and Sacramento closing in, the largest cloud providers spent the weekend pre-announcing power purchase agreements they had been negotiating quietly for months."
 correction:
   date: 2026-12-14

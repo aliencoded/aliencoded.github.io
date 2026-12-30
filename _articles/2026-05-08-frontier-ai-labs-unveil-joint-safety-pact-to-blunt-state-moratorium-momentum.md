@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, regulation, industry, index]
 image: https://images.unsplash.com/photo-1691435828932-911a7801adfb?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "Five leading AI developers committed Friday to shared pre-deployment evaluations and a joint incident registry, a coordinated bid to slow state-level moratorium bills now advancing in California, New York and Washington."
 correction:
   date: 2026-12-14

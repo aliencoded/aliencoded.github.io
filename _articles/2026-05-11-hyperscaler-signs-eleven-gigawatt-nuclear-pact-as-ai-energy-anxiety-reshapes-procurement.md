@@ -6,7 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, energy, nuclear, data-centers, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: not_found
 excerpt: "A U.S. hyperscaler signed an 11-gigawatt nuclear power purchase agreement Monday, the largest single corporate nuclear commitment on record, as AI operators race to lock in firm, low-carbon power."
 correction:
   date: 2026-12-14

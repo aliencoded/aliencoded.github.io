@@ -6,7 +6,11 @@ lastUpdated: 2026-04-29 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, nuclear, iran, diplomacy, index]
 image: https://images.unsplash.com/photo-1728320696422-74eff3ea0a21?q=80&w=1600&auto=format&fit=crop
-unverified: unchecked
+unverified: contradicted
+unverified_note: "The IAEA had no access to Natanz or Fordow; on April 29 its chief said most highly enriched uranium was likely still at Isfahan. No such cascade-damage assessment was found."
+fact_check:
+  - { name: "WTOP (AP)", title: "Iran’s highly enriched uranium likely is still at the Isfahan site, UN nuclear chief tells AP", url: "https://wtop.com/world/2026/04/irans-highly-enriched-uranium-likely-is-at-the-isfahan-site-the-un-nuclear-chief-tells-the-ap/" }
+  - { name: "Al Jazeera", title: "UN watchdog, Western nations call on Iran to restart nuclear cooperation", url: "https://www.aljazeera.com/amp/news/2026/6/8/un-watchdog-western-nations-call-on-iran-to-restart-nuclear-cooperation" }
 excerpt: "An IAEA preliminary assessment circulated to member states Wednesday found that Israeli strikes destroyed an estimated 70 to 85 percent of the enrichment cascades at Natanz and Fordow, a finding that has reordered the calculus of the Vienna talks on day 14 of the ceasefire."
 ---
 
