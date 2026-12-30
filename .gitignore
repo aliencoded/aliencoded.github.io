@@ -12,3 +12,6 @@ image_audit_report.html
 
 # Raw event data from _scripts/backfill.py
 _backfill/
+
+# Owner's private review checklist (this repository is public)
+/REVIEW.md
