@@ -8,10 +8,9 @@ author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, elections, supreme-court]
 image: https://images.unsplash.com/photo-1589994965851-a8f479c573a9?q=80&w=1600&auto=format&fit=crop
 excerpt: "The justices said a judge should not have stepped in so close to the midterm elections. Justice Ketanji Brown Jackson was the only one to dissent publicly."
-# DRAFT: compare left and right coverage before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
 sources:
   - { name: "NBC News", title: "Supreme Court says New Hampshire student IDs can't be used to vote in November", url: "https://www.nbcnews.com/politics/supreme-court/new-hampshire-student-ids-cannot-used-vote-november-midterm-elections-rcna604570" }
   - { name: "CBS News", title: "Supreme Court rules New Hampshire can ban use of student IDs for midterm voters", url: "https://www.cbsnews.com/news/supreme-court-new-hampshire-can-ban-use-student-ids-midterms/" }

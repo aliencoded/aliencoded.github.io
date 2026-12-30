@@ -8,10 +8,9 @@ author: [MetaCurrents Staff]
 categories: [articles, geopolitics, global, index, ukraine, russia, energy]
 image: https://images.unsplash.com/photo-1667015048811-612f197bf398?q=80&w=1600&auto=format&fit=crop
 excerpt: "Russia said it shot down more than 1,000 drones. President Trump accused Ukraine's leader of not wanting peace and defended his decision to hold off on new sanctions."
-# DRAFT: compare left and right coverage before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
 sources:
   - { name: "ABC News", title: "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg", url: "https://abcnews.com/International/ukraine-targets-russia-1000-drones-striking-oil-terminal/story?id=137358203" }
   - { name: "CBS News", title: "Trump accuses Zelenskyy of not wanting to end the war sparked by Russia's full-scale invasion", url: "https://www.cbsnews.com/news/ukraine-russia-drone-st-petersburg-oil-facilites/" }

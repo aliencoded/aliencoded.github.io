@@ -2,18 +2,11 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Open work (handoff from the December 30, 2026 cloud session)
+## Private notes
 
-That session added 355 backfilled articles (June 19 to December 30, 2026) and the drawn pictures described under "Drawn pictures (`art:`)". Delete each item here once it is done.
+This repository is public, including its history. Open work, review notes, source doubts and unpublished drafts live in the private repository `aliencoded/metacurrents-private`: read its `CLAUDE.md` before starting work, if you have access. Never copy anything from it into this repository, including commit messages and comments.
 
-1. **Turn on link previews.** The cloud session was not allowed to change workflow files. Copy `_scripts/jekyll-workflow-with-previews.yml` over `.github/workflows/jekyll.yml`, delete the copy in `_scripts/`, commit and push. First check that the workflow has not changed in the meantime: the only difference should be the added "Make link-preview pictures" step. After the deploy, look at the `og:image` of an article that uses `art:`; it should point to `/assets/previews/`, not the logo.
-2. **Write 16 left/right comparisons.** Find them with `grep -l '^# DRAFT' _articles/*.md`. Follow `EDITORIAL_STYLE.md`, then remove the `# DRAFT` lines. They are comments only and do not stop an article from being published.
-3. **Fill December 25 and 26, 2026,** which have no story. The owner may have finished drafts on their Mac: Home Alone 2 and the Christmas message (Dec 25), the Fed (Dec 26), plus one more each for Dec 24 (Wall Street Journal correction) and Dec 28 (Rubio's calls to Congress). Ask where they are.
-4. **Owner's review.** The owner is still reading through the backfilled articles, using a private checklist, `REVIEW.md`. It is gitignored because this repository is public: never commit it or copy its notes here.
-5. **Coverage counts.** Articles marked `coverage_unchecked:` have none, because the news index (GDELT) did not respond. Try again with `_scripts/backfill.py`.
-6. **Older articles.** Those from March 30 to May 12, 2026 need a source check. Ask the owner how to handle them before changing any.
-
-Rules the owner set: photos are Unsplash embeds only, never downloaded or stored. Do not ask for an Unsplash API key. Write one to three stories a day, depending on how heavy the news was.
+Photos are Unsplash embeds only, never downloaded or stored.
 
 ## Project
 
@@ -139,7 +132,7 @@ To promote an article to the hero slot, add `featured: true` to its front matter
 
 An article with no fitting photo can set `art:` instead of `image:`. `assets/js/article-art.js` then draws a map, seat chart, bars, timeline or key number in the reader's browser; nothing is saved. The settings are listed in `_includes/article-art.html`, and every number must come from the article. Colors are in `_sass/meta-currents/_article-art.scss`.
 
-Social networks do not run scripts, so `_scripts/make-preview-images.js` is meant to run after the Jekyll build in the deploy workflow (see **Open work**, item 1: that step still has to be added). It photographs each drawing into `_site/assets/previews/` and points that page's `og:image` at it. If it fails, those pages keep the logo as their preview.
+Social networks do not run scripts, so `_scripts/make-preview-images.js` is meant to run after the Jekyll build in the deploy workflow (the step is ready in `_scripts/jekyll-workflow-with-previews.yml`; copy it over `.github/workflows/jekyll.yml` if that has not been done). It photographs each drawing into `_site/assets/previews/` and points that page's `og:image` at it. If it fails, those pages keep the logo as their preview.
 
 ### Card hover effect
 

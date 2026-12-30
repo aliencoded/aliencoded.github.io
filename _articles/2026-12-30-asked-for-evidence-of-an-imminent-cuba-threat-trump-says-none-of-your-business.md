@@ -7,11 +7,10 @@ author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, trump, cuba]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
 excerpt: "Trump called Cuba's drones 'a direct threat to our homeland.' Pressed on what he knew, he said no statement of a planned attack had been found, and declined to say who supplied the weapons."
-# DRAFT: compare left and right coverage and check the 15-outlet panel before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
-coverage_unchecked: "Draft. The outlet panel has not been checked yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
+coverage_unchecked: "We have not checked our outlet panel for this story yet."
 sources:
   - { name: "Rev", title: "Trump Holds Press Conference on Cuba Strikes (transcript)", url: "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes" }
   - { name: "Tommy Christopher", title: "Trump Cuba Strikes Press Conference, full transcript", url: "https://tommyxtopher.substack.com/p/trump-cuba-strikes-press-conference" }

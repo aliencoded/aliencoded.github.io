@@ -8,10 +8,9 @@ author: [MetaCurrents Staff]
 categories: [articles, geopolitics, global, index, ukraine, russia, diplomacy]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
 excerpt: "Negotiators met for nearly four hours in Abu Dhabi. President Zelenskyy called the session constructive but rejected a trade of the Donbas for security guarantees."
-# DRAFT: compare left and right coverage before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
 sources:
   - { name: "CBS News", title: "No signs of progress as U.S.-Russia-Ukraine talks get underway in Abu Dhabi", url: "https://www.cbsnews.com/news/us-russia-ukraine-war-talks-peace-abu-dhabi-deal/" }
   - { name: "NBC News", title: "Russia and Ukraine hold nearly 4 hours of U.S.-mediated talks in Abu Dhabi", url: "https://www.nbcnews.com/world/ukraine/us-mediated-talks-ending-war-russia-ukraine-begin-abu-dhabi-rcna608499" }

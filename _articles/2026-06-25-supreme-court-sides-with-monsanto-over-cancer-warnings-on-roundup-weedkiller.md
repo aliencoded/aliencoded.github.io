@@ -8,10 +8,9 @@ author: [MetaCurrents Staff]
 categories: [articles, business, us, index, supreme-court, health]
 image: https://images.unsplash.com/photo-1717129709092-f5d9cf3b774d?q=80&w=1600&auto=format&fit=crop
 excerpt: "The 7-2 ruling is expected to block thousands of lawsuits that say the company should have warned customers. Activists in the \"Make America Healthy Again\" movement said the administration had let them down."
-# DRAFT: compare left and right coverage before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
 sources:
   - { name: "CBS News", title: "Supreme Court sides with Monsanto in case over cancer risks from weedkiller Roundup", url: "https://www.cbsnews.com/news/supreme-court-monsanto-lawsuits-roundup-cancer-warning/" }
   - { name: "NPR", title: "Supreme Court backs Monsanto in fight over popular weed killer", url: "https://www.npr.org/2026/06/25/g-s1-120233/supreme-court-monsanto-roundup-decision" }

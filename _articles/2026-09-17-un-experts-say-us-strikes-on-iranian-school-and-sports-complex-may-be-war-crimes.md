@@ -8,10 +8,9 @@ author: [MetaCurrents Staff]
 categories: [articles, us, geopolitics, global, index, iran, middle-east, law]
 image: https://images.unsplash.com/photo-1775563798442-a1b7e114bff7?q=80&w=1600&auto=format&fit=crop
 excerpt: "The investigators cited two strikes on February 28 that killed at least 178 civilians. They also accused Iran of crimes against humanity. The White House rejected the report."
-# DRAFT: compare left and right coverage before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
 sources:
   - { name: "NPR", title: "U.N.-backed experts cite possible U.S. war crimes in Iran, including a school attack", url: "https://www.npr.org/2026/09/17/nx-s1-5972934/us-iran-war-un-report-alleged-war-crimes" }
   - { name: "Al Jazeera", title: "UN fact-finding mission says US committed possible war crimes in Iran", url: "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran" }

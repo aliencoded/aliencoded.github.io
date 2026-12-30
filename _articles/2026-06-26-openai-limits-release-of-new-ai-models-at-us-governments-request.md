@@ -8,10 +8,9 @@ author: [MetaCurrents Staff]
 categories: [articles, tech, us, index, ai, cybersecurity]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
 excerpt: "GPT-5.6 went only to a small group of American partners whose names were shared with the government. The company said this kind of review should not become normal."
-# DRAFT: compare left and right coverage before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
 sources:
   - { name: "France 24", title: "OpenAI restricts limited release of new model to US only", url: "https://www.france24.com/en/live-news/20260626-openai-restricts-limited-release-of-new-model-to-us-only" }
   - { name: "Fox News", title: "OpenAI limits GPT-5.6 Sol access to Trump administration partners", url: "https://www.foxnews.com/science/trump-puts-brakes-openais-newest-ai-model" }

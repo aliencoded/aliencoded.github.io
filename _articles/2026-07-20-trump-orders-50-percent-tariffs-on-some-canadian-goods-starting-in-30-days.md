@@ -8,10 +8,9 @@ author: [MetaCurrents Staff]
 categories: [articles, business, us, index, trade, tariffs, canada]
 image: https://images.unsplash.com/photo-1613059488547-0fc691db5231?q=80&w=1600&auto=format&fit=crop
 excerpt: "The White House says Canada treats American cars, alcohol and dairy unfairly. The tariffs use a 1930 law and also cover goods protected by the North American trade agreement."
-# DRAFT: compare left and right coverage before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
 sources:
   - { name: "ABC News", title: "Trump slaps additional 50% tariff on certain Canadian goods", url: "https://abcnews.com/Politics/trump-slaps-additional-50-tariff-canadian-goods/story?id=134929955" }
   - { name: "NPR", title: "Trump imposes 50% tariffs on Canadian goods", url: "https://www.npr.org/2026/07/21/nx-s1-5901905/trump-imposes-tariffs-canadian-goods" }

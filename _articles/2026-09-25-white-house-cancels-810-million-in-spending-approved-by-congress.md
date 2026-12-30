@@ -8,10 +8,9 @@ author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, congress, budget]
 image: https://images.unsplash.com/photo-1594581979864-36977b15d0dc?q=80&w=1600&auto=format&fit=crop
 excerpt: "The administration used a \"pocket rescission\" days before the money expires. The Republican who leads the Senate Appropriations Committee called it unlawful."
-# DRAFT: compare left and right coverage before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
 sources:
   - { name: "NBC News", title: "Lawmakers slam Trump's 'unlawful' move to cut $810 million in federal funds", url: "https://www.nbcnews.com/politics/congress/lawmakers-slam-trumps-unlawful-move-cut-810-million-federal-funds-rcna599942" }
   - { name: "Fox News", title: "Trump cancels $810M in federal spending via pocket rescission move", url: "https://www.foxnews.com/politics/trump-revives-rare-budget-maneuver-rescind-810m-congressionally-approved-funds" }

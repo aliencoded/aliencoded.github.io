@@ -8,10 +8,9 @@ author: [MetaCurrents Staff]
 categories: [articles, business, us, index, trade, tariffs]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
 excerpt: "The administration says the countries do not do enough to keep out goods made with forced labor. The new tariffs replace a 10% global tariff that expired the same day."
-# DRAFT: compare left and right coverage before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
 sources:
   - { name: "CBS News", title: "Trump administration imposes new tariffs on dozens of countries, citing forced labor concerns", url: "https://www.cbsnews.com/news/trump-tariffs-dozens-countries-forced-labor/" }
   - { name: "ABC News", title: "Trump set to impose sweeping tariffs on 60 trade partners", url: "https://abcnews.com/Business/trump-set-impose-sweeping-tariffs-60-trade-partners/story?id=135020049" }

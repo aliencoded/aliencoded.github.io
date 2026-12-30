@@ -7,11 +7,10 @@ author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, trump, prediction-markets]
 image: https://images.unsplash.com/photo-1640833906651-6bd1af7aeea3?q=80&w=1600&auto=format&fit=crop
 excerpt: "An account opened at 12:23 a.m. on Monday bet $1,127 on a U.S. strike on Cuba and was paid almost $10,000. An analysis firm wants 61 new accounts investigated. Nothing has been proven."
-# DRAFT: compare left and right coverage and check the 15-outlet panel before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
-coverage_unchecked: "Draft. The outlet panel has not been checked yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
+coverage_unchecked: "We have not checked our outlet panel for this story yet."
 sources:
   - { name: "BETINT", title: "61 Brand New Polymarket Wallets Bet on a US Strike on Cuba Early", url: "https://www.betint.net/p/61-brand-new-polymarket-wallets-bet" }
   - { name: "NPR via OPB", title: "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading", url: "https://www.opb.org/article/2026/12/29/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading/" }

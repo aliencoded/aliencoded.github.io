@@ -8,10 +8,9 @@ author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, environment, climate, energy]
 image: https://images.unsplash.com/photo-1704751145803-b3e65bb9022a?q=80&w=1600&auto=format&fit=crop
 excerpt: "The agency struck down most of a 2024 rule on coal and gas plants and proposed ending the remaining limits. Environmental groups say they will go to court."
-# DRAFT: compare left and right coverage before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
 sources:
   - { name: "ABC News", title: "What to know as EPA announces repeal of power plant emissions limits", url: "https://abcnews.com/US/epa-announces-repeal-power-plant-emissions-limits/story?id=136430653" }
   - { name: "NPR", title: "Trump's EPA repeals pollution limits on fossil fuel power plants", url: "https://www.npr.org/2026/09/14/nx-s1-5968785/epa-repeals-pollution-limits-on-power-plants" }

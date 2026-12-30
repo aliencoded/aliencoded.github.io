@@ -8,10 +8,9 @@ author: [MetaCurrents Staff]
 categories: [articles, us, business, index, politics, energy, environment]
 image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
 excerpt: "The president said the rules cost companies and consumers $45 billion. The change still has to go through a public comment period, and environmental groups say it will increase pollution."
-# DRAFT: compare left and right coverage before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
 sources:
   - { name: "NPR", title: "Trump says he's ending restrictions on climate-warming methane from oil drilling", url: "https://www.npr.org/2026/10/28/g-s1-150299/trump-methane-restrictions" }
   - { name: "NPR", title: "Trump administration wants to remove regulations on a super planet-heating gas", url: "https://www.npr.org/2026/10/28/nx-s1-5995910/trump-wants-remove-regulations-planet-heating-methane" }

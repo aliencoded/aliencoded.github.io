@@ -8,10 +8,9 @@ author: [MetaCurrents Staff]
 categories: [articles, tech, business, us, index, tiktok, privacy]
 image: https://images.unsplash.com/photo-1680992044138-ce4864c2b962?q=80&w=1600&auto=format&fit=crop
 excerpt: "The Justice Department had accused the app of collecting data from children under 13 without their parents' consent. The settlement does not include a finding that TikTok broke the law."
-# DRAFT: compare left and right coverage before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
 sources:
   - { name: "CBS News", title: "TikTok to pay $400 million to settle claims it violated children's online privacy laws", url: "https://www.cbsnews.com/news/tiktok-settle-child-privacy-lawsuit/" }
   - { name: "ABC News", title: "TikTok, feds settle children's privacy lawsuit for $400 million", url: "https://abcnews.com/US/tiktok-feds-settle-childrens-privacy-lawsuit-400-million/story?id=135850052" }

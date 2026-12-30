@@ -8,10 +8,9 @@ author: [MetaCurrents Staff]
 categories: [articles, us, geopolitics, index, politics, congress, russia, ukraine, trump]
 image: https://images.unsplash.com/photo-1594581979864-36977b15d0dc?q=80&w=1600&auto=format&fit=crop
 excerpt: "The order sets aside penalties that Congress passed by a wide margin and Trump signed into law last month. Republicans were divided over the decision."
-# DRAFT: compare left and right coverage before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
 sources:
   - { name: "ABC News", title: "Trump signs order waiving Graham Act sanctions on Russia, drawing backlash from some lawmakers and Zelenskyy", url: "https://abcnews.com/Politics/trump-signs-order-waiving-graham-act-sanctions-russia/story?id=137341529" }
   - { name: "CBS News", title: "Trump waives tariffs on largest buyers of Russian oil, days before Lindsey Graham-backed law was set to take effect", url: "https://www.cbsnews.com/news/trump-waives-sanctions-tariffs-russian-oil-lindsey-graham/" }

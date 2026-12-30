@@ -7,11 +7,10 @@ author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, trump]
 image: https://images.unsplash.com/photo-1775147514417-b9b6d50c7b69?q=80&w=1600&auto=format&fit=crop
 excerpt: "The president has now posted the same two charts three times. They rank presidents by midterm seats lost. One is drawn wrong, and the other is out of date."
-# DRAFT: compare left and right coverage and check the 15-outlet panel before publishing.
 perspectives:
   applicable: false
-  reason: "Draft. The left and right comparison has not been done yet."
-coverage_unchecked: "Draft. The outlet panel has not been checked yet."
+  reason: "We have not compared left- and right-leaning coverage of this story yet."
+coverage_unchecked: "We have not checked our outlet panel for this story yet."
 sources:
   - { name: "Trump's Truth", title: "Image post from December 27, 2026 (House chart)", url: "https://www.trumpstruth.org/statuses/44091" }
   - { name: "Trump's Truth", title: "Image post from December 27, 2026 (Senate chart)", url: "https://www.trumpstruth.org/statuses/44090" }
