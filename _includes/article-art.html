@@ -1,0 +1,27 @@
+{%- comment -%}
+  A picture drawn in the browser by assets/js/article-art.js, for articles with no photo.
+  Expects `include.post`. Used only when the article has `art:` and no `image:`.
+  Use the first kind that fits. Every number and date must be in the article.
+
+  seats:     art: { type: seats, title: "...", total: 349, groups: [{ label: Opposition, value: 176 }], note: "..." }
+             Seats not listed are shown as Others.
+  bars:      art: { type: bars, title: "...", items: [{ label: "No", value: 52.8, show: "52.8%" }], note: "..." }
+             Up to 5 items. `main: true` marks the bar to stress; otherwise the first.
+  timeline:  art: { type: timeline, title: "...", items: [{ when: "2022", what: "First event" }], note: "..." }
+  number:    art: { type: number, value: "72%", label: "of Norwegians support ...", share: 72, note: "..." }
+             `share` (0 to 100) is optional.
+  map:       art: { type: map, place: Kyiv, region: Ukraine, lat: 50.45, lon: 30.52, span: 24, style: atlas }
+             span: the map's width in degrees; leave it out for 24.
+             region: optional second line. A country name here is also the country that gets highlighted.
+             country: the country to highlight, when region is not a country (region: Ohio, country: United States).
+                      Use `none` for a place that more than one country claims.
+             style: atlas, dots or globe; leave it out and the script picks one,
+                    the same one every time (atlas for places in very large countries).
+  icon:      art: { type: health }   (health, tech, news) Last resort: it decorates but tells nothing.
+{%- endcomment -%}
+{%- assign art = include.post.art -%}
+{%- assign charts = "seats,bars,timeline,number" | split: "," -%}
+<div class="article-art" data-art="{{ art.type | escape }}" data-seed="{{ include.post.url | escape }}"
+  {%- if art.type == "map" %} data-lat="{{ art.lat }}" data-lon="{{ art.lon }}" data-span="{{ art.span | default: 24 }}" data-style="{{ art.style | escape }}" data-place="{{ art.place | escape }}" data-region="{{ art.region | escape }}" data-country="{{ art.country | escape }}" data-world="{{ '/assets/data/world-outline.json' | relative_url }}" role="img" aria-label="Map showing {{ art.place | escape }}{% if art.region %}, {{ art.region | escape }}{% endif %}"
+  {%- elsif charts contains art.type %} data-spec="{{ art | jsonify | escape }}" role="img" aria-label="{{ art.title | default: art.label | escape }}"
+  {%- else %} aria-hidden="true"{% endif %}></div>

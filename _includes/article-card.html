@@ -2,6 +2,8 @@
   <a href="{{ post.url | relative_url }}">
     {% if post.image and post.image != "" %}
       <img src="{{ post.image | relative_url }}" alt="" loading="lazy">
+    {% elsif post.art %}
+      {% include article-art.html post=post %}
     {% endif %}
     <div class="card-content">
       <h2>{{ post.title }}</h2>

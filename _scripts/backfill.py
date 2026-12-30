@@ -193,9 +193,12 @@ def check(path):
         b = re.search(rf"^{key}:[ \t]*\n((?:[ \t]+.*\n?|- .*\n?)+)", fm + "\n", re.M)
         return b[1] if b else ""
 
-    for key in ("title", "date", "categories", "image", "excerpt"):
+    for key in ("title", "date", "categories", "excerpt"):
         if not re.search(rf"^{key}:", fm, re.M):
             bad.append(f"missing {key}")
+    pictures = len(re.findall(r"^(?:image|art):", fm, re.M))  # a photo, or a picture drawn by article-art.js
+    if pictures != 1:
+        bad.append("missing image: or art:" if not pictures else "has both image: and art:, keep one")
     date = re.search(r"^date:\s*(\S+)", fm, re.M)
     if date and not path.name.startswith(date[1]):
         bad.append("filename date does not match date:")

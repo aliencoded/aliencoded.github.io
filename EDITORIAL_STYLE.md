@@ -69,6 +69,7 @@ backfilled: true                        # only if written after the day of the n
 author: [MetaCurrents Staff]
 categories: [articles, us, index, topic-tag]
 image: https://...                      # from _data/image_bank.yml, fits the story, not used in the last 2 weeks
+                                       # or, if no photo fits, a drawn map or chart: art: (see _includes/article-art.html)
 excerpt: "One or two sentences."
 perspectives:
   left: "What left-leaning outlets emphasize, with [links](https://...)."

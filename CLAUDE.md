@@ -122,6 +122,12 @@ Rules for scoring are in `ISSUE_SCORING.md`. **Read it before adding or changing
 
 To promote an article to the hero slot, add `featured: true` to its front matter. The hero is excluded from the "Latest" grid below it so it doesn't appear twice.
 
+### Drawn pictures (`art:`)
+
+An article with no fitting photo can set `art:` instead of `image:`. `assets/js/article-art.js` then draws a map, seat chart, bars, timeline or key number in the reader's browser; nothing is saved. The settings are listed in `_includes/article-art.html`, and every number must come from the article. Colors are in `_sass/meta-currents/_article-art.scss`.
+
+Social networks do not run scripts, so the deploy workflow runs `_scripts/make-preview-images.js` after the Jekyll build. It photographs each drawing into `_site/assets/previews/` and points that page's `og:image` at it. If it fails, those pages keep the logo as their preview.
+
 ### Card hover effect
 
 Card images darken on hover via `filter: brightness(0.75)` with a 0.25s ease transition. Applied to `.card img` (article cards on home + section pages), `.hero-card__image img` (composed with the existing 1.02× scale zoom), and `.video-card img` (inline-styled in `_layouts/video-list.html`). Only the image dims — text, excerpts, and meta are untouched, and the effect never applies to images inside the article body (`post-layout.html` images aren't in a `.card` ancestor). To dial the intensity, adjust the single `0.75` value in three places: two in `_sass/meta-currents/_cards-custom.scss` and one in `_layouts/video-list.html`.

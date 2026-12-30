@@ -17,6 +17,10 @@
       <div class="hero-card__image">
         <img src="{{ include.post.image }}" alt="" loading="eager">
       </div>
+    {% elsif include.post.art %}
+      <div class="hero-card__image">
+        {% include article-art.html post=include.post %}
+      </div>
     {% endif %}
     <div class="hero-card__content">
       {% if primary_cat %}

@@ -26,6 +26,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 
   {%- seo -%}
+  {%- if page.art and page.image == nil %}
+  <meta property="og:image" content="{{ '/assets/images/meta-currents-icon-large.jpeg' | absolute_url }}" />
+  {%- endif %}
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
   {%- comment -%}
     Atom feed discovery. Hand-rolled instead of {% feed_meta %} so the link

@@ -79,6 +79,8 @@ def parse_article(path: Path) -> dict:
         return {}
     end = text.find("\n---", 4)
     front = text[:end] if end != -1 else text
+    if re.search(r"^art:", front, re.MULTILINE):
+        return {}  # drawn in the browser on purpose, not a missing photo
     image_m = IMAGE_RE.search(front)
     cats_m = CATS_RE.search(front)
     title_m = TITLE_RE.search(front)

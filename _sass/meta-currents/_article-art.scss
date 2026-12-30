@@ -1,0 +1,104 @@
+// Pictures drawn by assets/js/article-art.js. The box has its own background, so it still
+// looks finished before the drawing appears or when scripts are off.
+
+.article-art {
+  --art-bg: #d5e2ec;
+  --art-land: #f5f8fa;
+  --art-line: #3d6a8f;
+  --art-ink: #1a2c4a;
+  --art-pin: #b8452f;
+  --art-focus: #bcd3e3;
+  --art-mark: #1f69a8; // chart colours, checked for colour-blind readers on these backgrounds
+  --art-second: #b0541a;
+
+  width: 100%;
+  height: 150px;
+  overflow: hidden;
+  background: var(--art-bg);
+  transition: filter 0.25s ease, transform 0.4s ease;
+
+  svg { display: block; width: 100%; height: 100%; }
+}
+
+.article-art--1 { --art-bg: #cfe3e2; --art-land: #f4f9f8; --art-line: #2f7472; --art-focus: #b5d8d5; --art-mark: #00785c; }
+.article-art--2 { --art-bg: #dcdeed; --art-land: #f7f7fb; --art-line: #565c96; --art-focus: #c9cdea; --art-mark: #5650b8; }
+.article-art--3 { --art-bg: #e7dfd2; --art-land: #fbf9f5; --art-line: #86694a; --art-focus: #e6d2b4; --art-mark: #a3560f; --art-second: #1f69a8; }
+
+[data-theme="dark"] {
+  .article-art { --art-bg: #14263a; --art-land: #2a4058; --art-line: #6fa3c6; --art-ink: #f1f6fa; --art-pin: #ff8a6b; --art-mark: #3f8fd0; --art-second: #c97a2b; --art-focus: #3f6485; }
+  .article-art--1 { --art-bg: #10292b; --art-land: #26474a; --art-line: #67b0ad; --art-focus: #356e6d; --art-mark: #1a9e94; }
+  .article-art--2 { --art-bg: #1d2039; --art-land: #353a5e; --art-line: #9198d6; --art-focus: #545b97; --art-mark: #7d7ae0; }
+  .article-art--3 { --art-bg: #2a2219; --art-land: #493c2d; --art-line: #c6a37b; --art-focus: #78603f; --art-mark: #c97a2b; --art-second: #3f8fd0; }
+}
+
+.art-grid { fill: none; stroke: var(--art-line); stroke-width: 1; opacity: 0.18; }
+.art-land { fill: var(--art-land); stroke: var(--art-land); stroke-width: 1; }
+.art-focus { fill: var(--art-focus); }
+.article-art--globe .art-focus { fill: var(--art-line); opacity: 0.6; }
+.art-lake { fill: var(--art-bg); stroke: var(--art-line); stroke-width: 1.4; }
+.art-coast { fill: none; stroke: var(--art-line); stroke-width: 2; stroke-linejoin: round; }
+.art-shallows { fill: none; stroke: var(--art-line); stroke-linejoin: round; stroke-linecap: round; opacity: 0.09; }
+.art-state { fill: none; stroke: var(--art-line); stroke-width: 1.4; opacity: 0.4; }
+.art-dots { fill: none; stroke: var(--art-line); stroke-width: 9; stroke-linecap: round; opacity: 0.32; }
+.art-dots--focus { opacity: 1; }
+.art-ball { fill: var(--art-bg); }
+.art-rim { fill: none; stroke: var(--art-line); stroke-width: 2; }
+.art-glow { fill: var(--art-line); opacity: 0.1; }
+.art-country {
+  fill: var(--art-line);
+  text-anchor: middle;
+  font-size: 27px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+.art-border { fill: none; stroke: var(--art-line); stroke-width: 2.6; stroke-linejoin: round; opacity: 0.7; }
+.art-border--disputed { stroke-dasharray: 9 8; }
+.art-ring { fill: var(--art-pin); fill-opacity: 0.18; stroke: var(--art-pin); stroke-width: 2; stroke-opacity: 0.45; }
+.art-pin { fill: var(--art-pin); stroke: var(--art-land); stroke-width: 5; }
+.art-place, .art-region {
+  fill: var(--art-ink);
+  stroke: var(--art-land);
+  stroke-width: 10;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  text-anchor: middle;
+  font-weight: 700;
+  font-size: 58px;
+}
+.art-region { font-size: 38px; font-weight: 500; }
+.art-wave { fill: none; stroke: var(--art-line); opacity: 0.3; }
+.art-disc { fill: var(--art-land); }
+.art-icon { fill: none; stroke: var(--art-line); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+
+// Charts: one strong colour for the point of the story, softer steps for the rest
+.art-mark--0 { fill: var(--art-mark); }
+.art-mark--1 { fill: var(--art-second); }
+.art-mark--2 { fill: var(--art-ink); }
+.art-mark--soft { fill: var(--art-mark); opacity: 0.45; }
+.art-mark--rest { fill: var(--art-line); opacity: 0.22; }
+.art-rail { fill: none; stroke: var(--art-line); stroke-width: 4; opacity: 0.4; }
+.art-step { fill: var(--art-bg); stroke: var(--art-line); stroke-width: 4; }
+.art-text { fill: var(--art-ink); font-weight: 500; }
+.art-text--strong { font-weight: 700; }
+.art-text--big { letter-spacing: -0.03em; }
+.art-text--middle { text-anchor: middle; }
+.art-text--quiet { opacity: 0.75; }
+
+.art-tag { fill: var(--art-ink); }
+.article-art--globe .art-place, .article-art--globe .art-region { fill: var(--art-land); stroke: none; }
+
+// Cards are small: keep only the pin and its label
+.card .art-country, .card .art-corner { display: none; }
+@media (max-width: 600px) { .art-country { display: none; } }
+
+// Same sizes and hover effects as photos
+.wrapper--wide .card .article-art { @media (min-width: 900px) { height: 170px; } }
+.card:hover .article-art { filter: brightness(0.9); }
+.hero-card__image .article-art {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  @media (min-width: 700px) { height: 100%; min-height: 300px; }
+}
+.hero-card__link:hover .article-art { transform: scale(1.02); filter: brightness(0.9); }
+.image-watermark .article-art { height: auto; aspect-ratio: 16 / 9; max-height: 400px; border-radius: 6px; }
+@media (max-width: 600px) { .article-art + .watermark { display: none; } } // it would cover the chart

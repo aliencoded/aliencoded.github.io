@@ -65,6 +65,11 @@ layout: default
       <img class="post-image" src="{{ page.image | relative_url }}" alt="" loading="eager">
       <span class="watermark">Meta Currents</span>
     </div>
+  {% elsif page.art %}
+    <div class="image-watermark">
+      {% include article-art.html post=page %}
+      <span class="watermark">Meta Currents</span>
+    </div>
   {% endif %}
 
   <div class="post-content e-content" itemprop="articleBody">
