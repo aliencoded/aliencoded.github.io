@@ -6,6 +6,7 @@ lastUpdated: 2026-06-05 15:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets]
 image: https://images.unsplash.com/photo-1559526324-593bc073d938?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Pension funds have steadily shifted allocations from public markets toward private equity, credit, and infrastructure, a quiet reallocation with significant implications."
 ---
 

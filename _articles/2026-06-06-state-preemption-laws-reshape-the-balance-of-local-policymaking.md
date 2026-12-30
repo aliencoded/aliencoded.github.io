@@ -6,6 +6,7 @@ lastUpdated: 2026-06-06 14:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, law]
 image: https://images.unsplash.com/photo-1656416584402-b720e0d786dc?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "A surge of state laws restricting what municipalities may regulate is redrawing the distribution of policy authority between state capitals and city halls."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-30 16:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, trade]
 image: https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The most advanced semiconductors are made in a handful of facilities, creating a concentration that exposes the global economy to disruption."
 ---
 

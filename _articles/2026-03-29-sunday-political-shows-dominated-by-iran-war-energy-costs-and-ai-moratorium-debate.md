@@ -6,6 +6,11 @@ lastUpdated: 2026-03-29 11:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, politics, media, iran, ai, congress, index]
 image: https://images.unsplash.com/photo-1540908390241-82158ab62887?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "CBS's announced March 29 guests did not include a Sen. Maria Delacroix."
+fact_check:
+  - { name: "CBS News", title: "\"Face the Nation with Margaret Brennan\" guests for March 29, 2026", url: "https://www.cbsnews.com/news/face-the-nation-with-margaret-brennan-guests-march-29-2026" }
+  - { name: "Yahoo News", title: "Guest lineups for the Sunday news shows", url: "https://www.yahoo.com/news/guest-lineups-sunday-news-shows-224724890.html" }
 excerpt: "Sunday morning political programs converged on three themes this weekend: mounting U.S. casualties in the Iran war, soaring gasoline prices, and a Sanders-AOC bill that would freeze new AI data-center construction."
 ---
 

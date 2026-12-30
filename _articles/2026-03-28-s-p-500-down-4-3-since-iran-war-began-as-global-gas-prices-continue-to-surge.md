@@ -6,6 +6,11 @@ lastUpdated: 2026-03-28 11:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, markets, economy, energy, index]
 image: https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1200&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "On March 27 the S&P 500 closed at 6,368.85 and Brent crude settled at $105.32, not $119.40."
+fact_check:
+  - { name: "Global News", title: "Wall Street drops again to close its 5th straight losing week", url: "https://globalnews.ca/news/11749427/us-stock-market-wall-street-iran-march-27/" }
+  - { name: "Barchart", title: "How major US stock indexes fared Friday, 3/27/2026", url: "https://www.barchart.com/story/news/1013537/how-major-us-stock-indexes-fared-friday-3-27-2026" }
 excerpt: "Global financial markets remained under pressure on Saturday as the S&P 500 sat approximately 4.3% below its level from the day before the Iran war began, while Brent crude remained above $119 per barrel and consumer fuel prices continued rising across major economies."
 ---
 

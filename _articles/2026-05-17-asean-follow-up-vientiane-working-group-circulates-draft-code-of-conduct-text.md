@@ -6,6 +6,11 @@ lastUpdated: 2026-05-17 11:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, asia, asean, china, international-relations]
 image: https://images.unsplash.com/photo-1721390017772-12182f8b685b?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The May 2026 ASEAN summit was held in Cebu, Philippines, not Vientiane, and leaders still aimed to finish the code of conduct by year-end."
+fact_check:
+  - { name: "The Star", title: "Asean members reaffirm rules-based order and unity at the 48th Summit in Cebu", url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/09/asean-members-reaffirm-rules-based-order-and-unity-at-the-48th-summit-in-cebu" }
+  - { name: "Inquirer", title: "Asean resumes push for code of conduct", url: "https://globalnation.inquirer.net/322386/asean-resumes-push-for-code-of-conduct" }
 excerpt: "The ASEAN working group on South China Sea code-of-conduct negotiations has circulated a Vientiane-drafted text to member capitals and to Beijing, marking the first substantive textual movement in three years."
 ---
 

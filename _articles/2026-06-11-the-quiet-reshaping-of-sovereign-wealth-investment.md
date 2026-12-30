@@ -6,6 +6,7 @@ lastUpdated: 2026-06-11 08:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, finance, markets]
 image: https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Sovereign wealth funds are quietly rethinking how they allocate capital, with consequences for the industries, regions, and asset classes that depend on their patient money."
 ---
 

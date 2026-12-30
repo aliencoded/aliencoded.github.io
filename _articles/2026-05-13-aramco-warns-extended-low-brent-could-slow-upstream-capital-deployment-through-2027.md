@@ -6,6 +6,11 @@ lastUpdated: 2026-05-13 11:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, oil, markets, energy]
 image: https://images.unsplash.com/photo-1626695436783-d942d5928174?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Aramco reported first-quarter net income of about $32.5 billion, up from a year earlier, and its chief executive warned about oil supply."
+fact_check:
+  - { name: "Aramco", title: "Aramco announces first quarter 2026 results", url: "https://www.aramco.com/en/news-media/news/2026/aramco-announces-first-quarter-2026-results" }
+  - { name: "Yahoo Finance", title: "Aramco Q1 income rises 25% amid CEO's warning on oil supply", url: "https://finance.yahoo.com/sectors/energy/articles/aramco-q1-income-rises-25-091448495.html" }
 excerpt: "Saudi Aramco told analysts on a Wednesday call that an extended period of Brent prices below $90 a barrel would prompt the company to review the pace of its upstream capital program through 2027, a warning that landed in markets already weighing the morning's IEA demand cut."
 ---
 

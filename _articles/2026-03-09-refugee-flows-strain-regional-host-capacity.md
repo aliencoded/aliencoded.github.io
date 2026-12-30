@@ -6,6 +6,7 @@ lastUpdated: 2026-03-09 16:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, humanitarian, refugees, index]
 image: https://images.unsplash.com/photo-1500930287596-c1ecaa373bb2?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Cross-border movement of civilians is straining host capacity in neighboring states as the conflict enters its second full week."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-21 11:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, climate, finance, international-relations]
 image: https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1770&auto=format&fit=crop
+unverified: analysis
 excerpt: "Small island states are reframing climate finance negotiations around debt structure and disbursement speed, not only headline funding totals."
 ---
 

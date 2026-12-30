@@ -6,6 +6,7 @@ lastUpdated: 2026-06-06 17:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, international-relations, politics]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "Established diaspora communities have grown more organized as instruments of foreign policy influence, complicating the politics of bilateral relationships in host countries."
 ---
 

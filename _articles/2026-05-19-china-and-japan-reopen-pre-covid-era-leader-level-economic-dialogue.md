@@ -6,6 +6,11 @@ lastUpdated: 2026-05-19 17:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, geopolitics, index, asia, china, japan, international-relations]
 image: https://images.unsplash.com/photo-1721390017772-12182f8b685b?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Japan's prime minister in 2026 was Sanae Takaichi, not Shigeru Ishiba, and China-Japan relations stayed in a deep rift through the year."
+fact_check:
+  - { name: "Brookings", title: "How dangerous is the current China-Japan rift?", url: "https://www.brookings.edu/articles/how-dangerous-is-the-current-china-japan-rift/" }
+  - { name: "Hurriyet Daily News", title: "China says Japan must change 'attitude', after Xi snub of Takaichi", url: "https://www.hurriyetdailynews.com/china-says-japan-must-change-attitude-after-xi-snub-of-takaichi-229659" }
 excerpt: "China and Japan agreed Tuesday to reopen the leader-level economic dialogue that had been suspended since 2019, with the first round of revived talks scheduled for July in Tokyo."
 ---
 

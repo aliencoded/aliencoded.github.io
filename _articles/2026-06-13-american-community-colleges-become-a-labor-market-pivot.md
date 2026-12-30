@@ -6,6 +6,7 @@ lastUpdated: 2026-06-13 10:05:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, education, labor]
 image: https://images.unsplash.com/photo-1496823407868-80f47c7453b5?q=80&w=1513&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Two-year institutions are reabsorbing functions the four-year system has shed, becoming the most flexible part of an otherwise rigid American education-to-work system."
 ---
 

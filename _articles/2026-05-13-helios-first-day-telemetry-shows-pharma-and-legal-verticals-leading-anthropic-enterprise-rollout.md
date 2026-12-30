@@ -6,6 +6,7 @@ lastUpdated: 2026-05-13 15:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, enterprise]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "First-day API telemetry on Claude Helios released by Anthropic on Wednesday showed pharmaceutical and legal-services calls accounting for the largest share of inference volume, an early indication of where enterprise buyers see the new model's reasoning capabilities translating into tangible workflows."
 ---
 

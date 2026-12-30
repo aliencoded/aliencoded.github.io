@@ -6,6 +6,7 @@ lastUpdated: 2026-05-18 17:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, europe, ukraine, russia, eu]
 image: https://images.unsplash.com/photo-1670641308198-a466142b6b6f?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "The European Commission published the operational mechanics of the Russian-assets windfall package Monday afternoon, with a Belgian-led council draft circulating to member capitals ahead of the May 27 council vote."
 ---
 

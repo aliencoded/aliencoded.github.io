@@ -6,6 +6,7 @@ lastUpdated: 2026-05-15 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, regulation, energy]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "The four largest U.S. hyperscalers filed initial comments on Treasury's proposed grid-impact disclosure rule Friday afternoon, with positions tracking the broad outlines of the May fourteenth NPRM."
 ---
 

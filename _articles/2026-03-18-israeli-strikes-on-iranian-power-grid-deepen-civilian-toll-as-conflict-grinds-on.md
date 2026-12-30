@@ -6,6 +6,7 @@ lastUpdated: 2026-03-18 07:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, index]
 image: https://images.unsplash.com/photo-1646872920793-4434b18747cd?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: not_found
 excerpt: "A sustained Israeli air campaign against Iranian electricity infrastructure left major cities facing prolonged outages, deepening the conflict's civilian toll and complicating mediator efforts to open a path to talks."
 ---
 

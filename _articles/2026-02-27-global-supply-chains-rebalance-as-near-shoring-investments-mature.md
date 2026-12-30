@@ -6,6 +6,7 @@ lastUpdated: 2026-02-27 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, trade, supply-chains]
 image: https://images.unsplash.com/photo-1494412519320-aa613dfb7738?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Multi-year investments in regional manufacturing capacity are beginning to alter global trade flows, with measurable shifts now appearing in trade data."
 ---
 

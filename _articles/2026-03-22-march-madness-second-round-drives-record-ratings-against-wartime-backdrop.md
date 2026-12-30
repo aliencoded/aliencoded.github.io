@@ -6,6 +6,11 @@ lastUpdated: 2026-03-22 15:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, sports, media, index]
 image: https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "The record was for the first two rounds combined; the second round alone was reported as the most watched since 1993."
+fact_check:
+  - { name: "WTOP", title: "NCAA Tournament has best opening week on record, averaging 10.1 million viewers", url: "https://wtop.com/news/2026/03/ncaa-tournament-has-best-opening-week-on-record-averaging-10-1-million-viewers/" }
+  - { name: "Deadspin", title: "NCAA Tournament sets viewership record for first two rounds", url: "https://deadspin.com/ncaa-tournament-sets-viewership-record-for-first-two-rounds/" }
 excerpt: "The NCAA Tournament's second round produced record television ratings on Sunday, as the annual basketball spectacle delivered an unusually high-stakes shared experience for a country navigating a wartime moment."
 ---
 

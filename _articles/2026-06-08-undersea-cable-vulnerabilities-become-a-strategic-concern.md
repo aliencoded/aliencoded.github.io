@@ -6,6 +6,7 @@ lastUpdated: 2026-06-08 13:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, infrastructure, international-relations]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "The vulnerability of undersea cables that carry the world's data and finance has emerged as a strategic concern, drawing attention from governments and infrastructure operators alike."
 ---
 

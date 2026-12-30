@@ -6,6 +6,7 @@ lastUpdated: 2026-06-04 11:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, energy]
 image: https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Companies asked to disclose their carbon footprints are confronting a measurement problem that financial accounting does not face: the data they need is largely held by other firms."
 ---
 

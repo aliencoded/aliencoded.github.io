@@ -6,6 +6,7 @@ lastUpdated: 2026-06-12 10:05:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, insurance, climate, markets]
 image: https://images.unsplash.com/photo-1535320903710-d993d3d77d29?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "Climate-driven losses are forcing the insurance industry to reprice risk in regions where premiums have long been politically constrained, with cascading consequences for mortgages and property values."
 ---
 

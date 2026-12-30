@@ -6,6 +6,7 @@ lastUpdated: 2026-03-19 10:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, economy, logistics, inflation, index]
 image: https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=1200&auto=format&fit=crop
+unverified: analysis
 excerpt: "Logistics companies face rising costs as fuel prices increase, with potential ripple effects across supply chains."
 ---
 

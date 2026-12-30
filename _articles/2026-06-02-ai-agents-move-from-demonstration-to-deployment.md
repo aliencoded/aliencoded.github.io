@@ -6,6 +6,7 @@ lastUpdated: 2026-06-02 15:25:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai]
 image: https://images.unsplash.com/photo-1519608487953-e999c86e7455?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Software that can take actions on a user's behalf is moving from impressive demonstrations toward real deployment, raising practical questions of trust and control."
 ---
 

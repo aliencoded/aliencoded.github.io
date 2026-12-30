@@ -6,6 +6,10 @@ lastUpdated: 2026-03-11 13:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, cybersecurity, geopolitics, technology, index]
 image: https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1770&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "PBS NewsHour", title: "Iran-linked hackers take aim at U.S. and other targets, raising risk of cyberattacks during war", url: "https://pbs.org/newshour/world/iran-linked-hackers-take-aim-at-u-s-and-other-targets-raising-risk-of-cyberattacks-during-war" }
+  - { name: "Axios", title: "Hackers join U.S. and Israel's fight with Iran", url: "https://www.axios.com/2026/03/11/iran-war-trump-israel-ai-cyberattack" }
 excerpt: "Cybersecurity analysts are monitoring increased digital activity connected to geopolitical tensions involving Iran."
 ---
 

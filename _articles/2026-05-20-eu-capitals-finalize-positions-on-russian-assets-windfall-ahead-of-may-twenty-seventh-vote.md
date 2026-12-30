@@ -6,6 +6,7 @@ lastUpdated: 2026-05-20 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, europe, ukraine, russia, eu]
 image: https://images.unsplash.com/photo-1670641308198-a466142b6b6f?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "EU member states finalized national positions on the Russian-assets windfall package Wednesday ahead of next Tuesday's council vote, with twenty-five capitals signaling affirmative support."
 ---
 

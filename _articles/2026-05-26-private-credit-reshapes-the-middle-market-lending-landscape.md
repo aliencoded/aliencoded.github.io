@@ -6,6 +6,7 @@ lastUpdated: 2026-05-26 09:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets]
 image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1726&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Non-bank lenders now dominate financing for mid-sized companies, shifting risk away from regulated balance sheets and raising new questions about transparency in a downturn."
 ---
 

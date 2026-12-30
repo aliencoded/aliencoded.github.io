@@ -6,6 +6,7 @@ lastUpdated: 2026-06-04 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets]
 image: https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Securities tied to insurance risks are drawing institutional capital in larger amounts, restructuring how the world pays for catastrophes and how investors search for uncorrelated returns."
 ---
 

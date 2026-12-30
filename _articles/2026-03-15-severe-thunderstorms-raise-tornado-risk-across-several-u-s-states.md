@@ -6,6 +6,10 @@ lastUpdated: 2026-03-15 11:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, weather, disasters, united-states, index]
 image: https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=687&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "CBS News", title: "Major weather threats bring blizzard conditions to U.S. northern tier, early heat wave to the West", url: "https://www.cbsnews.com/news/blizzard-conditions-us-north-midwest-heatwave-west" }
+  - { name: "Michigan Public", title: "Snow and wind batter parts of US, with threat of thunderstorms and tornadoes", url: "https://www.michiganpublic.org/2026-03-15/snow-and-wind-batter-parts-of-us-with-threat-of-thunderstorms-and-tornadoes" }
 excerpt: "Meteorologists warn that severe thunderstorms associated with a large storm system could produce tornadoes in several states."
 ---
 

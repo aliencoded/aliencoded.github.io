@@ -6,6 +6,11 @@ lastUpdated: 2026-03-28 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, africa, global, index]
 image: https://images.unsplash.com/photo-1590274853856-f22d5ee3d228?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "The African Union declined to endorse Sall after a written approval procedure failed; he continued his candidacy."
+fact_check:
+  - { name: "Africanews", title: "Senegal distances itself from AU support for Macky Sall at the UN", url: "https://www.africanews.com/2026/03/28/senegal-distances-itself-from-au-support-for-macky-sall-at-the-un" }
+  - { name: "Morocco World News", title: "Senegal's Macky Sall maintains UN chief bid despite African Union rejection", url: "https://www.moroccoworldnews.com/2026/03/284667/senegals-macky-sall-maintains-un-chief-bid-despite-african-union-rejection/" }
 excerpt: "The African Union formally rejected former Senegalese President Macky Sall's candidacy for United Nations Secretary-General on Saturday, effectively ending the bid of a man many observers had considered a leading contender for the position."
 ---
 

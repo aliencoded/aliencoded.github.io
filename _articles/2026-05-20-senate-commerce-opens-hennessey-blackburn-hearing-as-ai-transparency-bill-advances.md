@@ -6,6 +6,7 @@ lastUpdated: 2026-05-20 13:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, regulation, congress]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "The Senate Commerce Committee opened its first hearing on the Hennessey-Blackburn AI Transparency Act Wednesday afternoon, with testimony from federal regulators and frontier-model developers."
 ---
 

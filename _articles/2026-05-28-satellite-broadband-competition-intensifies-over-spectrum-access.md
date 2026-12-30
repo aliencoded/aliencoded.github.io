@@ -6,6 +6,7 @@ lastUpdated: 2026-05-28 16:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, telecommunications, space, markets]
 image: https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1770&auto=format&fit=crop
+unverified: analysis
 excerpt: "As satellite broadband constellations expand, competition for the spectrum and orbital slots they depend on is becoming a defining constraint on the industry's growth."
 ---
 

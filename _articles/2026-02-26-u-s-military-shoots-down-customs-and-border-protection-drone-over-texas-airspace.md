@@ -6,12 +6,17 @@ last_modified_at: 2026-02-27 11:00:00 -0500
 author:  [MetaCurrents Staff]
 categories: [articles, national, index, defense]
 image: https://images.unsplash.com/photo-1518655048521-f130df041f66?q=80&w=1170&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "Officials and lawmakers reported that the military used a laser to bring down the drone near Fort Hancock, Texas."
+fact_check:
+  - { name: "NPR", title: "US military used laser to take down Border Protection drone, lawmakers say", url: "https://www.npr.org/2026/02/27/g-s1-111794/lawmakers-say-us-military-used-laser-to-take-down-border-protection-drone" }
+  - { name: "CBS News", title: "Pentagon shoots down Customs and Border Protection drone in Texas, federal officials say", url: "https://www.cbsnews.com/news/pentagon-shoots-down-customs-and-border-protection-drone-texas" }
 excerpt: "A U.S. military aircraft engaged and shot down a Customs and Border Protection reconnaissance drone in Texas after the aircraft was identified in restricted airspace."
 ---
 
 Late Thursday, U.S. military forces shot down an unmanned aerial vehicle (UAV) operated by the U.S. Customs and Border Protection (CBP) over restricted airspace in West Texas, authorities confirmed. The incident prompted a temporary closure of nearby airspace by the Federal Aviation Administration (FAA) and raised questions about communication protocols between federal agencies tasked with airspace monitoring and national defense.
 
-According to military officials, the engagement occurred after the UAV was detected in a high‑security corridor near military installations. Commanders decided to neutralize the drone after repeated attempts to establish communication and confirm its identification failed. Sources within the Department of Defense confirmed that the aircraft was a CBP RQ‑XX border surveillance drone conducting routine monitoring operations.
+According to military officials, the engagement occurred after the UAV was detected in a high‑security corridor near military installations. Commanders decided to neutralize the drone after repeated attempts to establish communication and confirm its identification failed. Sources within the Department of Defense confirmed that the aircraft was a CBP border surveillance drone conducting routine monitoring operations.
 
 The FAA issued a temporary notice to airmen (NOTAM) closing certain flight corridors near the incident site to ensure aviation safety while military jets conducted the interception and neutralization. Airlines and general aviation pilots were advised to adjust flight plans as the closure remained in effect for several hours. FAA officials declined to comment on specifics but emphasized that safety of civilian air traffic remained a top priority during the response.
 

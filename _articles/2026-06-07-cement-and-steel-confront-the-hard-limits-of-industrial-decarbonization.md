@@ -6,6 +6,7 @@ lastUpdated: 2026-06-07 07:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, energy, trade]
 image: https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The materials that build the modern world remain among the hardest to decarbonize, and the gap between policy ambition and industrial reality is widening."
 ---
 

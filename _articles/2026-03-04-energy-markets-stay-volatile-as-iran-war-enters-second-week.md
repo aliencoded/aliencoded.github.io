@@ -6,6 +6,10 @@ lastUpdated: 2026-03-04 12:25:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, energy, markets, index, middle-east]
 image: https://images.unsplash.com/photo-1556745757-8d76bdb6984b?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "Al Jazeera", title: "Maritime insurers cancel war risk cover in Gulf: Will it hike energy costs?", url: "https://www.aljazeera.com/economy/2026/3/3/maritime-insurers-cancel-war-risk-cover-in-gulf-will-it-spike-energy-cost" }
+  - { name: "The Nation (Thailand)", title: "Oil steadies after Trump says US will insure Persian Gulf tankers", url: "https://www.nationthailand.com/news/world/40063272" }
 excerpt: "Energy markets remained volatile in the run-up to a second week of the Iran conflict, with traders weighing diplomatic openings against the risk of escalation."
 ---
 

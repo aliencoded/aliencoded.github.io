@@ -6,6 +6,11 @@ lastUpdated: 2026-05-15 14:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, oil, equities]
 image: https://images.unsplash.com/photo-1626695436783-d942d5928174?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Brent crude closed near $110 a barrel on May 15, 2026, not at $88."
+fact_check:
+  - { name: "LPL Research", title: "Weekly Market Performance — May 15, 2026", url: "https://www.lpl.com/research/blog/weekly-market-performance-may-15-2026.html" }
+  - { name: "Dawn", title: "Oil prices ease after Trump says US will end Iran war 'very quickly'", url: "https://www.dawn.com/news/2001667" }
 excerpt: "Equity benchmarks closed the week with a fourth consecutive weekly gain as cooler inflation data and stable post-war oil pricing combined to extend the post-ceasefire rally."
 ---
 

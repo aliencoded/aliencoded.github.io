@@ -6,6 +6,7 @@ lastUpdated: 2026-03-18 17:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, middle-east, index]
 image: https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1200&auto=format&fit=crop
+unverified: not_found
 excerpt: "India launched chartered evacuation flights for its citizens stranded across the Gulf region, beginning what officials described as one of the largest civilian airlift operations the country has organized in recent memory."
 ---
 

@@ -6,6 +6,11 @@ lastUpdated: 2026-03-14 07:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, military, geopolitics, middle-east, index]
 image: https://images.unsplash.com/photo-1640693788837-e1903a5fdb95?q=80&w=1600&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "Officials cited in reporting said a missile strike damaged the five tankers; US Central Command declined to comment."
+fact_check:
+  - { name: "Defense News", title: "Iran missile strike damages five KC-135 tankers in Saudi Arabia, officials say", url: "https://www.defensenews.com/global/mideast-africa/2026/03/16/iran-missile-strike-damages-five-kc-135-tankers-in-saudi-arabia-officials-say/" }
+  - { name: "Aerospace Global News", title: "Five US Air Force KC-135 tankers hit and damaged in Iran strike on Saudi air base", url: "https://aerospaceglobalnews.com/news/us-air-force-kc-135-tanker-damaged-saudi/" }
 excerpt: "Five U.S. Air Force refueling aircraft were damaged in Iranian drone strikes at Prince Sultan Air Base in Saudi Arabia, marking a significant escalation in the ongoing conflict."
 ---
 

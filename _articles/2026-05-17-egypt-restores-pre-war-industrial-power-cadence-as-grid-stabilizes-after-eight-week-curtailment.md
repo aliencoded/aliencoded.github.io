@@ -6,6 +6,11 @@ lastUpdated: 2026-05-17 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, middle-east, energy, egypt]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Mohamed Shaker, who is quoted as announcing this, was replaced as electricity minister in July 2024."
+fact_check:
+  - { name: "Dawn", title: "Egypt lifts energy-saving measures, ends 11pm shop closing restriction", url: "https://www.dawn.com/news/1995267" }
+  - { name: "Egypt Today", title: "Egyptian Cabinet reshuffle: Who is the new Minister of Electricity?", url: "https://www.egypttoday.com/Article/1/133240/Egyptian-Cabinet-reshuffle-Who-is-the-new-Minister-of-Electricity" }
 excerpt: "Egypt's electricity ministry restored pre-war industrial-sector power delivery to its full pre-war cadence Sunday, closing an eight-week period of wartime curtailment that had imposed substantial costs."
 ---
 

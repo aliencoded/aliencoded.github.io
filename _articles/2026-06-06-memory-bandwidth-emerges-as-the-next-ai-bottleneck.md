@@ -6,6 +6,7 @@ lastUpdated: 2026-06-06 08:35:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, semiconductors]
 image: https://images.unsplash.com/photo-1680992044138-ce4864c2b962?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "As accelerator chips grow faster than the memory feeding them, the constraint on advanced AI systems is shifting from compute to the wires and packages that move data."
 ---
 

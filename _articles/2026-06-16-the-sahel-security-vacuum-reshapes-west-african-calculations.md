@@ -6,6 +6,7 @@ lastUpdated: 2026-06-16 09:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, international-relations, africa, security]
 image: https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "A widening security gap across the Sahel is pulling coastal West African states into security arrangements and political postures that their leaderships would not have chosen on their own."
 ---
 

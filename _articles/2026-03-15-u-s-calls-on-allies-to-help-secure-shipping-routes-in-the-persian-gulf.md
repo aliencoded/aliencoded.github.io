@@ -6,6 +6,10 @@ lastUpdated: 2026-03-15 09:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, defense, security, index]
 image: https://images.unsplash.com/photo-1518546305927-5a555bb7020d?q=80&w=687&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "Al Jazeera", title: "Muted response as Trump urges nations to escort ships through Hormuz Strait", url: "https://www.aljazeera.com/news/2026/3/15/muted-response-as-trump-urges-nations-to-escort-ships-through-hormuz-strait" }
+  - { name: "Axios", title: "Trump claims international coalition will send war ships to reopen the strait of Hormuz", url: "https://www.axios.com/2026/03/14/trump-iran-war-ships-strait-hormuz" }
 excerpt: "Washington is urging allied nations to contribute naval assets to help maintain secure shipping routes through the Persian Gulf."
 ---
 

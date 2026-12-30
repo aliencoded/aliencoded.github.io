@@ -6,6 +6,7 @@ lastUpdated: 2026-05-31 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets]
 image: https://images.unsplash.com/photo-1566345984367-fa2ba5cedc17?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "A large volume of corporate debt taken on cheaply is coming due, and refinancing it at higher rates poses a test for companies and their lenders."
 ---
 

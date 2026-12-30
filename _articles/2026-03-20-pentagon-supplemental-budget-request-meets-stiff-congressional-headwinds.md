@@ -6,6 +6,11 @@ lastUpdated: 2026-03-20 12:50:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, politics, defense, index]
 image: https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "The Pentagon's roughly $200 billion request went to the White House; lawmakers said on March 19 it had not yet been sent to Congress."
+fact_check:
+  - { name: "PBS News", title: "'It takes money to kill bad guys,' Hegseth says as Pentagon seeks billions more for the Iran war", url: "https://www.pbs.org/newshour/world/it-takes-money-to-kill-bad-guys-hegseth-says-as-pentagon-seeks-billions-in-additional-funds-for-the-iran-war" }
+  - { name: "Federal News Network", title: "Pentagon seeks $200 billion in additional funds for the Iran war, AP source says", url: "https://federalnewsnetwork.com/defense-main/2026/03/pentagon-seeks-200-billion-in-additional-funds-for-the-iran-war-ap-source-says/" }
 excerpt: "A multibillion-dollar Pentagon supplemental funding request to cover ongoing Iran war operations is encountering stiff resistance in both chambers of Congress, with fiscal hawks and anti-war progressives raising overlapping objections."
 ---
 

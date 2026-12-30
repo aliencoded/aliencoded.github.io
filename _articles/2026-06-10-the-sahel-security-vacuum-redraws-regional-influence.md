@@ -6,6 +6,7 @@ lastUpdated: 2026-06-10 13:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, africa, international-relations]
 image: https://images.unsplash.com/photo-1583212292454-1fe6229603b7?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "The retreat of long-standing external security arrangements across the Sahel has opened a space that new actors are moving to occupy, shaping the region's future."
 ---
 

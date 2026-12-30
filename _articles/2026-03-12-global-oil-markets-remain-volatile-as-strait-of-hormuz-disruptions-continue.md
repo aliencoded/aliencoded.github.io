@@ -6,6 +6,10 @@ lastUpdated: 2026-03-12 02:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, economy, energy, geopolitics, index]
 image: https://images.unsplash.com/photo-1519608487953-e999c86e7455?q=80&w=687&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "USNI News", title: "3 Cargo Ships Damaged in Suspected Iranian Attacks in the Strait of Hormuz", url: "https://news.usni.org/2026/03/11/3-cargo-ships-damaged-in-suspected-iranian-attacks-in-the-strait-of-hormuz" }
+  - { name: "NPR", title: "IEA members to tap into oil reserves", url: "https://www.npr.org/2026/03/11/nx-s1-5743816/iran-war-oil-reserves-iea" }
 excerpt: "Energy markets remain unstable as shipping disruptions near the Strait of Hormuz continue to affect global oil supply."
 ---
 

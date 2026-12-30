@@ -6,6 +6,11 @@ lastUpdated: 2026-03-14 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, global, index]
 image: https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "The talks were reported as expected, not confirmed; a Lebanese official said no official notification had arrived, and direct talks were held in April."
+fact_check:
+  - { name: "Dawn", title: "Israel and Lebanon expected to hold direct talks in coming days: report", url: "https://www.dawn.com/news/1982076" }
+  - { name: "Al Jazeera", title: "France offers to broker Lebanon-Israel talks: What do we know?", url: "https://aljazeera.com/news/2026/3/15/france-offers-to-broker-lebanon-israel-talks-what-do-we-know" }
 excerpt: "Israel and Lebanon were set to hold direct talks as Israeli forces and Hezbollah exchanged fire along the northern border, raising questions about whether a diplomatic channel could hold amid the broader regional conflict."
 ---
 

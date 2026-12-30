@@ -6,6 +6,7 @@ lastUpdated: 2026-06-07 10:50:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, economy]
 image: https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "Persistent shortages of classroom teachers are forcing districts to reorganize how schools operate, with consequences that extend well beyond the front of the room."
 ---
 

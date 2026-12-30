@@ -6,6 +6,7 @@ lastUpdated: 2026-06-06 16:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, cybersecurity, international-relations]
 image: https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The technical architecture that determines how internet traffic crosses borders is fragmenting along strategic lines, reshaping resilience, latency, and oversight."
 ---
 

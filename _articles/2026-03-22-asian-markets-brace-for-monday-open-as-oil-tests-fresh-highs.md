@@ -6,6 +6,7 @@ lastUpdated: 2026-03-22 07:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, asia, energy, index]
 image: https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Asian financial markets are bracing for a volatile Monday open as Brent crude futures continue to test fresh multi-year highs amid the ongoing Iran conflict and concerns about further supply disruption."
 ---
 

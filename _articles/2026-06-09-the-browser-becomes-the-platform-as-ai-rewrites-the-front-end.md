@@ -6,6 +6,7 @@ lastUpdated: 2026-06-09 15:05:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, software]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "Web browsers are absorbing AI capabilities that once required separate applications, repositioning themselves as the principal surface on which users encounter software."
 ---
 

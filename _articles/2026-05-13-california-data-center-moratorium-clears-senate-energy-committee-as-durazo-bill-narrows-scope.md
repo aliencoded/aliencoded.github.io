@@ -6,6 +6,7 @@ lastUpdated: 2026-05-13 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, regulation, energy]
 image: https://images.unsplash.com/photo-1680992044138-ce4864c2b962?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "California's data-center moratorium bill cleared the state Senate energy committee on a 9-4 vote Wednesday after author Sen. Maria Elena Durazo amended the measure to narrow its scope to facilities above 200 megawatts and to grandfather projects with interconnection agreements signed before April 1."
 ---
 

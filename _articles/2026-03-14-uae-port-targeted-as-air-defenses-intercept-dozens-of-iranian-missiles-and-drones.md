@@ -6,6 +6,11 @@ lastUpdated: 2026-03-14 08:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, energy, index]
 image: https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "The 9 missiles and 33 drones were the UAE's total for the day; Fujairah reporting describes a fire from intercepted drone debris."
+fact_check:
+  - { name: "AOL", title: "UAE's Fujairah stops some oil loading operations after drone attack", url: "https://www.aol.com/articles/fire-occurred-uaes-fujairah-debris-092228434.html" }
+  - { name: "Gulf News", title: "UAE downs 9 ballistic missiles, 33 drones on March 14", url: "https://gulfnews.com/uae/uae-downs-9-ballistic-missiles-33-drones-on-march-14-1.500474391" }
 excerpt: "The Port of Fujairah came under drone and missile attack as UAE air defenses intercepted nine ballistic missiles and 33 drones in one of the most intense barrages of the Iran conflict."
 ---
 

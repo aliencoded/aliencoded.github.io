@@ -6,6 +6,7 @@ lastUpdated: 2026-05-28 11:25:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets, corporate]
 image: https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Corporate treasurers are timing debt issuance around shifting rate expectations and looming maturities, reshaping the calendar of how and when companies raise money."
 ---
 

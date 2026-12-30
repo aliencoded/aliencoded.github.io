@@ -6,6 +6,11 @@ lastUpdated: 2026-02-24 11:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, trade, shipping]
 image: https://images.unsplash.com/photo-1494412651409-8963ce7935a7?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: contradicted
+unverified_note: "War-risk premiums for Red Sea transits were not at multi-year highs; in December 2025 they were reported at their lowest since November 2023."
+fact_check:
+  - { name: "Hellenic Shipping News", title: "Maritime war risk premiums fall in Red Sea, rise in Black Sea amid changing security dynamics", url: "https://www.hellenicshippingnews.com/?p=1115572" }
+  - { name: "Business Insurance", title: "War risk insurance rates ebb in Red Sea, flow in Black Sea", url: "https://www.businessinsurance.com/war-risk-insurance-rates-ebb-in-red-sea-flow-in-black-sea/" }
 excerpt: "Insurance underwriters are repricing risk on Red Sea transits as alternative routing shifts the economics of global container shipping."
 ---
 

@@ -6,6 +6,11 @@ lastUpdated: 2026-03-02 10:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, international-relations, index, middle-east, diplomacy]
 image: https://images.unsplash.com/photo-1523805009345-7448845a9e53?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: contradicted
+unverified_note: "The Security Council's emergency session on Iran was held on Saturday, February 28; its March 2 meeting was on children in conflict, chaired by Melania Trump."
+fact_check:
+  - { name: "PBS NewsHour", title: "UN chief condemns U.S.-Israeli attacks on Iran during emergency Security Council meeting", url: "https://www.pbs.org/newshour/world/un-chief-condemns-u-s-israeli-attacks-on-iran-during-emergency-security-council-meeting" }
+  - { name: "AOL", title: "Melania Trump presides at UN Security Council meeting on children in conflict as US attacks Iran", url: "https://www.aol.com/articles/melania-trump-preside-un-security-183600357.html" }
 excerpt: "The UN Security Council convened an emergency session on the Iran conflict as member states tabled competing draft resolutions on a path forward."
 ---
 

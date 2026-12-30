@@ -6,6 +6,11 @@ lastUpdated: 2026-03-04 15:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, politics, index, military, law]
 image: https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1170&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "No such public hearings with administration witnesses took place; on March 10 Senate Democrats were still demanding them, after only classified briefings."
+fact_check:
+  - { name: "NPR", title: "Senate Democrats ramp up pressure campaign for public hearings on war with Iran", url: "https://www.npr.org/2026/03/10/g-s1-113167/democrats-iran-trump" }
+  - { name: "Office of Sen. Jack Reed", title: "Schumer, Reed & Shaheen Lead Calls for Public Hearings on Trump's War of Choice in Iran", url: "https://www.reed.senate.gov/news/releases/schumer-reed-and-shaheen-lead-calls-for-public-hearings-on-trumps-war-of-choice-in-iran" }
 excerpt: "Congressional committees held hearings on the authorization and scope of US military activity related to Iran as members pressed administration witnesses on the path ahead."
 ---
 

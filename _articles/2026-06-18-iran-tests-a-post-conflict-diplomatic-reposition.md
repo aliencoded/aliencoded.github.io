@@ -6,6 +6,12 @@ lastUpdated: 2026-06-18 13:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, middle-east, international-relations, iran]
 image: https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: contradicted
+unverified_note: "The US and Iran announced a deal to end the war on June 14, 2026, and their presidents signed a memorandum on June 17 opening a 60-day negotiation period that covers Iran's nuclear program."
+fact_check:
+  - { name: "NPR", title: "Trump says there is a deal to end the war with Iran", url: "https://www.npr.org/2026/06/14/nx-s1-5858099/us-iran-trump-deal-end-war-hormuz" }
+  - { name: "Fox News", title: "Trump’s Iran deal reaches make-or-break deadline as 60-day negotiating clock expires", url: "https://www.foxnews.com/politics/read-it-full-text-us-iran-memorandum-understanding.print" }
+  - { name: "Wikipedia", title: "Islamabad Memorandum", url: "https://en.wikipedia.org/wiki/Islamabad_Memorandum" }
 excerpt: "Tehran is exploring openings with Gulf neighbors, European capitals, and Asian partners as it tries to convert a costly regional confrontation into a more sustainable diplomatic footing."
 ---
 

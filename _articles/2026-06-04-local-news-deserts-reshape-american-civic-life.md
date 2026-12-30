@@ -6,6 +6,7 @@ lastUpdated: 2026-06-04 10:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, economy]
 image: https://images.unsplash.com/photo-1495764506633-93d4dfed7c6b?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The contraction of local journalism has left growing portions of the country without sustained coverage of their communities, with consequences that extend well beyond the newspaper industry."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-06-02 08:25:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, africa, economy]
 image: https://images.unsplash.com/photo-1535320903710-d993d3d77d29?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "Cities across Africa are expanding at a historic pace, and the race to build the infrastructure to match is shaping the continent's economic future."
 ---
 

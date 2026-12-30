@@ -6,6 +6,7 @@ lastUpdated: 2026-05-20 15:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, federal-reserve, economy]
 image: https://images.unsplash.com/photo-1626695436783-d942d5928174?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "Fed Vice Chair Philip Jefferson told the New York Economic Club Wednesday that the summer data flow will determine the July FOMC decision, while keeping the path open for both a cut and a hold."
 ---
 

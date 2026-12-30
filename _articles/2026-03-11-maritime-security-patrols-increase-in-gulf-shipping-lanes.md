@@ -6,6 +6,11 @@ lastUpdated: 2026-03-11 12:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, maritime, security, index]
 image: https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1770&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Shipping had been severely disrupted: three cargo ships were hit in the Strait of Hormuz on March 11."
+fact_check:
+  - { name: "USNI News", title: "3 Cargo Ships Damaged in Suspected Iranian Attacks in the Strait of Hormuz", url: "https://news.usni.org/2026/03/11/3-cargo-ships-damaged-in-suspected-iranian-attacks-in-the-strait-of-hormuz" }
+  - { name: "NPR", title: "IEA members to tap into oil reserves", url: "https://www.npr.org/2026/03/11/nx-s1-5743816/iran-war-oil-reserves-iea" }
 excerpt: "Naval patrols have increased in strategic Gulf shipping routes as governments respond to rising regional tensions."
 ---
 

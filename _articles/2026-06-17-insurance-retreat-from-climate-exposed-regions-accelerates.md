@@ -6,6 +6,7 @@ lastUpdated: 2026-06-17 17:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, climate, markets]
 image: https://images.unsplash.com/photo-1500930287596-c1ecaa373bb2?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Carriers paring back exposure in fire, flood, and wind-prone markets are pushing more risk onto public backstops and onto homeowners, with consequences for housing and credit."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-06-12 07:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, africa, international-relations, security]
 image: https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "A wave of bilateral security arrangements is reshuffling external influence across the Sahel, with consequences for counterterrorism, mining access, and regional alignment."
 ---
 

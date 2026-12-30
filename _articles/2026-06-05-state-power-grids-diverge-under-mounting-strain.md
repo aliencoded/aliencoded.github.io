@@ -6,6 +6,7 @@ lastUpdated: 2026-06-05 08:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, energy, infrastructure]
 image: https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The performance of the nation's power grids is diverging by state as demand surges, generation mixes shift, and regulatory approaches pull in different directions."
 ---
 

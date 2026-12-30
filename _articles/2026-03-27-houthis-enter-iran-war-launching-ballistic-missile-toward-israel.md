@@ -6,6 +6,11 @@ lastUpdated: 2026-03-27 16:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, index]
 image: https://images.unsplash.com/photo-1656416584402-b720e0d786dc?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "The Houthis' missile attack was reported on Saturday, March 28."
+fact_check:
+  - { name: "Prothom Alo (Reuters)", title: "Yemen's Houthis launch first missile attack on Israel during Mideast war", url: "https://en.prothomalo.com/international/middle-east/e9jhl1j759" }
+  - { name: "The Times of Israel", title: "Houthi missile attack on Israel stokes fears of renewed strikes on Red Sea shipping", url: "https://www.timesofisrael.com/houthi-missile-attack-on-israel-stokes-fears-of-renewed-strikes-on-red-sea-shipping/" }
 excerpt: "Yemen's Houthi movement formally entered the Iran conflict on March 27, conducting a ballistic missile attack toward Israel that triggered air raid sirens in Beersheba, in a development that significantly expanded the geographic scope of the war."
 ---
 

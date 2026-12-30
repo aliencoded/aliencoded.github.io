@@ -6,6 +6,13 @@ lastUpdated: 2026-06-06 10:55:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets]
 image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1170&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Reinsurance prices were falling in 2026, not rising: brokers reported record capital and property catastrophe rate cuts of roughly 12% to 15% in January and larger ones by June."
+fact_check:
+  - { name: "Insurance Business", title: "Reinsurance rates fall further at June renewal", url: "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/reinsurance-rates-fall-further-at-june-renewal-577402.aspx" }
+  - { name: "Insurance Business", title: "Property-cat rates fall up to 25% as reinsurance capital hits record high", url: "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/propertycat-rates-fall-up-to-25-as-reinsurance-capital-hits-record-high-580411.aspx" }
+  - { name: "Business Insurance", title: "Property catastrophe reinsurance pricing falls 15%: Marsh Re", url: "https://www.businessinsurance.com/property-catastrophe-reinsurance-pricing-falls-15-marsh-re/" }
+  - { name: "Insurance Journal", title: "Cedents Find Competitive Market Conditions at Midyear Reinsurance Renewals: Brokers", url: "https://www.insurancejournal.com/news/international/2026/07/02/876137.htm" }
 excerpt: "A wave of catastrophe losses and tighter capital discipline are reshaping the reinsurance market, with consequences that reach into the cost and availability of primary coverage."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-02-25 08:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, ukraine, europe]
 image: https://images.unsplash.com/photo-1518398046578-8cca57782e17?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Operational tempo along the eastern front reflects the persistent influence of weather conditions and the steady evolution of drone-based reconnaissance and strike capabilities."
 ---
 

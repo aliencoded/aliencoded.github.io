@@ -6,6 +6,11 @@ lastUpdated: 2026-03-11 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, security, maritime, index]
 image: https://images.unsplash.com/photo-1589002771170-9692b81b05da?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: contradicted
+unverified_note: "The disruption was not from drills: it was war, with three cargo ships hit by projectiles in the Strait of Hormuz on March 11."
+fact_check:
+  - { name: "USNI News", title: "3 Cargo Ships Damaged in Suspected Iranian Attacks in the Strait of Hormuz", url: "https://news.usni.org/2026/03/11/3-cargo-ships-damaged-in-suspected-iranian-attacks-in-the-strait-of-hormuz" }
+  - { name: "NPR", title: "IEA members to tap into oil reserves", url: "https://www.npr.org/2026/03/11/nx-s1-5743816/iran-war-oil-reserves-iea" }
 excerpt: "Iran's naval exercises near the Strait of Hormuz prompt temporary shipping reroutes and international monitoring of maritime security."
 ---
 

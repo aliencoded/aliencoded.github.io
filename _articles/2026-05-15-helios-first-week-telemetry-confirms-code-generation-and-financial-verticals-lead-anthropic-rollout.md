@@ -6,6 +6,7 @@ lastUpdated: 2026-05-15 16:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, anthropic, enterprise]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "Anthropic published its first-week telemetry summary for the Claude Helios rollout Friday afternoon, confirming that code-generation and financial-services verticals have led adoption."
 ---
 

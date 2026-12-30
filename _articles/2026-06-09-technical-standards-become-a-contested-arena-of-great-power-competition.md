@@ -6,6 +6,7 @@ lastUpdated: 2026-06-09 13:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, international-relations, tech]
 image: https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The committees that set technical standards for next-generation infrastructure have become arenas of competition in which influence today shapes the technologies of the next several decades."
 ---
 

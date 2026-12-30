@@ -6,6 +6,11 @@ lastUpdated: 2026-02-20 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, economy, trade, law, international-relations, index, tech, us]
 image: https://plus.unsplash.com/premium_photo-1694475304554-41b19fbe09c0?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "Trump was the sitting president, not a former one; the $175 billion figure is an estimate."
+fact_check:
+  - { name: "Al Jazeera", title: "Tariff refunds could take years amid US Supreme Court ruling, experts warn", url: "https://www.aljazeera.com/economy/2026/2/20/tariff-refunds-could-take-years-amid-us-supreme-court-ruling-experts-warn" }
+  - { name: "CBS News", title: "Will Americans get refunds after Trump's tariffs were overturned by the Supreme Court?", url: "https://www.cbsnews.com/news/tariff-refunds-trump-ruling" }
 excerpt: "After the U.S. Supreme Court struck down broad tariff authority, companies are bracing for a complicated, litigation-driven process to obtain refunds on billions in duties already collected."
 is_llm_generated: true
 ---

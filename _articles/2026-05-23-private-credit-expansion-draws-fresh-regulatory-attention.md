@@ -6,6 +6,7 @@ lastUpdated: 2026-05-23 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets]
 image: https://images.unsplash.com/photo-1607799279861-4dd421887fb3?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "As private credit has grown into a major source of corporate financing, supervisors are sharpening their interest in the sector's interconnections with regulated banks."
 ---
 

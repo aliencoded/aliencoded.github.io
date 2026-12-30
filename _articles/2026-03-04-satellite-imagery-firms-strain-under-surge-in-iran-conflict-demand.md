@@ -6,6 +6,7 @@ lastUpdated: 2026-03-04 18:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, middle-east, security]
 image: https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1770&auto=format&fit=crop
+unverified: not_found
 excerpt: "Commercial satellite imagery firms reported a sharp surge in requests for tasking and imagery related to the Iran conflict, straining capacity across the sector."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-06-09 07:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, supply-chains, pharmaceuticals]
 image: https://images.unsplash.com/photo-1584820537082-8e19daff36bd?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "The active ingredients that make most generic drugs work are produced in a handful of places, and policymakers are quietly reckoning with what that dependence means."
 ---
 

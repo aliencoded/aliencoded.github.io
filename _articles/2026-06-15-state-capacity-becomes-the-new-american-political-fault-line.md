@@ -6,6 +6,7 @@ lastUpdated: 2026-06-15 17:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, governance, policy]
 image: https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Whether American government can actually execute the things it commits to has become a question that cuts across the traditional left-right axis in ways the political class is slowly absorbing."
 ---
 

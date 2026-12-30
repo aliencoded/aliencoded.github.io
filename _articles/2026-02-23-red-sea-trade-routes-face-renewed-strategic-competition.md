@@ -6,6 +6,7 @@ lastUpdated: 2026-02-23 11:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, geopolitics]
 image: https://images.unsplash.com/photo-1583212292454-1fe6229603b7?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "Military positioning and infrastructure investment are transforming the security landscape along one of the world’s most critical shipping corridors."
 ---
 

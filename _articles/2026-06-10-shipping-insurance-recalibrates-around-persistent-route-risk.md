@@ -6,6 +6,7 @@ lastUpdated: 2026-06-10 07:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, trade, supply-chains, shipping]
 image: https://images.unsplash.com/photo-1535320903710-d993d3d77d29?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "Underwriters of maritime cargo are pricing in the possibility that disrupted shipping lanes are not a temporary problem but a persistent feature of global trade."
 ---
 

@@ -6,6 +6,11 @@ lastUpdated: 2026-03-06 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, energy, markets, index]
 image: https://images.unsplash.com/photo-1561101904-da649fcbf03f?q=80&w=1600&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "US crude posted its biggest weekly gain on record that week."
+fact_check:
+  - { name: "Bloomberg", title: "US Oil Posts Biggest Weekly Gain Ever as Iran War Rages On", url: "https://www.bloomberg.com/news/articles/2026-03-06/us-oil-tops-90-a-barrel-for-first-time-since-october-2023" }
+  - { name: "The National", title: "US crude futures end the week 12% higher as Iran war continues", url: "https://www.thenationalnews.com/business/energy/2026/03/07/us-crude-futures-end-the-week-12-higher-as-iran-war-continues" }
 excerpt: "Crude oil benchmarks have climbed to multi-month highs as traders price in sustained risk to Gulf supply and shipping infrastructure."
 ---
 

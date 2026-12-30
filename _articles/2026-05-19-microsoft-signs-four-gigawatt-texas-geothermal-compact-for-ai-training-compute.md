@@ -6,6 +6,7 @@ lastUpdated: 2026-05-19 12:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, energy, microsoft, geothermal]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "Microsoft signed a four-gigawatt geothermal power compact Tuesday with a Texas-based developer to support its AI training compute buildout through the back half of the decade."
 ---
 

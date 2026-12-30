@@ -6,6 +6,11 @@ lastUpdated: 2026-05-20 16:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, nba, sports, basketball, playoffs]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The 2026 Eastern Conference Finals were between the Knicks and the Cleveland Cavaliers, not Boston; the Knicks won Game 2 109-93 on May 21 to lead 2-0."
+fact_check:
+  - { name: "Fox News", title: "Knicks take commanding 2-0 series lead over Cavaliers with 109-93 win", url: "https://www.foxnews.com/sports/knicks-crush-cavaliers-game-2-take-commanding-2-0-lead-series-behind-josh-harts-career-night" }
+  - { name: "SNY", title: "Knicks beat Cavaliers, 109-93, in Game 2 to win ninth consecutive playoff game", url: "https://sny.tv/articles/knicks-cavaliers-ecf-game-2-takeaways-5-21-26" }
 excerpt: "Boston took a 2-0 lead in the Eastern Conference Finals with a 109-101 Game Two win Tuesday night, sending the series to Madison Square Garden for Game Three Thursday."
 ---
 

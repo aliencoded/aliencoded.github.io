@@ -6,6 +6,7 @@ lastUpdated: 2026-03-11 23:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, humanitarian, geopolitics, international, index]
 image: https://images.unsplash.com/photo-1518398046578-8cca57782e17?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Several countries have increased humanitarian aid shipments as civilian needs rise amid ongoing regional conflict."
 ---
 

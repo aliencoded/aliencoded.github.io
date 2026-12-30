@@ -6,6 +6,7 @@ lastUpdated: 2026-05-17 17:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, energy, oil, saudi-arabia, markets]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "Saudi Aramco's institutional-investor roadshow opened in Singapore Sunday with senior officials telegraphing a slower upstream capex deployment than consensus had projected."
 ---
 

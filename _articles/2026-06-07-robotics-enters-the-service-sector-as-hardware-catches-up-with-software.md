@@ -6,6 +6,7 @@ lastUpdated: 2026-06-07 14:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai]
 image: https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "A wave of robotic systems is moving from factories and warehouses into hospitals, kitchens, and stores, supported by hardware advances and the broader gains in machine perception."
 ---
 

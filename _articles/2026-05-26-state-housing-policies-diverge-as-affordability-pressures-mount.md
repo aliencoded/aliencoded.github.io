@@ -6,6 +6,7 @@ lastUpdated: 2026-05-26 08:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, housing, policy]
 image: https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Statehouses are taking sharply different routes on zoning, rent stabilization, and construction incentives, producing a patchwork that increasingly shapes where Americans can afford to live."
 ---
 

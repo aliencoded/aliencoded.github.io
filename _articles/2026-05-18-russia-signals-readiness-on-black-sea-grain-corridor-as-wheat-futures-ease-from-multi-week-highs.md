@@ -6,6 +6,7 @@ lastUpdated: 2026-05-18 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, ukraine, russia, agriculture, markets]
 image: https://images.unsplash.com/photo-1670641290867-d97debf0e5af?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "Russia signaled readiness Monday to engage on a restructured Black Sea grain corridor framework, sending wheat futures lower in early trading as multi-week trade-flow concerns eased."
 ---
 

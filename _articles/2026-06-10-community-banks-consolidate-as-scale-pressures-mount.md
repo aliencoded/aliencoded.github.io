@@ -6,6 +6,7 @@ lastUpdated: 2026-06-10 09:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, finance, banking, economy]
 image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Smaller American banks are merging at a steady pace, as compliance costs, technology investment, and deposit competition strain the economics of operating independently."
 ---
 

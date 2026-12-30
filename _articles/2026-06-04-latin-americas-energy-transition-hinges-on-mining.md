@@ -6,6 +6,7 @@ lastUpdated: 2026-06-04 08:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, energy, trade]
 image: https://images.unsplash.com/photo-1611944212129-29977ae1398c?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Latin America's role in the global energy transition is being defined less by the renewables it deploys at home than by the minerals it extracts for use elsewhere."
 ---
 

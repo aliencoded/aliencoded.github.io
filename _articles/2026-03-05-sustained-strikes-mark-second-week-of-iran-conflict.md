@@ -6,6 +6,11 @@ lastUpdated: 2026-03-05 07:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, index]
 image: https://images.unsplash.com/photo-1484600899469-230e8d1d59c0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "March 5 was the sixth day of the war, so it was still in its first week."
+fact_check:
+  - { name: "Al Jazeera", title: "Iran war: What is happening on day six of US-Israel attacks?", url: "https://www.aljazeera.com/news/2026/3/5/iran-war-what-is-happening-on-day-six-of-us-israel-attacks" }
+  - { name: "Daily Sabah", title: "Israeli strikes bludgeon Iran for 6th day amid Tehran retaliation", url: "https://www.dailysabah.com/world/mid-east/israeli-strikes-bludgeon-iran-for-6th-day-amid-tehran-retaliation/amp" }
 excerpt: "Military activity has continued into a second week as both sides maintain strike tempo and regional governments adjust force postures."
 ---
 

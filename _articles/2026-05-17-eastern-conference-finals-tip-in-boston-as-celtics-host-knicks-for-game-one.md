@@ -6,6 +6,11 @@ lastUpdated: 2026-05-17 15:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, nba, sports, basketball, playoffs]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The 76ers eliminated Boston in the first round; the Eastern Conference finals were Knicks vs. Cavaliers, starting May 19."
+fact_check:
+  - { name: "6abc", title: "76ers, Joel Embiid vanquish Celtics to complete 3-1 comeback", url: "https://6abc.com/post/76ers-embiid-vanquish-celtics-complete-3-1-comeback/19025824/" }
+  - { name: "Al Jazeera", title: "Knicks rally from 22 points down to stun Cavs in overtime", url: "https://www.aljazeera.com/sports/2026/5/20/knicks-rally-from-22-points-down-to-stun-cavs-in-overtime" }
 excerpt: "The Eastern Conference Finals tip at TD Garden Sunday afternoon, with the top-seeded Boston Celtics hosting the New York Knicks in the first conference final between the two franchises since 1990."
 ---
 

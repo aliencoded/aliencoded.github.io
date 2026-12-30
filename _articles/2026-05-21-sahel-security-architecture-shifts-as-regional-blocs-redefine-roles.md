@@ -6,6 +6,7 @@ lastUpdated: 2026-05-21 07:18:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, africa, international-relations]
 image: https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "Realignments among West African states are reshaping how counter-insurgency, border control, and external partnerships are organized across the Sahel."
 ---
 

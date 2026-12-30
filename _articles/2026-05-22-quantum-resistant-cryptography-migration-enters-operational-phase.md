@@ -6,6 +6,7 @@ lastUpdated: 2026-05-22 17:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, cybersecurity, cryptography]
 image: https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Organizations are moving from planning to implementation on post-quantum cryptography, surfacing operational challenges that purely theoretical discussions had not fully exposed."
 ---
 

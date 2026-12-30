@@ -6,6 +6,7 @@ lastUpdated: 2026-03-09 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, security, infrastructure, index]
 image: https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=1170&auto=format&fit=crop
+unverified: not_found
 excerpt: "US homeland security agencies have tightened domestic protective postures across transportation, infrastructure, and public events."
 ---
 

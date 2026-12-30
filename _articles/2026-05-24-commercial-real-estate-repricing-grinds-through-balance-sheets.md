@@ -6,6 +6,7 @@ lastUpdated: 2026-05-24 16:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, real-estate, finance]
 image: https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Office and retail valuations continue to adjust in stages, working their way through lender portfolios and investor capital structures in patterns that resist quick resolution."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-18 16:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, regulation, chips, export-controls]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "The Commerce Department extended its review of advanced-wafer export controls Monday, citing requests from allied capitals to align licensing thresholds with parallel arrangements in The Hague, Tokyo, and Seoul."
 ---
 

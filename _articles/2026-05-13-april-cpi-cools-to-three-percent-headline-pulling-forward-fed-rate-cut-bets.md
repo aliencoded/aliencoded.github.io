@@ -6,6 +6,11 @@ lastUpdated: 2026-05-13 08:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, inflation, markets, fed]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "April annual inflation rose to 3.8%, the highest in about three years, and was released on May 12."
+fact_check:
+  - { name: "Fox Business", title: "Inflation continued to rise in April as Iran war impacted energy prices", url: "https://www.foxbusiness.com/economy/cpi-inflation-april-2026" }
+  - { name: "ABC7", title: "Inflation reaches worst level in 3 years: Report", url: "https://abc7.com/post/inflation-reaches-worst-level-3-years-report/19187874/" }
 excerpt: "Headline U.S. inflation cooled to 3.0 percent year over year in April from 3.4 percent in March, the Bureau of Labor Statistics reported Wednesday, validating the soft-landing thesis traders had been pricing through the week."
 ---
 

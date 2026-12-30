@@ -6,6 +6,7 @@ lastUpdated: 2026-06-14 13:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, healthcare]
 image: https://images.unsplash.com/photo-1584820537082-8e19daff36bd?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "Hospitals and health systems are pushing artificial intelligence past the demonstration stage into the routine workflows of clinicians, billing staff, and operations teams."
 ---
 

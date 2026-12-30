@@ -6,6 +6,11 @@ lastUpdated: 2026-06-09 09:25:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, insurance, transportation]
 image: https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: contradicted
+unverified_note: "U.S. motor vehicle insurance prices were falling when this was published: the Bureau of Labor Statistics index dropped 1.7% in May 2026 and was lower than a year earlier."
+fact_check:
+  - { name: "U.S. Bureau of Labor Statistics", title: "Consumer Price Index - May 2026", url: "https://www.bls.gov/news.release/archives/cpi_06102026.htm" }
+  - { name: "Bureau of Transportation Statistics", title: "Transportation Consumer Price Index May 2026", url: "https://www.bts.gov/newsroom/transportation-consumer-price-index-may-2026" }
 excerpt: "The cost of insuring a car is rising faster than household budgets can absorb, driven by repair bills that reflect a fundamental change in what vehicles have become."
 ---
 

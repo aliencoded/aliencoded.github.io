@@ -6,6 +6,7 @@ lastUpdated: 2026-03-05 14:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, defense, middle-east, index]
 image: https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Gulf states are accelerating air defense integration as procurement budgets shift to meet a sustained missile and drone threat environment."
 ---
 

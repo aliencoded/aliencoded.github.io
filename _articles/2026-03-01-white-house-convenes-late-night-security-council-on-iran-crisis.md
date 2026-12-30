@@ -6,6 +6,7 @@ lastUpdated: 2026-03-01 17:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, politics, index, middle-east, security]
 image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1170&auto=format&fit=crop
+unverified: not_found
 excerpt: "The White House convened a late-night National Security Council meeting as the administration coordinated its response to the opening day of the Iran conflict."
 ---
 

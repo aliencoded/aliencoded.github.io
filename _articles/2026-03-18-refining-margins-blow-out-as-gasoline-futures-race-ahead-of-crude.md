@@ -6,6 +6,11 @@ lastUpdated: 2026-03-18 11:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, energy, markets, index]
 image: https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "Reporting shows the March surge was led mainly by diesel; gasoline margins also rose, but less sharply."
+fact_check:
+  - { name: "RBN Energy", title: "Refinery margins skyrocket, fuel gains outpace crude", url: "https://rbnenergy.com/daily-posts/analyst-insight/refinery-margins-skyrocket-fuel-gains-outpace-crude" }
+  - { name: "Argus Media", title: "Refiners stick to maintenance despite crack surge", url: "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2800370-refiners-stick-to-maintenance-despite-crack-surge" }
 excerpt: "Refining margins for gasoline and diesel have widened sharply as wholesale fuel prices outpace crude, signaling that the conflict's economic effects on American drivers may run deeper than the headline oil number suggests."
 ---
 

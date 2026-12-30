@@ -6,6 +6,7 @@ lastUpdated: 2026-06-01 10:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, economy]
 image: https://images.unsplash.com/photo-1656416584402-b720e0d786dc?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "As large cohorts approach retirement and birth rates stay low, demographic change is quietly altering the structure of the American labor market."
 ---
 

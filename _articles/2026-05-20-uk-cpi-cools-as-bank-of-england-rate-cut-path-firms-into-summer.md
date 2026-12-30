@@ -6,6 +6,12 @@ lastUpdated: 2026-05-20 12:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, europe, uk, markets, economy]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "UK inflation did slow in April, but to 2.8% from 3.3%, not to 2.4% from 3.1%; services inflation was 3.2% and core 2.5%."
+fact_check:
+  - { name: "Office for National Statistics", title: "Consumer price inflation, UK: April 2026", url: "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/April2026" }
+  - { name: "Dawn", title: "UK annual inflation slides to 2.8pc in April: official data", url: "https://www.dawn.com/news/2001749" }
+  - { name: "STV News", title: "UK inflation rate falls to 2.8% despite rising cost of fuel", url: "https://news.stv.tv/world/uk-inflation-rate-falls-to-2-8-despite-rising-cost-of-fuel" }
 excerpt: "UK headline CPI cooled to 2.4 percent year over year in April, the Office for National Statistics reported Wednesday, firming up market expectations for additional Bank of England rate cuts."
 ---
 

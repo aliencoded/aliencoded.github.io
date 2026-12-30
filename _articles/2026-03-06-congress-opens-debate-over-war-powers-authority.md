@@ -6,6 +6,11 @@ lastUpdated: 2026-03-06 08:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, politics, congress, index]
 image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1170&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Both chambers had already voted: the Senate blocked a war powers measure on March 4 and the House rejected one, 212-219, on March 5."
+fact_check:
+  - { name: "NBC News", title: "Republican-led House declines to constrain Trump's war in Iran, just as Senate did", url: "https://www.nbcnews.com/politics/congress/republican-led-house-declines-constrain-trumps-war-iran-just-senate-rcna261909" }
+  - { name: "Al Jazeera", title: "US Senate fails to advance war powers measure to rein in Trump's Iran war", url: "https://www.aljazeera.com/news/2026/3/4/us-senate-fails-to-advance-war-powers-measure-to-rein-trumps-war-with-iran" }
 excerpt: "Members of Congress have begun a formal debate over the scope of US military authority as the Iran conflict enters its second week."
 ---
 

@@ -6,6 +6,11 @@ lastUpdated: 2026-03-12 00:35:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, defense, geopolitics, security, index]
 image: https://images.unsplash.com/photo-1508615070457-7baeba4003ab?q=80&w=687&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Attacks were not hypothetical: Iran was already hitting Gulf countries with missiles and drones."
+fact_check:
+  - { name: "Al Jazeera", title: "Iran targets Gulf nations with missiles, drones as oil prices soar", url: "https://www.aljazeera.com/news/2026/3/12/iran-targets-gulf-nations-with-missiles-drones-as-oil-prices-soar" }
+  - { name: "USNI News", title: "3 Cargo Ships Damaged in Suspected Iranian Attacks in the Strait of Hormuz", url: "https://news.usni.org/2026/03/11/3-cargo-ships-damaged-in-suspected-iranian-attacks-in-the-strait-of-hormuz" }
 excerpt: "Military bases across the Gulf region have increased security measures amid ongoing regional tensions."
 ---
 

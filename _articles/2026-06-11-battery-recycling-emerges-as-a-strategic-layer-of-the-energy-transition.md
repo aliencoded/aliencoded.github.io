@@ -6,6 +6,7 @@ lastUpdated: 2026-06-11 17:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, energy, supply-chains]
 image: https://images.unsplash.com/photo-1611944212129-29977ae1398c?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Recovering critical materials from spent batteries has shifted from environmental afterthought to strategic priority, with implications for supply chains, industrial policy, and competitive positioning."
 ---
 

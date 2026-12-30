@@ -6,6 +6,11 @@ lastUpdated: 2026-03-29 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, pakistan, turkey, international-relations, index]
 image: https://images.unsplash.com/photo-1580128660010-fd027e1e587a?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The Islamabad talks began on March 29 among Pakistani, Saudi, Turkish and Egyptian foreign ministers; reports do not place Iranian or US delegations there."
+fact_check:
+  - { name: "Al Jazeera", title: "Pakistan says it's ready to host US-Iran talks after regional powers meet", url: "https://www.aljazeera.com/news/2026/3/29/pakistan-hosts-top-saudi-turkish-egyptian-diplomats-over-war-in-iran" }
+  - { name: "Al Jazeera", title: "Pakistan maintains 'delicate balancing act' as it hosts Iran talks", url: "https://www.aljazeera.com/news/2026/3/29/pakistan-maintains-delicate-balancing-act-as-it-hosts-iran-talks" }
 excerpt: "Turkey-mediated negotiations in Islamabad entered a second day Sunday with mediators reporting limited breakthroughs, as Iranian envoys pressed for a halt to Israeli strikes and the United States attended only as an observer."
 ---
 

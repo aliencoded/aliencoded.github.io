@@ -6,6 +6,7 @@ lastUpdated: 2026-06-15 09:55:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets, credit]
 image: https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=1200&auto=format&fit=crop
+unverified: analysis
 excerpt: "An asset class that grew into a trillion-dollar pillar of corporate finance during a benign cycle is meeting its first genuine stress test, with implications still being priced in."
 ---
 

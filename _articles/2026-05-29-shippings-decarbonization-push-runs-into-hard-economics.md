@@ -6,6 +6,7 @@ lastUpdated: 2026-05-29 08:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, trade, energy]
 image: https://images.unsplash.com/photo-1752767024294-b1923a5f12a6?q=80&w=1742&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The industry that carries most of global trade faces mounting pressure to cut emissions, but the fuels and vessels required remain costly and scarce."
 ---
 

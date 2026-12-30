@@ -6,6 +6,7 @@ lastUpdated: 2026-05-28 08:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, energy, europe, infrastructure]
 image: https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1200&auto=format&fit=crop
+unverified: analysis
 excerpt: "Expanding cross-border electricity links promise efficiency and resilience, but they also expose the coordination challenges of integrating national grids built on different assumptions."
 ---
 

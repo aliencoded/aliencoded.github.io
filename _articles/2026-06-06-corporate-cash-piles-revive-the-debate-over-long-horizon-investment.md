@@ -6,6 +6,7 @@ lastUpdated: 2026-06-06 15:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets]
 image: https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Large corporate cash balances coexist with reluctance to commit capital to long-payback projects, reviving an old debate over what is restraining productive investment."
 ---
 

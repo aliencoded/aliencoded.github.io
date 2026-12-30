@@ -6,6 +6,11 @@ lastUpdated: 2026-05-16 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, energy, lng, markets]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "U.S. LNG exports hit a record in March 2026 and were up 23% year on year in the first half, with no wartime slump."
+fact_check:
+  - { name: "Oil & Gas Journal", title: "EIA: US LNG exports rose 23% in first-half 2026 amid higher capacity", url: "https://www.ogj.com/general-interest/economics-markets/news/55402144/eia-us-lng-exports-rose-23-in-first-half-2026-amid-higher-capacity" }
+  - { name: "AOL", title: "U.S. LNG exports up again in March on global panic buying", url: "https://www.aol.com/news/u-lng-exports-again-march-202900026.html" }
 excerpt: "U.S. LNG export cargoes resumed normal sailing cadence this week as the post-war shipping-disruption period closed, with Asian buyers and U.S. operators negotiating off-peak volume adjustments."
 ---
 

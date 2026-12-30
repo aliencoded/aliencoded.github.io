@@ -6,6 +6,11 @@ lastUpdated: 2026-03-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, asia, global, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The 14 deaths were an Afghan Taliban claim, which Pakistan rejected as fabricated; it was not independently verified."
+fact_check:
+  - { name: "The Express Tribune", title: "Pakistan rubbishes Afghan Taliban claim of captured post as 'false and fabricated'", url: "https://tribune.com.pk/story/2597587/pakistan-rubbishes-afghan-taliban-claim-of-captured-post-as-false-and-fabricated?amp=1" }
+  - { name: "Kurdistan24", title: "Taliban Say 14 Pakistani Soldiers Killed, Base Seized in Border Clashes", url: "https://www.kurdistan24.net/en/story/900663" }
 excerpt: "Taliban forces killed 14 Pakistani soldiers and wounded 11 others during the capture of a border guard post along the Durand Line in Kunar Province, Afghanistan."
 ---
 

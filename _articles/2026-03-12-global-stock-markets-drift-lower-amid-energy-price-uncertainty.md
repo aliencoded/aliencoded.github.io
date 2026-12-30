@@ -6,6 +6,11 @@ lastUpdated: 2026-03-12 01:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, markets, economy, finance, index]
 image: https://images.unsplash.com/photo-1559526324-593bc073d938?q=80&w=687&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "On March 12 Brent crude settled above $100 and Wall Street fell sharply later that day."
+fact_check:
+  - { name: "Anchorage Daily News", title: "Oil jumps to $100 per barrel and stocks sink worldwide with no clear end in sight for the Iran war", url: "https://www.adn.com/nation-world/2026/03/12/oil-jumps-to-100-per-barrel-and-stocks-sink-worldwide-with-no-clear-end-in-sight-for-the-iran-war/" }
+  - { name: "Yahoo Finance", title: "Stock Market Today, March 12: Oil Prices Surge After Iran War Fears Spark Broad Market Selloff", url: "https://finance.yahoo.com/news/stock-market-today-march-12-211426220.html" }
 excerpt: "Equity markets moved lower overnight as investors reacted to rising energy prices and geopolitical uncertainty."
 ---
 

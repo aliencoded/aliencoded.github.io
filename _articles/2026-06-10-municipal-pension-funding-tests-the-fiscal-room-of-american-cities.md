@@ -6,6 +6,7 @@ lastUpdated: 2026-06-10 08:50:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, finance, economy]
 image: https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The pension obligations many American cities owe to retired public workers are consuming a growing share of local budgets, crowding out other essential services."
 ---
 

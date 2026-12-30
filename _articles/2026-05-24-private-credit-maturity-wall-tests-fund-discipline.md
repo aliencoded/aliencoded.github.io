@@ -6,6 +6,7 @@ lastUpdated: 2026-05-24 10:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets]
 image: https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Refinancing pressure on direct-lending portfolios is forcing private credit managers to choose between extending loans, taking equity, or recognizing losses."
 ---
 

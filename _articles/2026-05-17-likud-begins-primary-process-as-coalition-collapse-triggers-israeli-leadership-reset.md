@@ -6,6 +6,11 @@ lastUpdated: 2026-05-17 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, middle-east, israel, international-relations]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Israel's dissolution bill got its first preliminary vote on May 20; the Knesset dissolved in July and the election was set for October 27."
+fact_check:
+  - { name: "Al Jazeera", title: "Israeli lawmakers advance bill to dissolve parliament", url: "https://www.aljazeera.com/amp/news/2026/5/20/israeli-lawmakers-advance-bill-to-dissolve-parliament" }
+  - { name: "Al Jazeera", title: "Israel headed for October election as parliament dissolved", url: "https://www.aljazeera.com/news/2026/7/17/israel-headed-for-october-election-as-parliament-dissolved" }
 excerpt: "Likud's central committee opened the party's primary process Sunday morning following last week's coalition collapse, beginning the formal contest to determine the party's leadership for the early elections called by the prime minister."
 ---
 

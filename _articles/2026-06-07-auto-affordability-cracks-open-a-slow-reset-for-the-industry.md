@@ -6,6 +6,7 @@ lastUpdated: 2026-06-07 16:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, economy, markets]
 image: https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?q=80&w=1200&auto=format&fit=crop
+unverified: analysis
 excerpt: "Vehicles have grown larger, better-equipped, and meaningfully more expensive, and the gap between sticker prices and household budgets is forcing a slow reset across the auto industry."
 ---
 

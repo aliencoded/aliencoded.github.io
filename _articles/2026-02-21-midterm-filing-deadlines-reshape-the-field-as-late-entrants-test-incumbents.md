@@ -6,6 +6,7 @@ lastUpdated: 2026-02-21 10:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, elections]
 image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "Candidate filing deadlines closing across several states have produced a denser primary field than party leaders anticipated, with implications for incumbents in both chambers."
 ---
 

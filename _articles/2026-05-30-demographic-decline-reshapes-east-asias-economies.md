@@ -6,6 +6,7 @@ lastUpdated: 2026-05-30 07:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, economy, asia]
 image: https://images.unsplash.com/photo-1639164631482-0630ec45d600?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Falling birth rates and aging populations are confronting several East Asian economies with the prospect of sustained contraction in their workforces."
 ---
 

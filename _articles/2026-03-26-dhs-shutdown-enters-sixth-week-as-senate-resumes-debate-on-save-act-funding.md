@@ -6,6 +6,11 @@ lastUpdated: 2026-03-26 12:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, politics, index]
 image: https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "The Senate passed a partial DHS funding bill early on March 27."
+fact_check:
+  - { name: "NPR", title: "DHS funding deal on shaky ground as Trump and Democrats both decline to embrace it", url: "https://www.npr.org/2026/03/25/g-s1-115106/dhs-funding-tsa-congress-stalled" }
+  - { name: "Spectrum News", title: "DHS shutdown day 40", url: "https://spectrumlocalnews.com/snplus/politics/2026/03/25/dhs-shutdown-day-40" }
 excerpt: "The partial shutdown of the Department of Homeland Security entered its fortieth day Thursday as the Senate resumed consideration of the legislative vehicle for the SAVE Act, with both parties blaming the other for a stalemate that has left TSA workers unpaid and produced historic airport delays across the country."
 ---
 

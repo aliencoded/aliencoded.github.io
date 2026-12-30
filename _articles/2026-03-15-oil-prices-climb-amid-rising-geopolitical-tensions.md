@@ -6,6 +6,7 @@ lastUpdated: 2026-03-15 12:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, energy, markets, geopolitics, index]
 image: https://images.unsplash.com/photo-1566345984367-fa2ba5cedc17?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Energy markets are experiencing renewed volatility as geopolitical tensions influence global oil supply expectations."
 ---
 

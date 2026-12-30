@@ -6,6 +6,7 @@ lastUpdated: 2026-06-15 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, middle-east, international-relations]
 image: https://images.unsplash.com/photo-1590274853856-f22d5ee3d228?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Tehran is reorganizing its external relationships after a period of intense military pressure, and the priorities it appears to be setting suggest a deliberate pivot rather than a return to the prewar baseline."
 ---
 

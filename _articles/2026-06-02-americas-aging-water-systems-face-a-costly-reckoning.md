@@ -6,6 +6,7 @@ lastUpdated: 2026-06-02 10:50:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, economy]
 image: https://images.unsplash.com/photo-1527126887308-6cdf83c7d844?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Much of the infrastructure that delivers clean water and removes waste is old and deteriorating, and the cost of renewing it is mounting."
 ---
 

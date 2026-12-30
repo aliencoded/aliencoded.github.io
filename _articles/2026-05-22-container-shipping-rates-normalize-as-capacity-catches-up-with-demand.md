@@ -6,6 +6,7 @@ lastUpdated: 2026-05-22 13:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, trade, logistics]
 image: https://images.unsplash.com/photo-1500930287596-c1ecaa373bb2?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Container shipping rates have settled into a narrower band as new vessel deliveries absorb demand, though route-specific disruptions continue to drive periodic spikes."
 ---
 

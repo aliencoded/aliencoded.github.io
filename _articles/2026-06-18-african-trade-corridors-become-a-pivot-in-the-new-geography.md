@@ -6,6 +6,7 @@ lastUpdated: 2026-06-18 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, africa, trade, infrastructure]
 image: https://images.unsplash.com/photo-1496823407868-80f47c7453b5?q=80&w=1513&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Investment in ports, railways, and cross-border roads is making sub-Saharan Africa a more contested arena, with strategic implications well beyond its borders."
 ---
 

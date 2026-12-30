@@ -6,6 +6,7 @@ lastUpdated: 2026-03-07 12:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, asia, africa, index]
 image: https://images.unsplash.com/photo-1531366936337-7c912a4589a7?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Major Asian and African capitals are recalibrating diplomatic and economic positions as the Iran conflict reshapes global alignments."
 ---
 

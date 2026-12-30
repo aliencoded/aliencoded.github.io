@@ -6,6 +6,7 @@ lastUpdated: 2026-05-29 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, finance]
 image: https://images.unsplash.com/photo-1654422310119-b23c0eeb63b2?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "A durable shift toward remote and hybrid work has left office buildings emptier than their financing assumed, forcing a slow and painful repricing."
 ---
 

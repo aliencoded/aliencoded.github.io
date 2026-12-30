@@ -6,6 +6,11 @@ lastUpdated: 2026-03-29 09:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, finance, asia, oil, energy, index]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "Asian shares fell sharply on March 30, with Brent around $115 a barrel, not above $125."
+fact_check:
+  - { name: "New Straits Times (AFP)", title: "Japan's Nikkei down more than 5pct, South Korea's Kospi dips over 4pct", url: "https://www.nst.com.my/amp/business/corporate/2026/03/1406355/japans-nikkei-down-more-5pct-south-koreas-kospi-dips-over-4pct" }
+  - { name: "Pakistan Today (Reuters)", title: "Stocks dive in Asia, Brent crude heads for record monthly rise", url: "https://profit.pakistantoday.com.pk/2026/03/30/stocks-dive-in-asia-brent-crude-heads-for-record-monthly-rise" }
 excerpt: "Asian equities tumbled at the Monday open in Tokyo as escalating strikes between Iran, Israel and U.S.-aligned Gulf states sent Brent crude past $125 a barrel and pushed safe-haven flows into the Japanese yen."
 ---
 <p>

@@ -6,6 +6,11 @@ lastUpdated: 2026-03-25 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, economy, us, energy, index]
 image: https://images.unsplash.com/photo-1556745757-8d76bdb6984b?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "Freddie Mac released the 6.38% figure on Thursday, March 26."
+fact_check:
+  - { name: "Freddie Mac", title: "Mortgage Rates Average 6.38%", url: "https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-average-638" }
+  - { name: "American Banker", title: "Mortgage rates now at highest point since September", url: "https://www.americanbanker.com/news/mortgage-rates-now-at-highest-point-since-september" }
 excerpt: "The average U.S. 30-year fixed mortgage rate climbed to 6.38 percent for the week ending March 25, rising for the fourth straight week since the Iran war began and pushing economists to revise their forecasts for a 2026 housing market recovery."
 ---
 

@@ -6,6 +6,11 @@ lastUpdated: 2026-03-20 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, index]
 image: https://images.unsplash.com/photo-1518546305927-5a555bb7020d?q=80&w=687&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Reporting dates the Houthis' first attack of this war to March 28, a missile fired at Israel; no March 20 Red Sea barrage was reported."
+fact_check:
+  - { name: "Prothom Alo (Reuters)", title: "Yemen's Houthis launch first missile attack on Israel during Mideast war", url: "https://en.prothomalo.com/international/middle-east/e9jhl1j759" }
+  - { name: "The Times of Israel", title: "Houthi missile attack on Israel stokes fears of renewed strikes on Red Sea shipping", url: "https://www.timesofisrael.com/houthi-missile-attack-on-israel-stokes-fears-of-renewed-strikes-on-red-sea-shipping/" }
 excerpt: "Houthi forces launched a coordinated missile and drone barrage against commercial shipping in the Red Sea on Friday, prompting a major U.S. Navy defensive response and renewed concern about maritime trade through one of the world's most important shipping arteries."
 ---
 

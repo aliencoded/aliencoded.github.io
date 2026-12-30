@@ -6,6 +6,11 @@ lastUpdated: 2026-05-18 07:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, economy, manufacturing]
 image: https://images.unsplash.com/photo-1626695436783-d942d5928174?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The May Empire State index was 19.6, a four-year high, released May 15."
+fact_check:
+  - { name: "Trading Economics", title: "NY Manufacturing Activity Rises the Most in Over 4 Years", url: "https://tradingeconomics.com/united-states/ny-empire-state-manufacturing-index/news/551198" }
+  - { name: "Dukascopy", title: "Empire State Manufacturing Survey: New York Factory Growth Reaches Fastest Pace Since 2022", url: "https://www.dukascopy.com/swiss/it/marketwatch/market-news/Fundamental-Analysis/155253/" }
 excerpt: "The Federal Reserve Bank of New York's Empire State Manufacturing Survey printed at minus three-point-four for May Monday morning, below consensus and reflecting lingering post-war uncertainty."
 ---
 

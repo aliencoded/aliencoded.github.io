@@ -6,6 +6,7 @@ lastUpdated: 2026-05-26 16:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, cybersecurity, cryptography]
 image: https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Standards bodies and large infrastructure operators are beginning the multi-year migration to post-quantum cryptographic algorithms, well ahead of any practical quantum threat."
 ---
 

@@ -6,6 +6,11 @@ lastUpdated: 2026-03-09 07:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, finance, index]
 image: https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1200&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "On March 9 world shares tumbled: Japan's Nikkei fell more than 5% and oil spiked to nearly $120 a barrel."
+fact_check:
+  - { name: "NPR", title: "World shares tumble as Iran war pushes oil prices", url: "https://www.npr.org/2026/03/09/nx-s1-5742307/world-shares-tumble-iran-war" }
+  - { name: "Gulf News", title: "Asian markets tumble as Nikkei plunges over 6% amid oil price surge", url: "https://gulfnews.com/business/markets/asian-markets-tumble-as-nikkei-plunges-over-6-amid-oil-price-surge-1.500467955" }
 excerpt: "Global markets reopened with sharper risk pricing as traders absorbed a weekend of continued strikes and humanitarian developments."
 ---
 

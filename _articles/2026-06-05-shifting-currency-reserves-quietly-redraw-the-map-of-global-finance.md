@@ -6,6 +6,7 @@ lastUpdated: 2026-06-05 14:35:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, finance, international-relations]
 image: https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Central banks are gradually adjusting the composition of their reserves, a quiet diversification whose cumulative effect is reshaping the contours of global finance."
 ---
 

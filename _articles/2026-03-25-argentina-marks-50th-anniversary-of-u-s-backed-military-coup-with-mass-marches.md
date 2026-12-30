@@ -6,6 +6,11 @@ lastUpdated: 2026-03-25 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index]
 image: https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "The marches were on Tuesday, March 24."
+fact_check:
+  - { name: "WTOP (AP)", title: "Thousands march in Argentina to mark 50 years since bloody coup", url: "https://wtop.com/world/2026/03/thousands-march-in-argentina-to-mark-50-years-since-bloody-coup/" }
+  - { name: "MercoPress", title: "Thousands march in Buenos Aires on 50th anniversary of military coup under Never Again banner", url: "https://en.mercopress.com/2026/03/24/thousands-march-in-buenos-aires-on-50th-anniversary-of-military-coup-under-never-again-banner" }
 excerpt: "Tens of thousands of Argentines marched in Buenos Aires and cities across the country on Wednesday to mark the 50th anniversary of the 1976 military coup, renewing demands for accountability for the estimated 30,000 people who were disappeared under the dictatorship."
 ---
 

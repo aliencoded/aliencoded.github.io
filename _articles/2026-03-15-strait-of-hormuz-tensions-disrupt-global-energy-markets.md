@@ -6,6 +6,11 @@ lastUpdated: 2026-03-15 08:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, energy, markets, index]
 image: https://images.unsplash.com/photo-1548337138-e87d889cc369?q=80&w=687&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "Iran was effectively blocking the strait during a war with the US and Israel."
+fact_check:
+  - { name: "Al Jazeera", title: "Muted response as Trump urges nations to escort ships through Hormuz Strait", url: "https://www.aljazeera.com/news/2026/3/15/muted-response-as-trump-urges-nations-to-escort-ships-through-hormuz-strait" }
+  - { name: "NPR", title: "IEA members to tap into oil reserves", url: "https://www.npr.org/2026/03/11/nx-s1-5743816/iran-war-oil-reserves-iea" }
 excerpt: "Escalating tensions near the Strait of Hormuz are disrupting global oil shipments and raising concerns about energy supply stability."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-03-19 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, markets, energy, renewables, index]
 image: https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1200&auto=format&fit=crop
+unverified: analysis
 excerpt: "Investors turn to renewable energy companies as higher oil prices boost interest in alternatives."
 ---
 

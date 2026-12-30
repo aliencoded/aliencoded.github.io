@@ -6,6 +6,7 @@ lastUpdated: 2026-06-15 11:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, quantum, infrastructure, cybersecurity]
 image: https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "After years of conferences and research milestones, quantum systems are showing up in budget lines and procurement contracts for purposes more specific than headline narratives ever were."
 ---
 

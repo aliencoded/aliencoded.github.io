@@ -6,6 +6,11 @@ lastUpdated: 2026-03-03 14:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, index, international-relations, security]
 image: https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1170&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "Early crossings into Turkey were in the hundreds to low thousands, and reporting a few days later said few people were leaving for good."
+fact_check:
+  - { name: "Al-Monitor (Reuters)", title: "Hundreds of Iranians cross border into Turkey, witness says", url: "https://www.al-monitor.com/index%2ephp/originals/2026/03/hundreds-iranians-cross-border-turkey-witness-says" }
+  - { name: "AOL (AP)", title: "Iran's border with Turkey offers a way out, but few are leaving for good", url: "https://www.aol.com/articles/irans-border-turkey-offers-way-102344300.html" }
 excerpt: "Movement of displaced civilians across Iran's land borders began to register at frontier crossings as the conflict's humanitarian impact came into sharper focus."
 ---
 

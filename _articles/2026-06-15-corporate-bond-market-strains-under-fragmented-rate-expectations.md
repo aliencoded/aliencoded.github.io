@@ -6,6 +6,7 @@ lastUpdated: 2026-06-15 13:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, finance, economy]
 image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Investors are now pricing different rate paths into different parts of the corporate bond curve, and the resulting dispersion is changing how companies refinance and how funds construct portfolios."
 ---
 

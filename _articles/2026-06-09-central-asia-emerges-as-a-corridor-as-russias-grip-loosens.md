@@ -6,6 +6,7 @@ lastUpdated: 2026-06-09 12:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, international-relations, asia, trade]
 image: https://images.unsplash.com/photo-1535320903710-d993d3d77d29?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "The republics of Central Asia are quietly diversifying their external partnerships, leveraging their geography to extract more value from a region whose patrons have multiplied."
 ---
 

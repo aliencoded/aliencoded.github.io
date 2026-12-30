@@ -6,6 +6,11 @@ lastUpdated: 2026-05-14 14:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, europe, migration, international-relations]
 image: https://images.unsplash.com/photo-1670641290867-d97debf0e5af?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Official figures show 2,895 people arrived in Italy in May 2026, 62% fewer than in May 2025."
+fact_check:
+  - { name: "borderline-europe", title: "May 2026 CMI EN", url: "https://www.borderline-europe.de/sites/default/files/projekte_files/May_2026_CMI_EN.pdf" }
+  - { name: "Kapitalis", title: "Migration | 1 239 morts ou disparus en Méditerranée (5 mois de 2026)", url: "https://kapitalis.com/tunisie/2026/06/05/migration-1-239-morts-ou-disparus-en-mediterranee-5-mois-de-2026/" }
 excerpt: "More than 3,200 migrants have arrived at the Italian island of Lampedusa over the past 48 hours, overwhelming the local reception center and prompting the cabinet of Prime Minister Giorgia Meloni to convene Thursday evening on emergency operational measures."
 ---
 

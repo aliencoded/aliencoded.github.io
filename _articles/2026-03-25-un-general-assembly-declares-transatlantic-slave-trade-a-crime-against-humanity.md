@@ -6,6 +6,11 @@ lastUpdated: 2026-03-25 15:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index]
 image: https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "The vote was 123 in favor, 3 against (including the United States) and 52 abstentions."
+fact_check:
+  - { name: "Al Jazeera", title: "UN passes resolution naming slave trade 'gravest crime against humanity'", url: "https://www.aljazeera.com/news/2026/3/25/un-passes-resolution-naming-slave-trade-gravest-crime-against-humanity" }
+  - { name: "UN News Ghana", title: "Ghana Leads Historic UN Vote Declaring Slave Trade the Gravest Crime Against Humanity", url: "https://ghana.un.org/en/node/312495" }
 excerpt: "The United Nations General Assembly adopted a resolution on Wednesday formally declaring the transatlantic slave trade a crime against humanity and calling for the opening of formal reparations discussions, with broad support from African and Caribbean nations."
 ---
 

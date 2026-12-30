@@ -6,6 +6,7 @@ lastUpdated: 2026-06-06 12:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, international-relations, education]
 image: https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Universities have become a contested arena of international influence, with the flow of students, scholars, and research shaping perceptions and alignments far beyond classrooms."
 ---
 

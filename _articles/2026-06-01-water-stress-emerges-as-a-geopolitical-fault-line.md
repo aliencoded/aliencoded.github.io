@@ -6,6 +6,7 @@ lastUpdated: 2026-06-01 08:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, international-relations, energy]
 image: https://images.unsplash.com/photo-1718613959712-67dfdcaac833?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "As demand outpaces supply across stressed river basins, control over freshwater is becoming a source of leverage and a potential trigger for conflict."
 ---
 

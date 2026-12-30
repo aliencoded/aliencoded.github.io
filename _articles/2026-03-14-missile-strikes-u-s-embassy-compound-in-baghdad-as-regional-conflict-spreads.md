@@ -6,6 +6,10 @@ lastUpdated: 2026-03-14 13:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, index]
 image: https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "Al Jazeera", title: "US Embassy in Baghdad, Iraq attacked with missile that hits helipad", url: "https://www.aljazeera.com/news/2026/3/14/us-embassy-in-baghdad-iraq-targeted-with-missile-hits-helipad" }
+  - { name: "AOL", title: "US embassy in Iraq hit by missile; no injuries reported", url: "https://www.aol.com/articles/us-embassy-iraq-hit-missile-194838566.html" }
 excerpt: "A missile struck the U.S. Embassy compound in Baghdad's Green Zone, raising alarm about the spreading regional spillover of the Iran conflict into Iraqi territory."
 ---
 

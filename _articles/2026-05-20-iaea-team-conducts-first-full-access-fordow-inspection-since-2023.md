@@ -6,6 +6,12 @@ lastUpdated: 2026-05-20 07:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, geopolitics, index, middle-east, iran, international-relations]
 image: https://images.unsplash.com/photo-1580128660010-fd027e1e587a?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The IAEA reported in June 2026 that it still had no access to Iran's enrichment facilities; its only inspection since February was at the Bushehr power plant, on June 1-3."
+fact_check:
+  - { name: "The Korea Times", title: "IAEA finds little change in Iran nuclear program after war", url: "https://www.koreatimes.co.kr/world/20260605/iaea-finds-little-change-in-iran-nuclear-program-after-war" }
+  - { name: "Arab News", title: "UN nuclear watchdog raises ‘proliferation’ fears over Iran sites", url: "https://www.arabnews.com/node/2646012/middle-east" }
+  - { name: "The New Arab", title: "First IAEA report on Iran's nuclear programme since February shows little change despite war", url: "https://www.newarab.com/news/iaea-little-change-report-iran-nuclear-sites-despite-war" }
 excerpt: "An IAEA technical team conducted a full-access inspection of the Fordow underground enrichment facility Wednesday, the first such visit in more than two years and a centerpiece of the post-war framework."
 ---
 

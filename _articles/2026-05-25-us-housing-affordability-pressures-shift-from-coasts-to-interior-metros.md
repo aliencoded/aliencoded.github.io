@@ -6,6 +6,7 @@ lastUpdated: 2026-05-25 09:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, housing, economy]
 image: https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Mid-sized interior cities are absorbing affordability pressures once concentrated on the coasts, reshaping the political and economic geography of the housing crisis."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-29 11:50:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, finance]
 image: https://plus.unsplash.com/premium_photo-1694475304554-41b19fbe09c0?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "As losses from extreme weather mount, insurers are raising prices or withdrawing from high-risk areas, exposing the limits of how risk can be priced."
 ---
 

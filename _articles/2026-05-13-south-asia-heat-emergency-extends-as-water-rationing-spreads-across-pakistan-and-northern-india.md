@@ -6,6 +6,7 @@ lastUpdated: 2026-05-13 07:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, asia, climate, energy]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "Provincial governments across the Indo-Gangetic plain extended emergency heat declarations into a second week as municipal water boards imposed rationing on more than 180 million residents and grid operators warned of rolling blackouts through the weekend."
 ---
 

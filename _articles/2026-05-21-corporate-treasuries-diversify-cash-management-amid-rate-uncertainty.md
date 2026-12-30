@@ -6,6 +6,7 @@ lastUpdated: 2026-05-21 09:55:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets]
 image: https://images.unsplash.com/photo-1535320903710-d993d3d77d29?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "Corporate treasurers are spreading short-duration cash across a wider mix of instruments and counterparties as the rate path remains ambiguous."
 ---
 

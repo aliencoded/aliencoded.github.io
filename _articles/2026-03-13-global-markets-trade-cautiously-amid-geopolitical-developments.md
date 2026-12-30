@@ -6,6 +6,11 @@ lastUpdated: 2026-03-13 09:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, markets, geopolitics, economy, index]
 image: https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "Reporting that day had Asian and early European shares lower and gold down, with oil near $100."
+fact_check:
+  - { name: "Kitco (Reuters)", title: "Stocks fall as Iran war keeps oil at $100, upends rate outlook", url: "https://www.kitco.com/news/off-the-wire/2026-03-13/stocks-fall-iran-war-keeps-oil-100-upends-rate-outlook" }
+  - { name: "The Financial Express", title: "Global stocks mixed, dollar up as Iran conflict weighs", url: "https://today.thefinancialexpress.com.bd/print/global-stocks-mixed-dollar-up-as-iran-conflict-weighs-1773419975" }
 excerpt: "Global financial markets traded cautiously as investors monitored geopolitical developments and energy prices."
 ---
 

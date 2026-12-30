@@ -6,6 +6,11 @@ lastUpdated: 2026-03-27 11:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, index]
 image: https://images.unsplash.com/photo-1624027492684-327af1fb7559?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "Araghchi's warning was reported as a post on X."
+fact_check:
+  - { name: "Al Jazeera", title: "Israel launches strikes on nuclear sites as Iran warns of retaliation", url: "https://www.aljazeera.com/news/2026/3/27/israel-launches-strikes-on-iran-nuclear-sites-as-war-enters-fifth-week" }
+  - { name: "The Tribune", title: "'Iran will exact heavy price for Israeli crimes': Araghchi slams Israeli strikes on nuclear sites, steel plants", url: "https://www.tribuneindia.com/news/usa-news/iran-will-exact-heavy-price-for-israeli-crimes-araghchi-slams-israeli-strikes-on-nuclear-sites-steel-plants/" }
 excerpt: "Iran's Foreign Minister Abbas Araghchi issued a formal threat on Thursday that Tehran would exact a 'heavy price' for Israeli strikes on two of the country's largest steel factories and attacks on nuclear facilities, as international inspectors were denied access to affected sites."
 ---
 

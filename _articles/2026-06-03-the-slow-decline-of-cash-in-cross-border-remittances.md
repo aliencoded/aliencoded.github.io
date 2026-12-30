@@ -6,6 +6,7 @@ lastUpdated: 2026-06-03 08:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, finance, payments]
 image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "Digital channels are gradually displacing the cash-based corridors that have long carried earnings from migrant workers back to families abroad."
 ---
 

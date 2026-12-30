@@ -6,6 +6,7 @@ lastUpdated: 2026-05-27 09:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, latin-america, finance, markets]
 image: https://images.unsplash.com/photo-1556740749-887f6717d7e4?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "Monetary authorities across the region are quietly aligning intervention frameworks and information sharing as capital flows whipsaw smaller currencies against the dollar."
 ---
 

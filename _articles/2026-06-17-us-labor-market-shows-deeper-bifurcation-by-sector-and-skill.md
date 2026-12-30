@@ -6,6 +6,7 @@ lastUpdated: 2026-06-17 08:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, economy, labor, markets]
 image: https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Headline labor statistics conceal a widening gap between segments of the workforce facing different demand pressures, with implications for wage trends and policy."
 ---
 

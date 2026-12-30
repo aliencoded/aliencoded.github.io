@@ -6,6 +6,10 @@ lastUpdated: 2026-03-05 17:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, index]
 image: https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "Business Standard", title: "'Will not negotiate with US': Iran's security chief as conflict escalates", url: "https://www.business-standard.com/world-news/israel-iran-conflict-us-donald-trump-peace-negotiations-126030200369_1.html" }
+  - { name: "Saudi Gazette", title: "Iran is ready for a long war with the US, says top official", url: "https://saudigazette.com.sa/article/659635/world/iran-is-ready-for-a-long-war-with-the-us-says-top-official" }
 excerpt: "Iranian officials have signaled they are prepared for an extended confrontation, framing the conflict as a long-term test of regional posture."
 ---
 

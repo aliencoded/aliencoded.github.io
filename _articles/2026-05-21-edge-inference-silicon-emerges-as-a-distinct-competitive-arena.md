@@ -6,6 +6,7 @@ lastUpdated: 2026-05-21 10:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, semiconductors]
 image: https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1770&auto=format&fit=crop
+unverified: analysis
 excerpt: "Chip design effort is increasingly splitting between training-class accelerators and a distinct class of edge-inference silicon shaped by power and cost constraints."
 ---
 

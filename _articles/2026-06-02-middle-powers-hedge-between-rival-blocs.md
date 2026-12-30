@@ -6,6 +6,7 @@ lastUpdated: 2026-06-02 14:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, international-relations]
 image: https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "As rivalry sharpens between major powers, a range of middle powers is declining to choose sides, pursuing strategies of hedging to preserve their options."
 ---
 

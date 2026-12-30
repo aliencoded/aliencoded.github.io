@@ -6,6 +6,11 @@ lastUpdated: 2026-03-28 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, africa, global, index]
 image: https://images.unsplash.com/photo-1718613959712-67dfdcaac833?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "The assembly adopted the charter on Friday, March 27."
+fact_check:
+  - { name: "AllAfrica", title: "Burkina Faso: Charte de la Révolution - L'Assemblée législative de transition devient Assemblée législative du peuple", url: "https://fr.allafrica.com/stories/202603300509.html" }
+  - { name: "KOACI", title: "Burkina Faso: Adoption de la Charte de la Révolution, suppression du terme Transition", url: "https://www.koaci.com/article/2026/03/28/burkina-faso/politique/burkina-faso-adoption-de-la-charte-de-la-revolution-suppression-du-terme-transition_195403.html" }
 excerpt: "Burkina Faso's ruling military junta passed legislation on Saturday formally adopting a Revolution Charter, consolidating the junta's governing authority and deepening concerns among international observers about democratic backsliding in one of the Sahel region's most troubled nations."
 ---
 

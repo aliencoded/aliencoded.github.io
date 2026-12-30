@@ -6,6 +6,7 @@ lastUpdated: 2026-06-03 07:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, trade, insurance]
 image: https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?q=80&w=1200&auto=format&fit=crop
+unverified: analysis
 excerpt: "Marine insurers are repricing routes long treated as routine, passing the cost of geopolitical risk through to cargo owners and ultimately to consumers."
 ---
 

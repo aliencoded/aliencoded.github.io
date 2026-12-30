@@ -6,6 +6,7 @@ lastUpdated: 2026-03-09 10:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, cybersecurity, infrastructure, index]
 image: https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=687&auto=format&fit=crop
+unverified: not_found
 excerpt: "National cybersecurity agencies in several countries issued elevated threat warnings as digital activity tied to the conflict accelerated."
 ---
 

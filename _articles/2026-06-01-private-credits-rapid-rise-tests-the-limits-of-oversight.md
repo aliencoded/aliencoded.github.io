@@ -6,6 +6,7 @@ lastUpdated: 2026-06-01 11:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets]
 image: https://images.unsplash.com/photo-1767868278136-e00fc978e2ae?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Lending that bypasses traditional banks has grown into a major force in corporate finance, raising questions about transparency and systemic risk."
 ---
 

@@ -6,6 +6,10 @@ lastUpdated: 2026-03-14 11:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, sports, europe, global, index]
 image: https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "Sky Sports", title: "France 48-46 England: Thomas Ramos' last-gasp penalty snatches Six Nations title win after 13-try thriller", url: "https://www.skysports.com/rugby-union/france-vs-england/110518" }
+  - { name: "AOL", title: "France wins back-to-back Six Nations titles after beating England 48-46 on last-second penalty", url: "https://www.aol.com/articles/france-wins-back-back-six-222130039.html" }
 excerpt: "France defeated England 48-46 in a dramatic Six Nations rugby final on Saturday, claiming the championship title in one of the most exciting finishes the tournament has seen in recent years."
 ---
 

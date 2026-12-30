@@ -6,6 +6,12 @@ lastUpdated: 2026-03-17 08:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, index]
 image: https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?q=80&w=1770&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Qatar said on March 24 it was not directly mediating, and mid-March reporting said Washington had rebuffed allies' efforts to start talks."
+fact_check:
+  - { name: "Daily Sabah", title: "Qatar denies mediating US-Iran talks after Trump claim", url: "https://www.dailysabah.com/world/mid-east/qatar-denies-mediating-us-iran-talks-after-trump-claim/amp" }
+  - { name: "Al-Monitor", title: "Trump rejects efforts to launch Iran ceasefire talks, sources say", url: "https://www.al-monitor.com/index%2ephp/originals/2026/03/trump-rejects-efforts-launch-iran-ceasefire-talks-sources-say" }
+  - { name: "Euronews", title: "Qatar says it is not mediating as it remains in the eye of the storm", url: "https://www.euronews.com/2026/03/24/qatar-says-it-is-not-mediating-as-it-remains-in-the-eye-of-the-storm" }
 excerpt: "Qatari and Omani envoys are intensifying shuttle diplomacy between Tehran, Washington, and key Gulf capitals, though officials caution that no breakthrough on a ceasefire framework is imminent."
 ---
 

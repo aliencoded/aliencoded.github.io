@@ -6,6 +6,7 @@ lastUpdated: 2026-06-08 10:05:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, infrastructure, economy]
 image: https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1770&auto=format&fit=crop
+unverified: analysis
 excerpt: "A national stock of bridges built largely during a few postwar decades is reaching the end of its design life, presenting a slow-moving repair bill that planners can no longer defer."
 ---
 

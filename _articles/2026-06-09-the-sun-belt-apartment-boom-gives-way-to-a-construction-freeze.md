@@ -6,6 +6,7 @@ lastUpdated: 2026-06-09 11:50:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, real-estate, housing, markets]
 image: https://images.unsplash.com/photo-1448630360428-65456885c650?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "After years of furious multifamily construction across the Sun Belt, new starts have collapsed, setting up a swing from oversupply toward shortage that will play out unevenly."
 ---
 

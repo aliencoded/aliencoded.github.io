@@ -6,6 +6,11 @@ lastUpdated: 2026-05-13 09:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, oil, markets, energy]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The IEA's May 13 report forecast 2026 oil demand shrinking by 420,000 barrels a day, with a 2.45 million barrel a day annual fall in the second quarter."
+fact_check:
+  - { name: "IEA", title: "Oil Market Report - May 2026", url: "https://www.iea.org/reports/oil-market-report-may-2026" }
+  - { name: "Oil & Gas Journal", title: "IEA: Mounting supply disruptions rapidly depleting inventories", url: "https://www.ogj.com/general-interest/economics-markets/news/55377771/iea-mounting-supply-losses-are-rapidly-depleting-inventories" }
 excerpt: "The International Energy Agency cut its second-quarter global oil demand forecast by 460,000 barrels a day in Wednesday's monthly report, the largest single-month downward revision since the 2024 Chinese property slowdown."
 ---
 

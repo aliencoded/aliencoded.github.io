@@ -6,6 +6,7 @@ lastUpdated: 2026-05-20 17:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, google, regulation]
 image: https://images.unsplash.com/photo-1680992044138-ce4864c2b962?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "Google filed the third pre-deployment notice under the May 8 voluntary disclosure framework Wednesday afternoon, covering an updated version of its Gemini frontier model."
 ---
 

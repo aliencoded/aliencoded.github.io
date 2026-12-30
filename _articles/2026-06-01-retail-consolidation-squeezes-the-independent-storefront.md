@@ -6,6 +6,7 @@ lastUpdated: 2026-06-01 12:55:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, trade]
 image: https://images.unsplash.com/photo-1764505878643-35ae6dcc33c2?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Scale advantages in purchasing, logistics, and data are concentrating retail in fewer hands, reshaping the economics facing independent merchants."
 ---
 

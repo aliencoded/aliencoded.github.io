@@ -6,6 +6,11 @@ lastUpdated: 2026-03-14 15:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, politics, economy, index]
 image: https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "Reported national TSA callout rates were about 6% on average and about 10% at the mid-March peak, with far higher rates at some airports."
+fact_check:
+  - { name: "CBS News", title: "TSA absences double during shutdown, 300 officers quit, as some airports see longer security lines", url: "https://www.cbsnews.com/news/tsa-absences-double-shutdown-300-quit-airport-security-lines" }
+  - { name: "AOL", title: "TSA absence rate jumps to 10% amid government shutdown", url: "https://www.aol.com/articles/tsa-absence-rate-jumps-10-154050227.html" }
 excerpt: "The U.S. Department of Homeland Security remained unfunded for a fourth consecutive week, with TSA callout rates at some airports exceeding 40% and causing significant flight delays across the country."
 ---
 

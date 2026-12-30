@@ -6,6 +6,11 @@ lastUpdated: 2026-03-08 12:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, economy, logistics, index]
 image: https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1770&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Gulf shipping was not moving normally: tanker traffic through the Strait of Hormuz had been severely disrupted since early March."
+fact_check:
+  - { name: "Al Jazeera", title: "Maritime insurers cancel war risk cover in Gulf: Will it hike energy costs?", url: "https://www.aljazeera.com/economy/2026/3/3/maritime-insurers-cancel-war-risk-cover-in-gulf-will-it-spike-energy-cost" }
+  - { name: "Insurance Journal", title: "Iran Conflict Disrupts Global Shipping as Tankers Are Stranded, Damaged", url: "https://amp.insurancejournal.com/news/international/2026/03/03/860210.htm" }
 excerpt: "Shipping companies and insurers are reassessing risk exposure as security concerns in key maritime corridors intensify."
 ---
 

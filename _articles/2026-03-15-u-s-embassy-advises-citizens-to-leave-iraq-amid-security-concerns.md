@@ -6,6 +6,11 @@ lastUpdated: 2026-03-15 13:05:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, security, middle-east, index]
 image: https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=687&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "The embassy urged Americans to leave Iraq immediately, citing the threat from Iran-aligned militias."
+fact_check:
+  - { name: "Al Jazeera", title: "US Embassy in Baghdad, Iraq attacked with missile that hits helipad", url: "https://www.aljazeera.com/news/2026/3/14/us-embassy-in-baghdad-iraq-targeted-with-missile-hits-helipad" }
+  - { name: "The Times of Israel", title: "US urges citizens to leave Iraq after attack on embassy in Baghdad", url: "https://www.timesofisrael.com/us-urges-citizens-to-leave-iraq-after-attack-on-embassy-in-baghdad" }
 excerpt: "U.S. officials have issued a security advisory encouraging American citizens in Iraq to depart the country amid regional tensions."
 ---
 

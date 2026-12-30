@@ -6,6 +6,7 @@ lastUpdated: 2026-05-16 18:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, cybersecurity, agentic-ai]
 image: https://images.unsplash.com/photo-1660592868727-858d28c3ba52?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "Cybersecurity researchers behind Wednesday's six-vendor agentic-AI supply-chain probing disclosure published a follow-on policy paper Saturday urging faster disclosure norms across the broader AI vendor ecosystem."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-21 08:42:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, government, labor]
 image: https://images.unsplash.com/photo-1496823407868-80f47c7453b5?q=80&w=1513&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Sustained departures from career federal positions are reshaping how agencies maintain technical capacity, institutional memory, and routine service delivery."
 ---
 

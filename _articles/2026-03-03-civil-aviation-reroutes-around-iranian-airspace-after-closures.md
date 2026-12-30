@@ -6,6 +6,10 @@ lastUpdated: 2026-03-03 11:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, aviation, index, middle-east, trade]
 image: https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "Al-Monitor (Reuters)", title: "US-Iran conflict disrupts thousands of flights as travel chaos deepens", url: "https://www.al-monitor.com/originals/2026/03/us-iran-conflict-disrupts-thousands-flights-travel-chaos-deepens" }
+  - { name: "Saudi Gazette", title: "Gulf airspace closures cancel thousands of flights as Israel-US-Iran conflict widens", url: "https://saudigazette.com.sa/article/659407/world/gulf-airspace-closures-cancel-thousands-of-flights-amid-israel-us-iran-conflict" }
 excerpt: "Civil aviation traffic across Iranian and adjacent airspace shifted onto narrow alternate corridors as carriers absorbed the operational cost of avoiding the conflict zone."
 ---
 

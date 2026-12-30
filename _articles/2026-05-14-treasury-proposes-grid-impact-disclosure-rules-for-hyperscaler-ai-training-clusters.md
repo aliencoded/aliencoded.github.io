@@ -6,6 +6,7 @@ lastUpdated: 2026-05-14 10:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, regulation, energy]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "The Treasury Department on Thursday proposed federal rulemaking that would require hyperscaler operators of AI training clusters above defined size thresholds to file grid-impact disclosures and quarterly reporting through an interagency channel anchored at the Federal Energy Regulatory Commission."
 ---
 

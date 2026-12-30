@@ -6,6 +6,7 @@ lastUpdated: 2026-06-04 16:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai]
 image: https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Pushing computation closer to where data is generated is redistributing the geography of the internet, with implications for performance, regulation, and the underlying economics of the cloud."
 ---
 

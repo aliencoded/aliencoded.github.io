@@ -6,6 +6,7 @@ lastUpdated: 2026-05-18 12:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, anthropic, enterprise]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "Salesforce announced Monday that it has completed enterprise integration of Anthropic's Claude Helios model across its principal customer-facing platforms."
 ---
 

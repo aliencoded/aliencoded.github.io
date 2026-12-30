@@ -6,6 +6,11 @@ lastUpdated: 2026-05-17 07:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, congress, media]
 image: https://images.unsplash.com/photo-1660592868727-858d28c3ba52?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The White House did not send Congress its Iran war supplemental request, $87.6 billion, until late June 2026."
+fact_check:
+  - { name: "Defense News", title: "White House asks Congress for $87.6 billion, mostly for Iran war", url: "https://www.defensenews.com/congress/2026/06/24/white-house-asks-congress-for-876-billion-mostly-for-iran-war/" }
+  - { name: "Axios", title: "Trump asks Congress for $87.6B, mostly for Iran war", url: "https://www.axios.com/2026/06/25/trump-white-house-congress-request-iran-war-us-farmers-ebola" }
 excerpt: "The Sunday-show ecosystem turned to war powers, AI infrastructure regulation, and the early shape of the 2026 midterm cycle on Sunday morning, with senior figures from both parties making the rounds."
 ---
 

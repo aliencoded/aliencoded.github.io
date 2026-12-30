@@ -6,6 +6,7 @@ lastUpdated: 2026-05-31 10:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, economy]
 image: https://images.unsplash.com/photo-1583212292454-1fe6229603b7?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "The high cost and limited availability of childcare is keeping parents, especially mothers, out of work, with consequences for families and the economy."
 ---
 

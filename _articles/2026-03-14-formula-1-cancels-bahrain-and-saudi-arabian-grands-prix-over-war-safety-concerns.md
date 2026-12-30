@@ -6,6 +6,11 @@ lastUpdated: 2026-03-14 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, sports, geopolitics, global, index]
 image: https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "The cancelled races were scheduled for April 12 (Bahrain) and April 19 (Saudi Arabia)."
+fact_check:
+  - { name: "The Race", title: "F1's Bahrain and Saudi Arabian GPs cancelled", url: "https://www.the-race.com/formula-1/f1-bahrain-saudi-arabia-races-cancelled-no-replacement" }
+  - { name: "South China Morning Post", title: "Formula 1 cancels races in Bahrain, Saudi Arabia due to conflict in Middle East", url: "https://www.scmp.com/sport/formula-one-f1/article/3346638/formula-1-cancels-races-bahrain-saudi-arabia-due-conflict-middle-east" }
 excerpt: "The FIA canceled both the Bahrain and Saudi Arabian Formula 1 Grands Prix, scheduled for April, citing safety concerns stemming from the ongoing Iran war in one of the most significant disruptions to an F1 season calendar in decades."
 ---
 

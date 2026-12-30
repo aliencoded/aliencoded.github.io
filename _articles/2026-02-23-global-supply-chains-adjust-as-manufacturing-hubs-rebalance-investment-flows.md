@@ -6,6 +6,7 @@ lastUpdated: 2026-02-23 15:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, business]
 image: https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "Shifts in industrial policy and logistics strategy are reshaping the geography of production."
 ---
 
@@ -18,11 +19,6 @@ Global manufacturing networks are undergoing a period of strategic adjustment as
 Industry analysts identify multiple drivers behind the shift, including geopolitical uncertainty, transportation costs, and evolving industrial policy frameworks. Companies are increasingly prioritizing flexibility and redundancy in production planning.
 </p>
 
-
-{% include youtube.html id="4N-XD13u10c" title="Angry old president" %}
-<p class="video-caption">
-Official briefing on regional trade developments.
-</p>
 
 <p>
 Investment flows are expanding into regions previously considered secondary manufacturing locations. Governments in emerging industrial markets have introduced incentive packages designed to attract high-value production sectors, including advanced electronics, renewable energy components, and specialized machinery.

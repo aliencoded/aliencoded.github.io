@@ -6,6 +6,11 @@ lastUpdated: 2026-05-13 13:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, africa, trade, international-relations]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The joint Sahel alliance passport was introduced in January 2025, not May 2026."
+fact_check:
+  - { name: "ModernGhana", title: "From ECOWAS to AES: Niger completes its passport", url: "https://www.modernghana.com/news/1526691/from-ecowas-to-aes-niger-completes-its-passport.html" }
+  - { name: "OkayAfrica", title: "Mali, Niger and Burkina Faso to Launch New Confederation Passport Despite ECOWAS’ Push for Reintegration", url: "https://www.okayafrica.com/ecowas-niger-burkina-faso-mali/" }
 excerpt: "The three junta-led states of the Alliance of Sahel States activated a shared passport and customs regime on Wednesday, even as the Economic Community of West African States circulated a draft common external tariff designed to apply pressure without forcing a final rupture."
 ---
 

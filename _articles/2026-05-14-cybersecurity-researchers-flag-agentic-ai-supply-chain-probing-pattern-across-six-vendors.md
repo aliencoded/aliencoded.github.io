@@ -6,6 +6,7 @@ lastUpdated: 2026-05-14 15:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, cybersecurity]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "A coordinated brief published Thursday by six cybersecurity vendors describes a distinct pattern of agentic AI-driven probing of enterprise supply-chain dependencies that researchers say has emerged over the past forty-five days and now constitutes a defined operational signature."
 ---
 

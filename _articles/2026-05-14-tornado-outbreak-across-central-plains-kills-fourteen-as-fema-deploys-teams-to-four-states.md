@@ -6,6 +6,11 @@ lastUpdated: 2026-05-14 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, weather, disaster]
 image: https://images.unsplash.com/photo-1530521954074-e64f6810b32d?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Storm Prediction Center data cited by Fox Weather show no U.S. tornado deaths in May 2026."
+fact_check:
+  - { name: "Fox Weather", title: "Spring severe weather season sees fewest number of tornado deaths in 5 years", url: "https://www.foxweather.com/weather-news/tornado-deaths-significantly-lower-so-far-2026-than-previous-few-years" }
+  - { name: "WeatherNation", title: "May 2026 Tornado Recap: Below Average, But Not Without Impact", url: "https://www.weathernationtv.com/news/may-2026-tornado-recap-below-average-but-not-without-impact" }
 excerpt: "A two-day tornado outbreak across the central Plains has killed at least 14 people and damaged more than 1,800 structures, with the Federal Emergency Management Agency deploying response teams to Oklahoma, Kansas, Texas and Missouri on Thursday morning."
 ---
 

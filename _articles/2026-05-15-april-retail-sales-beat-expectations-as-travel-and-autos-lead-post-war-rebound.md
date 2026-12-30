@@ -6,6 +6,10 @@ lastUpdated: 2026-05-15 08:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, economy, retail]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "April retail sales, reported May 14, rose 0.5% after a 1.6% gain in March, lifted partly by higher gasoline prices."
+fact_check:
+  - { name: "Yahoo Finance", title: "Retail sales growth slowed in April from March as higher gas cost leaves less room for nonessentials", url: "https://finance.yahoo.com/economy/articles/retail-sales-0-5-april-124330975.html" }
 excerpt: "April retail sales rose six-tenths of a percent month over month, the Commerce Department reported Friday morning, with travel-adjacent categories and motor-vehicle sales leading a broader-than-expected post-war rebound."
 ---
 

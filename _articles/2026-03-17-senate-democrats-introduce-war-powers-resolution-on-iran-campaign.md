@@ -6,6 +6,7 @@ lastUpdated: 2026-03-17 13:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, politics, war-powers, index]
 image: https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1200&auto=format&fit=crop
+unverified: not_found
 excerpt: "A group of Senate Democrats introduced a war powers resolution Tuesday that would require congressional authorization for continued U.S. military operations against Iran, opening a new political front over the unfolding conflict."
 ---
 

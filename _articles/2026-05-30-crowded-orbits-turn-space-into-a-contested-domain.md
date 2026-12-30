@@ -6,6 +6,7 @@ lastUpdated: 2026-05-30 14:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, international-relations]
 image: https://images.unsplash.com/photo-1607799279861-4dd421887fb3?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "A rapid proliferation of satellites is crowding key orbits, raising the risk of collisions and turning space into an arena of strategic competition."
 ---
 

@@ -6,6 +6,10 @@ lastUpdated: 2026-03-12 01:55:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, aviation, economy, energy, index]
 image: https://images.unsplash.com/photo-1767868278136-e00fc978e2ae?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+fact_check:
+  - { name: "AOL", title: "8 Airlines Have Raised Ticket Prices Due to War in Iran", url: "https://www.aol.com/8-airlines-raised-ticket-prices-191723180.html" }
+  - { name: "Interaksyon", title: "Price hikes, outlook cuts: What airlines are doing as fuel costs surge", url: "https://interaksyon.philstar.com/business/2026/03/19/310767/price-hikes-outlook-cuts-what-airlines-are-doing-as-fuel-costs-surge/" }
 excerpt: "Airlines worldwide are adjusting fares and surcharges as jet fuel prices spike amid escalating tensions in the Middle East."
 ---
 

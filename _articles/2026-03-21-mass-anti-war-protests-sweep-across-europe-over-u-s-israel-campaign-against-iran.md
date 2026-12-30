@@ -6,6 +6,11 @@ lastUpdated: 2026-03-21 14:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, geopolitics, index]
 image: https://images.unsplash.com/photo-1647735282714-224270f511aa?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "Protests did take place on March 21, but reports describe hundreds to thousands in London and about 4,000 in Madrid, far below the numbers given here."
+fact_check:
+  - { name: "The Star (Xinhua)", title: "Roundup: Europe sees wave of protests against U.S., Israeli strikes on Iran", url: "https://thestar.com.my/news/world/2026/03/23/roundup-europe-sees-wave-of-protests-against-us-israeli-strikes-on-iran" }
+  - { name: "ITV News", title: "Hundreds marched through London to protest against US and Israeli attacks on Iran", url: "https://www.itv.com/news/london/2026-03-22/hundreds-march-through-london-to-protest-against-us-and-israeli-attacks-on-iran" }
 excerpt: "Mass anti-war demonstrations swept across European cities on March 21, with hundreds of thousands of people marching in London, Berlin, and Prague to protest the U.S.-Israeli military campaign against Iran."
 ---
 

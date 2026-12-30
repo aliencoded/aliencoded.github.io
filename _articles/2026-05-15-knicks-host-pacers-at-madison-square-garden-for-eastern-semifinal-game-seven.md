@@ -6,6 +6,11 @@ lastUpdated: 2026-05-15 15:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, nba, sports, basketball, playoffs]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The Knicks swept the Philadelphia 76ers in the second round and then played Cleveland in the conference finals; there was no Knicks-Pacers series."
+fact_check:
+  - { name: "ABC7 New York", title: "Knicks sweep 76ers, return to Eastern Conference finals", url: "https://abc7ny.com/post/knicks-sweep-76ers-return-eastern-conference-finals/19077040/" }
+  - { name: "Al Jazeera", title: "Knicks rally from 22 points down to stun Cavs in overtime", url: "https://www.aljazeera.com/sports/2026/5/20/knicks-rally-from-22-points-down-to-stun-cavs-in-overtime" }
 excerpt: "New York hosts Indiana at Madison Square Garden on Friday night for a winner-take-all Game Seven that will send one of the two franchises to the Eastern Conference finals against Boston."
 ---
 

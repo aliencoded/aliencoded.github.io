@@ -6,6 +6,10 @@ lastUpdated: 2026-02-22 17:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, trade, law, economy]
 image: https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+fact_check:
+  - { name: "Al Jazeera", title: "Tariff refunds could take years amid US Supreme Court ruling, experts warn", url: "https://www.aljazeera.com/economy/2026/2/20/tariff-refunds-could-take-years-amid-us-supreme-court-ruling-experts-warn" }
+  - { name: "CBS News", title: "Will Americans get refunds after Trump's tariffs were overturned by the Supreme Court?", url: "https://www.cbsnews.com/news/tariff-refunds-trump-ruling" }
 excerpt: "The procedural questions left open by the Supreme Court's tariff ruling are emerging as the next contested terrain, with importers, the executive branch, and Congress staking out positions."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-06-15 08:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, economy, labor, industrial-policy]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "Federal incentives have pulled industrial capacity back onto American soil faster than the labor pipeline can fill the jobs the new factories require."
 ---
 

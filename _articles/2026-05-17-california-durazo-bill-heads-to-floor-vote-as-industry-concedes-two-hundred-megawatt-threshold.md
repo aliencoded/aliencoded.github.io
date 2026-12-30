@@ -6,6 +6,7 @@ lastUpdated: 2026-05-17 14:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, regulation, california, energy]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "California's Durazo data-center moratorium bill heads to the Senate floor this week with the data-center industry having quietly conceded the bill's 200-megawatt threshold provision."
 ---
 

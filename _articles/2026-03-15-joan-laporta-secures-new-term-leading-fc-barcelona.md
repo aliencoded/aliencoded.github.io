@@ -6,6 +6,10 @@ lastUpdated: 2026-03-15 14:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, sports, football, europe, index]
 image: https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=687&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "FC Barcelona", title: "Joan Laporta re-elected as FC Barcelona President", url: "https://www.fcbarcelona.com/en/news/4470025/joan-laporta-re-elected-as-fc-barcelona-president" }
+  - { name: "theScore", title: "Laporta re-elected as Barcelona president for next 5 years", url: "https://www.thescore.com/news/3500888/laporta-re-elected-as-barcelona-president-for-next-5-years" }
 excerpt: "Club members have voted to grant FC Barcelona president Joan Laporta another term leading the Spanish football giant."
 ---
 

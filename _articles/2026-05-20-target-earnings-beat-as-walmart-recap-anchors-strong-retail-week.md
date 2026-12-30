@@ -6,6 +6,11 @@ lastUpdated: 2026-05-20 08:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, retail, earnings]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Target did beat expectations on May 20, but comparable sales rose 5.6%, not 1.3%, and net sales were $25.4 billion, not $24.8 billion."
+fact_check:
+  - { name: "Target", title: "Target Corporation Reports First Quarter Earnings", url: "https://corporate.target.com/press/releases/2026/05/target-corporation-reports-first-quarter-earnings" }
+  - { name: "Fortune", title: "Target posts biggest jump in comparable sales in 4 years as turnaround takes shape", url: "https://fortune.com/2026/05/20/target-posts-biggest-jump-in-comparable-sales-in-4-years-as-turnaround-takes-shape/" }
 excerpt: "Target reported first-quarter results above consensus Wednesday morning, capping a strong opening to the large-retailer earnings cycle that Walmart had launched Tuesday with its own beat."
 ---
 

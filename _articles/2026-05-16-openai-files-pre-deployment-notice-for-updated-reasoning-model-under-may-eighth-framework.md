@@ -6,6 +6,7 @@ lastUpdated: 2026-05-16 14:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, openai, regulation]
 image: https://images.unsplash.com/photo-1680992044138-ce4864c2b962?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "OpenAI filed its first pre-deployment notice under the May Eighth voluntary disclosure framework Saturday, the second such filing under the framework and the first from a non-Anthropic signatory."
 ---
 

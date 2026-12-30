@@ -6,6 +6,7 @@ lastUpdated: 2026-06-02 16:35:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, cybersecurity]
 image: https://images.unsplash.com/photo-1518655048521-f130df041f66?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "The persistence of ransomware attacks is pushing organizations to shift from preventing intrusions to assuming them and building the capacity to recover."
 ---
 

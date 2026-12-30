@@ -6,6 +6,7 @@ lastUpdated: 2026-03-19 09:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, economy, energy, consumers, index]
 image: https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?q=80&w=1200&auto=format&fit=crop
+unverified: analysis
 excerpt: "Rising gasoline prices are beginning to impact household budgets across the United States."
 ---
 

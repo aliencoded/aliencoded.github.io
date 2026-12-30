@@ -6,6 +6,7 @@ lastUpdated: 2026-06-17 14:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, law, politics]
 image: https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The fight over which level of government decides what has moved to the center of American policymaking, with states and cities pulling in opposite directions on a widening list of issues."
 ---
 

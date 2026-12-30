@@ -6,6 +6,7 @@ lastUpdated: 2026-06-08 07:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, finance, markets]
 image: https://images.unsplash.com/photo-1556745757-8d76bdb6984b?q=80&w=1200&auto=format&fit=crop
+unverified: analysis
 excerpt: "Sharper swings in major exchange rates are forcing emerging market central banks to draw down reserves and rethink the cost of defending their currencies."
 ---
 

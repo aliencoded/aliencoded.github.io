@@ -6,6 +6,11 @@ lastUpdated: 2026-03-14 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, energy, markets, geopolitics, index]
 image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Brent had already settled above $100 on March 12 and 13; March 14 was a Saturday, when oil futures do not trade."
+fact_check:
+  - { name: "World Oil", title: "Brent crude settles above $100 for second straight session", url: "https://www.worldoil.com/news/2026/3/13/brent-crude-settles-above-100-for-second-straight-session" }
+  - { name: "Nation Thailand", title: "Oil closes above $100 for second straight day", url: "https://www.nationthailand.com/news/general/40063768" }
 excerpt: "Brent crude futures climbed above $100 per barrel as geopolitical tensions escalated following statements by Iran's new Supreme Leader Mojtaba Khamenei."
 ---
 

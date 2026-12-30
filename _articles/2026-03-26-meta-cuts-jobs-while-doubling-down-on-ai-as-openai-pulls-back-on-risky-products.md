@@ -6,6 +6,11 @@ lastUpdated: 2026-03-26 16:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, business, index]
 image: https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "Meta's cuts, several hundred jobs, were reported on March 25; OpenAI's announcement that it was shutting down Sora came that week."
+fact_check:
+  - { name: "The Next Web", title: "Meta cuts hundreds more jobs across Reality Labs, recruiting and sales as AI spending doubles", url: "https://thenextweb.com/news/meta-cuts-hundreds-more-jobs-across-reality-labs-recruiting-and-sales-as-ai-spending-doubles" }
+  - { name: "Engadget", title: "Meta lays off hundreds of workers, including more from Reality Labs", url: "https://engadget.com/big-tech/meta-lays-off-hundreds-of-workers-including-more-from-reality-labs-171536879.html" }
 excerpt: "Meta announced a new round of job cuts on Thursday even as the company accelerated its investment in artificial intelligence infrastructure, while OpenAI separately signaled it was pulling back from several high-risk product bets, illustrating the diverging strategies taking shape as the AI industry faces mounting cost pressures."
 ---
 

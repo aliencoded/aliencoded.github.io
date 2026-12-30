@@ -6,6 +6,7 @@ lastUpdated: 2026-02-21 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, energy, europe, markets]
 image: https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Grid operators and utilities across Europe are accelerating battery and pumped-storage commitments as a tight winter exposed the gap between intermittent generation and dispatchable demand."
 ---
 

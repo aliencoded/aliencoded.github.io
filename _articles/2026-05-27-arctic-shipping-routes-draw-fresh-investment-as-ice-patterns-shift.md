@@ -6,6 +6,7 @@ lastUpdated: 2026-05-27 07:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, arctic, trade, shipping]
 image: https://images.unsplash.com/photo-1500930287596-c1ecaa373bb2?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Longer navigable windows across northern sea lanes are prompting carriers and coastal states to reassess port capacity, insurance models, and the durability of polar logistics planning."
 ---
 

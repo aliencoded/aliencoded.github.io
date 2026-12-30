@@ -6,6 +6,7 @@ lastUpdated: 2026-06-07 15:25:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, aviation, energy]
 image: https://images.unsplash.com/photo-1540908390241-82158ab62887?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "Sustainable aviation fuel remains the industry's primary near-term path to lower emissions, but supply, feedstock, and cost constraints are colliding with policy timelines."
 ---
 

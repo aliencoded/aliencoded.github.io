@@ -6,6 +6,7 @@ lastUpdated: 2026-06-04 14:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, energy, international-relations]
 image: https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Civilian nuclear energy is reemerging as a tool of strategic competition, with reactor deals carrying weight as diplomatic instruments and concentrating leverage among a small group of suppliers."
 ---
 

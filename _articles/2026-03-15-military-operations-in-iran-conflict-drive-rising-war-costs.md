@@ -6,6 +6,11 @@ lastUpdated: 2026-03-15 10:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, defense, economy, index]
 image: https://images.unsplash.com/photo-1646872920793-4434b18747cd?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "A White House economic adviser said on March 15 the war had cost about $12 billion so far."
+fact_check:
+  - { name: "Al Jazeera", title: "Top Trump adviser says Iran war price tag at $12bn so far", url: "https://www.aljazeera.com/news/2026/3/15/top-trump-advisor-says-iran-war-price-tag-at-approximately-12bn-so-far" }
+  - { name: "Middle East Monitor", title: "US spent $12B since start of strikes on Iran, says White House economic adviser", url: "https://www.middleeastmonitor.com/20260315-us-spent-12b-since-start-of-strikes-on-iran-says-white-house-economic-adviser/" }
 excerpt: "Officials say the financial cost of ongoing military operations tied to the Iran conflict has climbed rapidly as the situation evolves."
 ---
 

@@ -6,6 +6,11 @@ lastUpdated: 2026-05-14 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, congress, veterans]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The White House did not send Congress its Iran war supplemental request, $87.6 billion, until late June 2026."
+fact_check:
+  - { name: "Defense News", title: "White House asks Congress for $87.6 billion, mostly for Iran war", url: "https://www.defensenews.com/congress/2026/06/24/white-house-asks-congress-for-876-billion-mostly-for-iran-war/" }
+  - { name: "Axios", title: "Trump asks Congress for $87.6B, mostly for Iran war", url: "https://www.axios.com/2026/06/25/trump-white-house-congress-request-iran-war-us-farmers-ebola" }
 excerpt: "The House passed the $94 billion war supplemental 281-148 late Wednesday, sending to President Trump's desk the package that funds the closing accounts of the Iran-Israel conflict, replenishes munitions stocks, and includes a $4.8 billion Department of Veterans Affairs mental-health expansion."
 ---
 

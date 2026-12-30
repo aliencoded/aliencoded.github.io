@@ -6,6 +6,12 @@ lastUpdated: 2026-06-16 11:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, monetary-policy, economy, markets]
 image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: contradicted
+unverified_note: "The Federal Reserve concluded this review on August 22, 2025, adopting a revised strategy that dropped flexible average inflation targeting, almost ten months before this article was dated."
+fact_check:
+  - { name: "Federal Reserve", title: "Monetary Policy and the Fed's Framework Review", url: "https://www.federalreserve.gov/newsevents/speech/powell20250822a.htm" }
+  - { name: "BIS", title: "Jerome H Powell: Monetary policy and the Fed's framework review", url: "https://www.bis.org/review/r250827d.htm" }
+  - { name: "Yahoo Finance", title: "Fed's Powell says monetary policy framework back on more traditional footing", url: "https://finance.yahoo.com/news/feds-powell-announces-policy-framework-140259012.html" }
 excerpt: "The Federal Reserve's periodic review of its monetary policy framework, once a technical exercise, is drawing political attention that complicates the central bank's effort to update its operating assumptions."
 ---
 

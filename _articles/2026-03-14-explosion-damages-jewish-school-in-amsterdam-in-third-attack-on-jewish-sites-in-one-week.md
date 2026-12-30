@@ -6,6 +6,11 @@ lastUpdated: 2026-03-14 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, europe, global, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "Reporting says no one was injured and damage was limited to an outer wall and drainpipe."
+fact_check:
+  - { name: "Euronews", title: "Explosion damages Jewish school in Amsterdam with no injuries reported, mayor says", url: "https://www.euronews.com/2026/03/14/explosion-damages-jewish-school-in-amsterdam-with-no-injuries-reported-mayor-says" }
+  - { name: "AOL", title: "Explosion rocks Amsterdam Jewish school in what mayor says is ‘targeted attack’ against Jewish community", url: "https://www.aol.com/articles/explosion-rocks-amsterdam-jewish-school-085736550.html" }
 excerpt: "An explosion damaged a Jewish school in Amsterdam, marking the third attack on Jewish buildings in the Low Countries within a single week and prompting urgent calls for enhanced security measures."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-31 09:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, economy]
 image: https://images.unsplash.com/photo-1586724237569-f3d0c1dee8c6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The rising cost and falling availability of insurance in hazard-prone areas is beginning to influence where Americans choose to live and build."
 ---
 

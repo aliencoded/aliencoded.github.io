@@ -6,6 +6,7 @@ lastUpdated: 2026-06-08 15:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, infrastructure]
 image: https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The growth of computing capacity at the edge of networks, closer to where data is generated and used, is redistributing infrastructure that had been concentrated in distant cloud regions."
 ---
 

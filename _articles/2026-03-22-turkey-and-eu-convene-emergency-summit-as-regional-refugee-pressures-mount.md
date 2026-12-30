@@ -6,6 +6,7 @@ lastUpdated: 2026-03-22 10:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, europe, index]
 image: https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "Turkish and European Union officials convened an emergency summit in Ankara on Sunday to address mounting refugee pressures along Turkey's eastern frontier as the conflict's humanitarian dimensions expand."
 ---
 

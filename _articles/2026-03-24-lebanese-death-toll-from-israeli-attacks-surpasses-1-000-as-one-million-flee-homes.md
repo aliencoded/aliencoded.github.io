@@ -6,6 +6,10 @@ lastUpdated: 2026-03-24 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, global, index]
 image: https://images.unsplash.com/photo-1496823407868-80f47c7453b5?q=80&w=1513&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+fact_check:
+  - { name: "L'Orient-Le Jour", title: "Israeli strikes have killed 1,039 and wounded 2,876 in Lebanon since March 2", url: "https://today.lorientlejour.com/article/1500493/israeli-strikes-have-killed-1039-and-wounded-2876-in-lebanon-since-march-2-.html" }
+  - { name: "Petra", title: "Israel kills 1039 in Lebanon", url: "https://petra.gov.jo/index.php/en/news/israel-kills-1039-in-lebanon" }
 excerpt: "Lebanon's Health Ministry confirmed on March 24 that Israeli military strikes had killed more than 1,039 people in the country since early March, with over one million people now displaced from their homes."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-06-04 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, economy, markets]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "A persistent shortage of skilled construction trades is showing up as higher costs and longer timelines on projects across the country, with implications for housing, infrastructure, and industrial policy."
 ---
 

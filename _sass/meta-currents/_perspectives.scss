@@ -39,6 +39,11 @@
   h2 { color: var(--lean-right); }
   [data-theme="dark"] & h2 { color: #f08a82; }
 }
+.unverified--mild {
+  border: 1px solid var(--panel-rule);
+  h2 { color: inherit; }
+  [data-theme="dark"] & h2 { color: inherit; }
+}
 
 .perspectives__views {
   display: grid;

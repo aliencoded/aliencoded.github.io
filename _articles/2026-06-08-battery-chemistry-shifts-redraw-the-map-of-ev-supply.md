@@ -6,6 +6,7 @@ lastUpdated: 2026-06-08 16:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, energy, trade]
 image: https://images.unsplash.com/photo-1680992044138-ce4864c2b962?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "Shifting battery chemistries are redrawing the geography of the materials and manufacturing on which electric vehicle supply chains depend."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-31 15:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, cybersecurity]
 image: https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Aging software still runs essential public and financial systems, and the accumulated cost of deferred modernization has become a quiet liability."
 ---
 

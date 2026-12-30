@@ -6,6 +6,7 @@ lastUpdated: 2026-05-17 18:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, regulation, governance]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "The Frontier Model Assurance Council named its first deputy director Sunday afternoon, formalizing senior oversight of the body's pre-deployment review function for the May Eighth framework."
 ---
 

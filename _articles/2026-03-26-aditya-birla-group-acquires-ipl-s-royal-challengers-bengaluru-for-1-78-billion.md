@@ -6,6 +6,11 @@ lastUpdated: 2026-03-26 15:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, sports, business, asia, index]
 image: https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "The sale to a consortium was agreed and announced on March 24, subject to approvals; it had not been completed."
+fact_check:
+  - { name: "Gulf News", title: "Royal Challengers Bengaluru sold for $1.78 billion", url: "https://gulfnews.com/sport/cricket/ipl/royal-challengers-bengaluru-sold-for-178-billion-1.500485300" }
+  - { name: "The Star", title: "IPL cricket team Royal Challengers Bengaluru sold to consortium for $1.78 billion", url: "https://www.thestar.com.my/sport/cricket/2026/03/25/ipl-cricket-team-royal-challengers-bengaluru-sold-to-consortium-for-178-billion" }
 excerpt: "The Aditya Birla Group completed the acquisition of the Indian Premier League franchise Royal Challengers Bengaluru for $1.78 billion on Thursday, one of the largest transactions in the history of cricket and a landmark moment for the commercialization of Indian sport."
 ---
 

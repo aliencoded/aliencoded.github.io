@@ -6,6 +6,7 @@ lastUpdated: 2026-06-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, defense, technology, politics]
 image: https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Defense acquisition changes meant to shorten timelines and broaden the supplier base are reshaping the competitive dynamics that long favored a handful of incumbents."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-28 10:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, education, labor, policy]
 image: https://images.unsplash.com/photo-1523805009345-7448845a9e53?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Two-year institutions are increasingly orienting their programs toward employer demand, reshaping their role in the education landscape and their relationship with local labor markets."
 ---
 

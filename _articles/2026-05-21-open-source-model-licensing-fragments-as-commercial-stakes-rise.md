@@ -6,6 +6,7 @@ lastUpdated: 2026-05-21 15:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, open-source]
 image: https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "License terms attached to widely used open-weight models have diverged enough to create real compliance burdens for downstream developers."
 ---
 

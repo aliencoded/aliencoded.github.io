@@ -6,6 +6,7 @@ lastUpdated: 2026-05-22 12:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets]
 image: https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Private credit's rapid expansion is drawing more attention from regulators and institutional allocators concerned about transparency, valuation practices, and concentration risk."
 ---
 

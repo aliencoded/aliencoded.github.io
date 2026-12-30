@@ -45,7 +45,11 @@ We do our best to have a person review these articles, but not every one is revi
 <h3 id="unverified">Articles marked "Unverified" or "Conflicts with real reporting"</h3>
 
 <p>
-In spring 2026 we published AI-written articles without listing their sources. Some of the events, people, quotes and numbers in them may be invented. In December 2026 we checked 315 of them against real reporting, using AI tools. Most described events that did not happen that way, or that we could not find reported anywhere. We keep them online with a warning that says what we found and links to the real reporting. The check looked at each article's main event, not at every detail, so please tell us if we got one wrong.
+Between February and June 2026 we published AI-written articles without listing their sources. In December 2026 we checked 801 of them, using AI tools. About 500 reported a specific event. We found reporting that confirmed the main event in 82 of those. The rest conflicted with real reporting, or we could not find the event reported anywhere. The other 280 are general essays, which we marked "No sources listed" and did not fact-check.
+</p>
+
+<p>
+We keep these articles online with a notice that says what we found and links to real reporting where we have it. We checked each article's main event, not every detail, so names, quotes and numbers may still be wrong even where the event was real. Please tell us if we got one wrong.
 </p>
 
 <h2>Comments and feedback</h2>

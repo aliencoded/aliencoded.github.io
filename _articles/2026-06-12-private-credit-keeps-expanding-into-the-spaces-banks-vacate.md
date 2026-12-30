@@ -6,6 +6,7 @@ lastUpdated: 2026-06-12 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets, credit]
 image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Non-bank lenders are absorbing categories of loans that regulated banks no longer find attractive, reshaping how credit is intermediated and where its risks ultimately sit."
 ---
 

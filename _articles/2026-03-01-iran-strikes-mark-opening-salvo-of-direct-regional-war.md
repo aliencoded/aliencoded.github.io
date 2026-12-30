@@ -6,6 +6,11 @@ lastUpdated: 2026-03-01 07:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, index, military, security]
 image: https://images.unsplash.com/photo-1495764506633-93d4dfed7c6b?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "The US and Israeli strikes on Iran began on Saturday, February 28, not Sunday."
+fact_check:
+  - { name: "Al Jazeera", title: "Oman renews push for diplomacy, says 'off-ramps available' in Iran war", url: "https://www.aljazeera.com/amp/news/2026/3/3/oman-calls-for-immediate-ceasefire-says-off-ramps" }
+  - { name: "PBS NewsHour", title: "UN chief condemns U.S.-Israeli attacks on Iran during emergency Security Council meeting", url: "https://www.pbs.org/newshour/world/un-chief-condemns-u-s-israeli-attacks-on-iran-during-emergency-security-council-meeting" }
 excerpt: "Coordinated strikes early Sunday marked what regional officials described as the opening phase of a direct military confrontation involving Iran."
 ---
 

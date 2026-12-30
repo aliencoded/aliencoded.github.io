@@ -6,6 +6,11 @@ lastUpdated: 2026-05-16 07:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, geopolitics, index, africa, humanitarian, conflict]
 image: https://images.unsplash.com/photo-1579600161224-cac5a2971069?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "El Fasher fell to the Rapid Support Forces in late October 2025, months before this article's date."
+fact_check:
+  - { name: "Al Jazeera", title: "Concerns for civilians high after RSF claims control of Sudan’s el-Fasher", url: "https://www.aljazeera.com/news/2025/10/27/concerns-for-civilians-high-after-rsf-claims-control-of-sudans-el-fasher" }
+  - { name: "NPR", title: "Sudan paramilitary says it seized last army stronghold in Darfur", url: "https://www.npr.org/2025/10/27/nx-s1-5587665/el-fasher-darfur-sudan-genocide" }
 excerpt: "Rapid Support Forces tightened their offensive perimeter around El Fasher this week, displacing approximately seventy thousand additional residents as humanitarian-corridor negotiations in Jeddah remained at impasse."
 ---
 

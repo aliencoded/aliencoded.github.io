@@ -6,6 +6,7 @@ lastUpdated: 2026-03-19 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, markets, energy, global, index]
 image: https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1200&auto=format&fit=crop
+unverified: analysis
 excerpt: "Stocks fluctuate worldwide as investors react to continued gains in oil prices and rising geopolitical uncertainty."
 ---
 

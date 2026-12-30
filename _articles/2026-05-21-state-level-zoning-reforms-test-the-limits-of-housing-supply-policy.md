@@ -6,6 +6,7 @@ lastUpdated: 2026-05-21 13:35:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, housing, policy]
 image: https://images.unsplash.com/photo-1448630360428-65456885c650?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "States are preempting local zoning rules to expand housing supply, but the gap between legal authorization and actual construction has proven larger than expected."
 ---
 

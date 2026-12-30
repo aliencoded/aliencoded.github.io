@@ -6,6 +6,7 @@ lastUpdated: 2026-03-06 18:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, infrastructure, communications, index]
 image: https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1770&auto=format&fit=crop
+unverified: analysis
 excerpt: "Satellite operators and communications providers are reinforcing coverage over the conflict region as terrestrial links face strain."
 ---
 

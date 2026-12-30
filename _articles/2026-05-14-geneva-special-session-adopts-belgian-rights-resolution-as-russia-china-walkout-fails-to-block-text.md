@@ -6,6 +6,7 @@ lastUpdated: 2026-05-14 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, international-relations, middle-east]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "The United Nations Human Rights Council special session in Geneva adopted the Belgian-drafted post-war rights resolution Thursday afternoon by a 28-9-10 vote, after a coordinated procedural walkout by Russia, China and four other delegations failed to block the text from coming to a vote."
 ---
 

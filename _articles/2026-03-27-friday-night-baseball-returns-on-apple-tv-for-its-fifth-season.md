@@ -6,6 +6,10 @@ lastUpdated: 2026-03-27 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, sports, entertainment, tech, index]
 image: https://images.unsplash.com/photo-1608446781624-bb081c6c0e18?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+fact_check:
+  - { name: "Apple Newsroom", title: "Friday Night Baseball returns to Apple TV on March 27 for its fifth season", url: "https://www.apple.com/uk/newsroom/2026/03/friday-night-baseball-returns-to-apple-tv-on-march-27-for-its-fifth-season/" }
+  - { name: "MLB.com", title: "Interleague showdowns highlight 'Friday Night Baseball' slate on Apple TV", url: "https://www.mlb.com/news/mike-trout-cal-raleigh-in-friday-night-baseball-on-apple-tv-for-2026-mlb-season-matchup-time-how-to-watch" }
 excerpt: "Apple TV+ launched the fifth season of its Friday Night Baseball package on March 27 with a doubleheader featuring the Los Angeles Angels at Houston and the Cleveland Guardians at Seattle, while the company announced deeper integration of iPhone camera technology into select broadcasts."
 ---
 

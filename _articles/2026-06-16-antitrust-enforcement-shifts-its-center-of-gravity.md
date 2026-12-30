@@ -6,6 +6,7 @@ lastUpdated: 2026-06-16 15:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, antitrust, law, markets]
 image: https://images.unsplash.com/photo-1589994965851-a8f479c573a9?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "United States antitrust enforcement is shifting away from the high-profile cases that defined the prior decade and toward a different set of priorities, with implications for dealmakers, regulators, and the courts."
 ---
 

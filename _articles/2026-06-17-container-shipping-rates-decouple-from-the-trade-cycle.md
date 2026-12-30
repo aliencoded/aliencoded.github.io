@@ -6,6 +6,7 @@ lastUpdated: 2026-06-17 13:05:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, trade, markets, logistics]
 image: https://images.unsplash.com/photo-1494412651409-8963ce7935a7?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Freight rates that once tracked the rhythm of global demand are increasingly driven by routing diversions, fleet capacity decisions, and policy frictions that complicate the old playbook."
 ---
 

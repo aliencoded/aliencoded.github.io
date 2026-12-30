@@ -6,6 +6,7 @@ lastUpdated: 2026-05-29 15:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, cybersecurity]
 image: https://images.unsplash.com/photo-1646872920793-4434b18747cd?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The prospect of computers capable of breaking today's encryption is prompting a quiet race to protect data before the threat becomes real."
 ---
 

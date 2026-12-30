@@ -6,6 +6,11 @@ lastUpdated: 2026-03-02 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, index, security, international-relations]
 image: https://images.unsplash.com/photo-1484600899469-230e8d1d59c0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: contradicted
+unverified_note: "Gulf states were themselves under Iranian missile and drone attack and jointly condemned it, which this account leaves out."
+fact_check:
+  - { name: "Gulf News", title: "Gulf countries and US condemn Iran's missile and drone attacks", url: "https://gulfnews.com/world/gulf/saudi/gulf-countries-and-us-condemn-irans-missile-and-drone-attacks-1.500460689" }
+  - { name: "The National", title: "GCC countries condemn heinous Iran attacks and affirm right to respond", url: "https://www.thenationalnews.com/news/gulf/2026/03/02/gcc-countries-condemn-heinous-iran-attacks-and-affirm-right-to-respond" }
 excerpt: "Gulf states moved additional forces to defensive postures and tightened airspace controls on day two of the Iran conflict as governments managed exposure."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-06-02 11:55:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, finance]
 image: https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The practice of companies buying back their own shares has grown into a major use of corporate cash, reviving a debate over its costs and benefits."
 ---
 

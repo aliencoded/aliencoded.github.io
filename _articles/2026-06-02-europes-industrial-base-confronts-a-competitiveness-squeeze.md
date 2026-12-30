@@ -6,6 +6,7 @@ lastUpdated: 2026-06-02 07:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, europe, energy]
 image: https://images.unsplash.com/photo-1548337138-e87d889cc369?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "High energy costs, demographic strain, and competition from lower-cost producers are pressuring an industrial base that long anchored European prosperity."
 ---
 

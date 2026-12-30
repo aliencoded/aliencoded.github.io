@@ -6,6 +6,7 @@ lastUpdated: 2026-05-27 10:50:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets, private-credit]
 image: https://images.unsplash.com/photo-1559526324-593bc073d938?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Rapid growth in private credit has reshaped corporate funding, but regulators and investors are still mapping how stress might transmit through a more opaque lender base."
 ---
 

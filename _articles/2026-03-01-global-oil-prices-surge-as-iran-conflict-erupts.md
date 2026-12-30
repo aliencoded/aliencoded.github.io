@@ -6,6 +6,10 @@ lastUpdated: 2026-03-01 09:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, energy, markets, index, middle-east]
 image: https://images.unsplash.com/photo-1646869461281-23b0dfe25897?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+fact_check:
+  - { name: "NPR", title: "Oil prices rise sharply in market trading after attacks in Middle East", url: "https://www.npr.org/2026/03/01/nx-s1-5731584/oil-prices-iran-us-israel-attacks-war" }
+  - { name: "Al Jazeera", title: "Oil prices rise sharply after US, Israeli attacks on Iran", url: "https://www.aljazeera.com/economy/2026/3/2/oil-prices-rise-sharply-after-us-israeli-attacks-on-iran" }
 excerpt: "Crude benchmarks gapped sharply higher as traders absorbed reports of direct military action involving Iran and braced for supply disruptions."
 ---
 

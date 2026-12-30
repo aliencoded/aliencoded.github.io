@@ -6,6 +6,7 @@ lastUpdated: 2026-06-03 17:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, cybersecurity, software]
 image: https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop
+unverified: analysis
 excerpt: "The idea that every piece of software should ship with a detailed inventory of its components is moving out of policy documents and into procurement contracts."
 ---
 

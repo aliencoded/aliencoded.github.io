@@ -6,6 +6,7 @@ lastUpdated: 2026-06-07 17:05:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, economy]
 image: https://images.unsplash.com/photo-1556745757-8d76bdb6984b?q=80&w=1200&auto=format&fit=crop
+unverified: analysis
 excerpt: "Renewed interest in skilled trades is colliding with the limits of an apprenticeship system that has struggled to grow at the speed the demand for workers now requires."
 ---
 

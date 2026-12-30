@@ -6,6 +6,7 @@ lastUpdated: 2026-05-23 16:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, cybersecurity]
 image: https://images.unsplash.com/photo-1635070041078-e363dbe005cb?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Progress in qubit counts is being recalibrated against the harder problem of building fault-tolerant systems capable of running useful algorithms end to end."
 ---
 

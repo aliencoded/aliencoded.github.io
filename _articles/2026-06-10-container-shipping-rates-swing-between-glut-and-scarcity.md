@@ -6,6 +6,7 @@ lastUpdated: 2026-06-10 11:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, trade, supply-chains, shipping]
 image: https://images.unsplash.com/photo-1535320903710-d993d3d77d29?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "The price of moving a shipping container has become unusually volatile, oscillating between glut and scarcity in ways that complicate planning for shippers and carriers alike."
 ---
 

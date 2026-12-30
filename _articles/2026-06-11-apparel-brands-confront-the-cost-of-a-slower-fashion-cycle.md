@@ -6,6 +6,7 @@ lastUpdated: 2026-06-11 12:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, retail, consumer]
 image: https://images.unsplash.com/photo-1556740749-887f6717d7e4?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "Clothing companies built around rapid trend cycles are confronting a more cautious consumer and a value proposition that no longer translates so reliably into growth."
 ---
 

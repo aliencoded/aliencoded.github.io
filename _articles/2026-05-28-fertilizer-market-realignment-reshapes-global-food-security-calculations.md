@@ -6,6 +6,7 @@ lastUpdated: 2026-05-28 07:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, trade, agriculture, energy]
 image: https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1770&auto=format&fit=crop
+unverified: analysis
 excerpt: "Shifting natural gas costs and concentrated production are pushing importing nations to rethink fertilizer sourcing, with downstream effects on planting decisions and food prices."
 ---
 

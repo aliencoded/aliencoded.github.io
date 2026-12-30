@@ -6,6 +6,10 @@ last_modified_at: 2026-02-27 10:00:00 -0500
 author:  [MetaCurrents Staff]
 categories: [articles, global, index, diplomacy]
 image: https://images.unsplash.com/photo-1556740749-887f6717d7e4?q=80&w=1170&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "NPR", title: "U.S.-Iran talks conclude with no deal as war risk looms", url: "https://www.npr.org/2026/02/26/g-s1-111595/u-s-iran-to-third-round-nuclear-talks" }
+  - { name: "Al Jazeera", title: "US-Iran talks conclude with claims of progress but few details", url: "https://www.aljazeera.com/news/2026/2/26/us-iran-talks-conclude-claims-progress-few-details" }
 excerpt: "The latest round of indirect nuclear negotiations in Geneva between the United States and Iran concluded without a final agreement, but both sides reported progress and agreed to continue discussions."
 ---
 

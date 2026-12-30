@@ -6,6 +6,10 @@ lastUpdated: 2026-03-21 15:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index]
 image: https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "The Daily Aus", title: "Labor has won the South Australian election", url: "https://www.thedailyaus.com.au/politics/Labor-wins-South-Australia-election-23-03-2026" }
+  - { name: "IBTimes Australia", title: "Labor Secures Historic Landslide in South Australia 2026 State Election as One Nation Surpasses Liberals", url: "https://www.ibtimes.com.au/labor-secures-historic-landslide-south-australia-2026-state-election-one-nation-surpasses-liberals-1864115" }
 excerpt: "The Labor Party secured a commanding landslide victory in South Australia's state election on March 21, as One Nation made an unexpected surge to claim second place in first-preference votes."
 ---
 

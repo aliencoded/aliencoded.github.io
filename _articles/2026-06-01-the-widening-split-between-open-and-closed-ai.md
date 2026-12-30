@@ -6,6 +6,7 @@ lastUpdated: 2026-06-01 16:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai]
 image: https://images.unsplash.com/photo-1624027492684-327af1fb7559?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "A fault line is hardening between AI models released openly for anyone to use and those kept proprietary, with stakes for competition, safety, and control."
 ---
 

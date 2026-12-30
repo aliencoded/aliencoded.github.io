@@ -4,6 +4,7 @@
 Jekyll::Hooks.register :site, :post_read do |site|
   site.collections["articles"].docs.each do |doc|
     next unless doc.data["unverified"]
+    next if doc.data["unverified"] == "analysis" # general essays only get the notice on the page
 
     label = doc.data["unverified"] == "contradicted" ? "Conflicts with real reporting" : "Unverified"
     doc.data["excerpt"] = "#{label}: #{doc.data['excerpt']}"

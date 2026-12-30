@@ -6,6 +6,7 @@ lastUpdated: 2026-06-11 10:35:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, logistics]
 image: https://images.unsplash.com/photo-1586724237569-f3d0c1dee8c6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Investors and operators of warehouses and logistics buildings are recalibrating where they build and own, as supply chain shifts and rate pressures reshape the math of the sector."
 ---
 

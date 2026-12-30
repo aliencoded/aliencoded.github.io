@@ -6,6 +6,7 @@ lastUpdated: 2026-05-31 16:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, markets]
 image: https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "The warehouses behind online commerce are automating rapidly, driven by labor shortages and the relentless demand for faster, cheaper fulfillment."
 ---
 

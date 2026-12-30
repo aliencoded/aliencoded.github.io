@@ -6,6 +6,7 @@ lastUpdated: 2026-06-11 13:50:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, international-relations, security]
 image: https://images.unsplash.com/photo-1494412651409-8963ce7935a7?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The ability to know what is happening at sea has become a currency that binds maritime coalitions, with states pooling surveillance capabilities to defend interests on contested waters."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-06-06 13:25:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, international-relations, trade]
 image: https://images.unsplash.com/photo-1559526324-593bc073d938?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Long-term concessions over ports and terminals have moved from a routine commercial matter to a recurring source of strategic contention among major powers."
 ---
 

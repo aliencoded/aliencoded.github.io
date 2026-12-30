@@ -6,6 +6,11 @@ lastUpdated: 2026-03-02 17:50:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, index, finance, energy]
 image: https://images.unsplash.com/photo-1640693788837-e1903a5fdb95?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "US stocks did not close sharply lower on March 2: they erased early losses and the S&P 500 ended about flat, while European shares fell."
+fact_check:
+  - { name: "ABC7 New York (AP)", title: "US stocks erase sharp losses, while oil prices leap on worries about Iran war", url: "https://abc7ny.com/amp/post/oil-prices-soar-stock-fall-us-israel-war-iran-rattles-markets/18667152/" }
+  - { name: "Finviz", title: "Nasdaq, S&P 500 Erase Losses Despite Iran Threats", url: "https://finviz.com/news/327580/nasdaq-sp-500-erase-losses-despite-iran-threats" }
 excerpt: "Global equity benchmarks closed sharply lower as investors moved from initial shock pricing to base cases that assumed a prolonged Iran conflict."
 ---
 

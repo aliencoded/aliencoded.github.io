@@ -6,6 +6,11 @@ lastUpdated: 2026-03-28 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, global, index]
 image: https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "Pakistan announced and hosted the four-country foreign ministers' talks, which began on March 29."
+fact_check:
+  - { name: "Al Jazeera", title: "Pakistan says it's ready to host US-Iran talks after regional powers meet", url: "https://www.aljazeera.com/news/2026/3/29/pakistan-hosts-top-saudi-turkish-egyptian-diplomats-over-war-in-iran" }
+  - { name: "Dawn", title: "Foreign ministers of Saudi Arabia, Turkiye, Egypt to visit Islamabad for 'in-depth' talks on Iran war: FO", url: "https://www.dawn.com/news/1986218" }
 excerpt: "Turkey announced Saturday it was facilitating multilateral talks in Islamabad involving Pakistan, Saudi Arabia, and Egypt aimed at mediating between Iran and the United States, in the most concrete diplomatic initiative since the war began a month ago."
 ---
 

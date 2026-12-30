@@ -6,6 +6,7 @@ lastUpdated: 2026-06-09 10:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, real-estate, retail]
 image: https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "Aging enclosed shopping centers are being torn down, reimagined, or left to fade, and what replaces them is reshaping the geography of American suburbs."
 ---
 

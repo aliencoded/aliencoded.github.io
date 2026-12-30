@@ -6,6 +6,11 @@ lastUpdated: 2026-03-11 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, security, military, index]
 image: https://images.unsplash.com/photo-1484600899469-230e8d1d59c0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: contradicted
+unverified_note: "These were not exercises: Iran was at war and firing missiles and drones at Gulf countries and attacking ships."
+fact_check:
+  - { name: "Al Jazeera", title: "Iran targets Gulf nations with missiles, drones as oil prices soar", url: "https://www.aljazeera.com/news/2026/3/12/iran-targets-gulf-nations-with-missiles-drones-as-oil-prices-soar" }
+  - { name: "USNI News", title: "3 Cargo Ships Damaged in Suspected Iranian Attacks in the Strait of Hormuz", url: "https://news.usni.org/2026/03/11/3-cargo-ships-damaged-in-suspected-iranian-attacks-in-the-strait-of-hormuz" }
 excerpt: "Iran's latest missile exercises have triggered heightened security alerts in neighboring countries and prompted warnings to international shipping and aviation."
 ---
 

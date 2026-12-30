@@ -6,6 +6,11 @@ lastUpdated: 2026-03-23 15:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, africa, global, geopolitics, index]
 image: https://images.unsplash.com/photo-1535253868107-da56da1693db?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "Reports place Lagawa in West Kordofan, not South Kordofan, with tolls of at least 15 to 17 and the army accused of the strike."
+fact_check:
+  - { name: "Patrika", title: "Drone attack in Sudan kills 17, RSF accuses army", url: "https://www.patrika.com/en/world-news/drone-attack-in-sudan-kills-17-rsf-accuses-army-20447851" }
+  - { name: "Informer East Africa", title: "At least 17 killed, 25 injured in drone strikes in southern Sudan", url: "https://informereastafrica.com/index.php/east-africa/at-least-17-killed-25-injured-in-drone-strikes-in-southern-sudan" }
 excerpt: "At least 15 people were killed and 23 injured in strikes on the Lagawa District in Sudan's South Kordofan state. The Rapid Support Forces blamed the Sudanese Armed Forces, while rebel factions called on the UN to ban drone use against civilians."
 ---
 

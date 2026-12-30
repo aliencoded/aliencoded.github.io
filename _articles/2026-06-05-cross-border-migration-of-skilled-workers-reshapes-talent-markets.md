@@ -6,6 +6,7 @@ lastUpdated: 2026-06-05 09:25:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, labor, international-relations]
 image: https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The movement of highly skilled workers across borders has grown into a quiet but consequential force, redrawing the geography of innovation and economic capacity."
 ---
 

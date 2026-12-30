@@ -6,6 +6,7 @@ lastUpdated: 2026-06-09 10:55:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, climate, markets]
 image: https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Corporate buyers of voluntary carbon credits are demanding tougher verification, and the market is splitting between credits that meet the new bar and those that do not."
 ---
 

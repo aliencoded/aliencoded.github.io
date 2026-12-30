@@ -6,6 +6,12 @@ lastUpdated: 2026-03-13 12:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, defense, maritime, geopolitics, index]
 image: https://images.unsplash.com/photo-1708342421457-9c59f4843fe1?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: contradicted
+unverified_note: "Commercial traffic was not steady: ships were being attacked in the Strait of Hormuz and tanker traffic had been severely disrupted."
+fact_check:
+  - { name: "USNI News", title: "3 Cargo Ships Damaged in Suspected Iranian Attacks in the Strait of Hormuz", url: "https://news.usni.org/2026/03/11/3-cargo-ships-damaged-in-suspected-iranian-attacks-in-the-strait-of-hormuz" }
+  - { name: "NPR", title: "IEA members to tap into oil reserves", url: "https://www.npr.org/2026/03/11/nx-s1-5743816/iran-war-oil-reserves-iea" }
+  - { name: "World Oil", title: "Brent crude settles above $100 for second straight session", url: "https://www.worldoil.com/news/2026/3/13/brent-crude-settles-above-100-for-second-straight-session" }
 excerpt: "Naval forces operating in the Gulf region have increased patrols near major commercial shipping routes."
 ---
 

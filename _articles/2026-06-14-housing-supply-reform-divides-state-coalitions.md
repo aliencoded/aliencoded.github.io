@@ -6,6 +6,7 @@ lastUpdated: 2026-06-14 10:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, housing, economy]
 image: https://images.unsplash.com/photo-1496823407868-80f47c7453b5?q=80&w=1513&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Efforts to ease zoning restrictions are scrambling the partisan and ideological lineups that traditionally organized state-level housing politics."
 ---
 

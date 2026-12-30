@@ -6,6 +6,11 @@ lastUpdated: 2026-02-21 08:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, middle-east, international-relations]
 image: https://images.unsplash.com/photo-1580128660010-fd027e1e587a?q=80&w=1600&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "The Geneva talks were mediated by Oman, and Iran reported agreement on 'guiding principles' at the February 17 round."
+fact_check:
+  - { name: "Irish Times", title: "'Guiding principles' established with US in nuclear talks, Iranian foreign minister says", url: "https://www.irishtimes.com/world/middle-east/2026/02/17/us-and-iran-gear-up-for-nuclear-talks-amid-rising-tensions" }
+  - { name: "Gulf News", title: "Iran-US talks in Geneva advance on 'guiding principles'", url: "https://gulfnews.com/world/mena/iran-us-talks-in-geneva-advance-on-guiding-principles-1.500446861" }
 excerpt: "Negotiators in Geneva continue to circle core disagreements over enrichment and sanctions relief, with both delegations under pressure to demonstrate movement without conceding leverage."
 ---
 

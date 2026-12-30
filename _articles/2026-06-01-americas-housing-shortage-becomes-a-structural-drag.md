@@ -6,6 +6,7 @@ lastUpdated: 2026-06-01 09:50:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, economy, markets]
 image: https://images.unsplash.com/photo-1704751145803-b3e65bb9022a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "A years-long gap between housing construction and household formation has hardened into a structural shortage with consequences that reach across the economy."
 ---
 

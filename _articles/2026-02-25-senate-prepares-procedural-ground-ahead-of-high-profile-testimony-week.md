@@ -6,6 +6,11 @@ lastUpdated: 2026-02-25 15:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, congress]
 image: https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?q=80&w=1770&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Hillary Clinton's closed-door deposition was before the House Oversight Committee, not a Senate proceeding."
+fact_check:
+  - { name: "NPR", title: "Hillary Clinton wraps with House Oversight in Epstein investigation", url: "https://www.npr.org/2026/02/26/nx-s1-5727777/hillary-clinton-deposition-house-oversight-epstein" }
+  - { name: "PBS NewsHour", title: "Hillary Clinton testifies she has no information on Epstein crimes, can't recall meeting him", url: "https://www.pbs.org/newshour/politics/hillary-clinton-testifies-she-has-no-information-on-epstein-crimes-cant-recall-meeting-him" }
 excerpt: "Senate committee staff are coordinating procedural arrangements across overlapping inquiries as multiple high-profile testimony sessions converge this week."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-06-13 07:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, economy, finance, markets]
 image: https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "A widening gap between dollar conditions and local fundamentals is testing fixed and managed exchange rate regimes across several emerging market regions at once."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-06-18 07:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, climate, trade, economy]
 image: https://images.unsplash.com/photo-1500930287596-c1ecaa373bb2?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The plumbing that moves calories from where they are grown to where they are eaten is being squeezed by climate volatility, trade fragmentation, and shifting consumption patterns at the same time."
 ---
 

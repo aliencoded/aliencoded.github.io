@@ -6,6 +6,11 @@ lastUpdated: 2026-05-16 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, autos, japan]
 image: https://images.unsplash.com/photo-1561101904-da649fcbf03f?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Toyota issued its annual forecast on May 8, projecting operating profit down about 20% and a $4.3 billion hit from the Iran war."
+fact_check:
+  - { name: "Yahoo Finance", title: "Toyota expects $4.3 billion hit from effects of Iran war", url: "https://finance.yahoo.com/markets/stocks/articles/toyota-sees-20-drop-annual-050817078.html" }
+  - { name: "Engineering News", title: "Toyota expects $4.3bn hit from Iran war fallout", url: "https://www.engineeringnews.co.za/article/toyota-expects-43bn-hit-from-iran-war-fallout-2026-05-08" }
 excerpt: "Toyota Motor Corporation trimmed its fiscal fourth-quarter forecast Saturday morning Tokyo time, citing softening U.S. consumer demand and yen-linked input-cost pressures that have built over the post-war period."
 ---
 

@@ -6,6 +6,10 @@ lastUpdated: 2026-03-28 16:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, economy, africa, index]
 image: https://images.unsplash.com/photo-1556745757-8d76bdb6984b?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "eNCA (AFP)", title: "Mideast war leaves 6,000 tonnes of tea stuck at Kenya port", url: "https://www.enca.com/business/mideast-war-leaves-6000-tonnes-tea-stuck-kenya-port" }
+  - { name: "Nation", title: "How Iran war is shaking Kenya's tea industry", url: "https://nation.africa/kenya/business/how-iran-war-is-shaking-kenya-s-tea-industry-8906434" }
 excerpt: "Tea shipments were stranded in Kenyan ports and petrol shortages were spreading across Ethiopia on Saturday as the maritime disruption caused by the Iran war continued to fracture global agricultural supply chains, with analysts warning of a potential food security crisis if shipping disruptions extended into the planting season."
 ---
 

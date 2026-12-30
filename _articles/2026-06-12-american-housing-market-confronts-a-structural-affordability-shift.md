@@ -6,6 +6,7 @@ lastUpdated: 2026-06-12 08:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, housing, economy, policy]
 image: https://images.unsplash.com/photo-1448630360428-65456885c650?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "Persistent gaps between household incomes and housing costs are no longer cyclical anomalies but structural features that policymakers are slowly being forced to address."
 ---
 

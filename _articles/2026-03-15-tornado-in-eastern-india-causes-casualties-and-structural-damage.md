@@ -6,6 +6,11 @@ lastUpdated: 2026-03-15 15:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, weather, disasters, asia, index]
 image: https://images.unsplash.com/photo-1527482797697-8795b05a13fe?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "The tornado struck Odisha's Mayurbhanj district; reports said at least two people were killed."
+fact_check:
+  - { name: "All India Radio News", title: "Two killed as severe nor'wester hits Mayurbhanj district in Odisha", url: "https://www.newsonair.gov.in/two-killed-as-severe-norwester-hits-mayurbhanj-district-in-odisha" }
+  - { name: "ThePrint", title: "Two killed, five injured, over 200 houses damaged as nor'wester hits Odisha's Mayurbhanj", url: "https://theprint.in/india/two-killed-five-injured-over-200-houses-damaged-as-norwester-hits-odishas-mayurbhanj/2879791" }
 excerpt: "A tornado in eastern India has left multiple homes damaged and casualties reported as emergency crews respond to the affected area."
 ---
 

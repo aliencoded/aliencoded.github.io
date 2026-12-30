@@ -6,6 +6,7 @@ lastUpdated: 2026-05-27 11:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, indo-pacific, maritime, international-relations]
 image: https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1770&auto=format&fit=crop
+unverified: analysis
 excerpt: "A growing patchwork of bilateral and minilateral arrangements is knitting together maritime domain awareness across the region without converging into a single formal bloc."
 ---
 

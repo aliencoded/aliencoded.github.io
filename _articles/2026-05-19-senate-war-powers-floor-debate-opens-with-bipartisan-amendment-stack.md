@@ -6,6 +6,11 @@ lastUpdated: 2026-05-19 09:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, congress, war-powers]
 image: https://images.unsplash.com/photo-1691435828932-911a7801adfb?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "What the Senate did on May 19 was vote 50-47 to advance Senator Tim Kaine's resolution on Iran war powers, a procedural step; reporting describes no broad war-powers overhaul bill."
+fact_check:
+  - { name: "CBS News", title: "Senate advances resolution to limit Trump's Iran war powers for first time, after 4 Republicans defect", url: "https://www.cbsnews.com/news/senate-iran-war-powers-eighth-vote-trump/" }
+  - { name: "Al Jazeera", title: "US Senate advances resolution to curb Trump’s power to wage war on Iran", url: "https://www.aljazeera.com/news/2026/5/20/us-senate-advances-resolution-to-curb-trumps-power-to-wage-war-on-iran" }
 excerpt: "Senate floor debate on the bipartisan war-powers overhaul opened Tuesday morning, with a structured amendment stack that includes proposals from both Republican and Democratic senators."
 ---
 

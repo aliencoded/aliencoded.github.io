@@ -6,6 +6,11 @@ lastUpdated: 2026-03-23 08:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, markets, finance, technology, energy, geopolitics, index]
 image: https://images.unsplash.com/photo-1768242079046-c9c633187db1?q=80&w=2097&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: contradicted
+unverified_note: "February inflation data came out on March 11, and annual core inflation was unchanged at 2.5%."
+fact_check:
+  - { name: "Fox Business", title: "Inflation held steady in February and remained above the Fed's target", url: "https://www.foxbusiness.com/economy/cpi-inflation-february-2026" }
+  - { name: "Trading Economics", title: "US Core Inflation Rate Stands at 2.5%, as Forecast", url: "https://tradingeconomics.com/united-states/core-inflation-rate/news/532620" }
 excerpt: "Markets experienced mixed reactions as new inflation data and tech earnings reports reshaped investor sentiment worldwide."
 ---
 Global markets opened on a cautious note yesterday as investors digested fresh inflation data alongside earnings reports from major technology companies. In the United States, the Consumer Price Index (CPI) for February showed a slight uptick in core inflation, signaling that price pressures are persisting despite efforts by the Federal Reserve to moderate growth. Analysts interpreted this as a sign that interest rates may remain elevated longer than previously anticipated, prompting a reassessment of risk across equities, fixed income, and commodities.

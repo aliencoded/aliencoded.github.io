@@ -6,6 +6,10 @@ lastUpdated: 2026-03-03 07:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, index, energy, trade]
 image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+fact_check:
+  - { name: "Al Jazeera", title: "Maritime insurers cancel war risk cover in Gulf: Will it hike energy costs?", url: "https://www.aljazeera.com/economy/2026/3/3/maritime-insurers-cancel-war-risk-cover-in-gulf-will-it-spike-energy-cost" }
+  - { name: "Insurance Journal", title: "Iran Conflict Disrupts Global Shipping as Tankers Are Stranded, Damaged", url: "https://amp.insurancejournal.com/news/international/2026/03/03/860210.htm" }
 excerpt: "Tanker operators began rerouting and pausing transits through the Strait of Hormuz as the Iran conflict entered its third day, monitoring services reported."
 ---
 

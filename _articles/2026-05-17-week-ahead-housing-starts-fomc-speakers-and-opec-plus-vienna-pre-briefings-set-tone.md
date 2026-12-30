@@ -6,6 +6,11 @@ lastUpdated: 2026-05-17 10:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, economy, oil]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The Empire State index was 11 in April and jumped to 19.6 in May, not negative."
+fact_check:
+  - { name: "Trading Economics", title: "NY Manufacturing Activity Rises the Most in Over 4 Years", url: "https://tradingeconomics.com/united-states/ny-empire-state-manufacturing-index/news/551198" }
+  - { name: "Dukascopy", title: "Empire State Manufacturing Survey: New York Factory Growth Reaches Fastest Pace Since 2022", url: "https://www.dukascopy.com/swiss/it/marketwatch/market-news/Fundamental-Analysis/155253/" }
 excerpt: "The week ahead will be shaped by housing-sector data, an unusually heavy Federal Open Market Committee speaker calendar, and the first OPEC-plus Vienna meeting pre-briefings."
 ---
 

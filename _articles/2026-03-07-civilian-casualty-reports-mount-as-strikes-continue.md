@@ -6,6 +6,7 @@ lastUpdated: 2026-03-07 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, humanitarian, middle-east, index]
 image: https://images.unsplash.com/photo-1518398046578-8cca57782e17?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Reports of civilian casualties and displacement have grown as strikes continue, prompting expanded humanitarian appeals."
 ---
 

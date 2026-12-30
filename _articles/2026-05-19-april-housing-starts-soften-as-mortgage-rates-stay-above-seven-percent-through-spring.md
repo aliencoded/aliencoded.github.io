@@ -6,6 +6,10 @@ lastUpdated: 2026-05-19 07:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, economy, housing]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "April housing starts were released May 21 and first reported at 1.465 million, later revised to 1.392 million."
+fact_check:
+  - { name: "Trading Economics", title: "US Housing Starts Fall Less than Expected", url: "https://tradingeconomics.com/united-states/housing-starts/news/552764" }
 excerpt: "April housing starts came in at a 1.31 million annualized rate Tuesday morning, modestly below consensus, as elevated mortgage rates continued to weigh on residential construction through the spring."
 ---
 

@@ -1,10 +1,10 @@
 {%- comment -%}
   Warning for older AI-written articles published without sources.
-  unverified: unchecked | event_confirmed | not_found | contradicted
+  unverified: unchecked | event_confirmed | not_found | contradicted | analysis (general essay, no specific event)
   unverified_note: optional sentence on what the check found.
   fact_check: real reporting the article was checked against. These are not the article's own sources.
 {%- endcomment -%}
-<aside class="perspectives unverified" aria-labelledby="unverified-heading">
+<aside class="perspectives unverified{% if page.unverified == 'analysis' %} unverified--mild{% endif %}" aria-labelledby="unverified-heading">
   {% case page.unverified %}
   {% when "contradicted" %}
   <h2 id="unverified-heading">This article conflicts with real reporting</h2>
@@ -15,6 +15,9 @@
   {% when "event_confirmed" %}
   <h2 id="unverified-heading">Partly unverified article</h2>
   <p>An AI wrote this article without sources. We have since found reporting on the main event, but have not confirmed the rest. Some people, quotes, numbers and details may be invented.</p>
+  {% when "analysis" %}
+  <h2 id="unverified-heading">No sources listed</h2>
+  <p>An AI wrote this overview without listing sources. It does not report a specific event, and we have not fact-checked its claims.</p>
   {% else %}
   <h2 id="unverified-heading">Unverified article</h2>
   <p>An AI wrote this article without listing sources, and we have not checked it yet. Some of the events, people, quotes and numbers in it may be invented.</p>

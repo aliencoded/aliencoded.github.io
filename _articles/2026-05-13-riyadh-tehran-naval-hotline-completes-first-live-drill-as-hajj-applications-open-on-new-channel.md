@@ -6,6 +6,7 @@ lastUpdated: 2026-05-13 12:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, middle-east, international-relations]
 image: https://images.unsplash.com/photo-1580128660010-fd027e1e587a?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "Saudi Arabia and Iran completed the first live drill of the deconfliction hotline established between their naval commands on Wednesday, the operational test the two governments had pledged when the framework text was finalized in Muscat over the weekend."
 ---
 

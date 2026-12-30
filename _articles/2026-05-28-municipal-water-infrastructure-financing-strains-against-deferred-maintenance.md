@@ -6,6 +6,7 @@ lastUpdated: 2026-05-28 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, infrastructure, finance, policy]
 image: https://images.unsplash.com/photo-1538108149393-fbbd81895907?q=80&w=1768&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Aging pipes and treatment plants are colliding with constrained municipal budgets, forcing local governments to confront maintenance bills accumulated over decades."
 ---
 

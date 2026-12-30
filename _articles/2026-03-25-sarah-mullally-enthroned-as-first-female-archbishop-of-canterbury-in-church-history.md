@@ -6,6 +6,10 @@ lastUpdated: 2026-03-25 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, index]
 image: https://images.unsplash.com/photo-1646128419544-6ee4b8ed5d4a?q=80&w=1631&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+fact_check:
+  - { name: "NPR", title: "For the first time in more than 1,400 years, Church of England gets a woman leader", url: "https://www.npr.org/2026/03/25/nx-s1-5753707/archbishop-canterbury-church-england-sarah-mullally" }
+  - { name: "Euronews", title: "Sarah Mullally makes history as first woman enthroned as Archbishop of Canterbury", url: "https://www.euronews.com/2026/03/25/sarah-mullally-makes-history-as-first-woman-enthroned-as-archbishop-of-canterbury" }
 excerpt: "Sarah Mullally was formally enthroned as the 106th Archbishop of Canterbury on Wednesday, becoming the first woman in the 1,400-year history of the role and the first female primate of the Church of England."
 ---
 

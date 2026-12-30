@@ -6,6 +6,10 @@ lastUpdated: 2026-03-15 11:05:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, weather, climate, disasters, index]
 image: https://images.unsplash.com/photo-1500673922987-e212871fec22?q=80&w=687&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "CBS News", title: "Major weather threats bring blizzard conditions to U.S. northern tier, early heat wave to the West", url: "https://www.cbsnews.com/news/blizzard-conditions-us-north-midwest-heatwave-west" }
+  - { name: "OPB", title: "Severe storms pummel parts of U.S. with snow, high winds, and risk of tornados", url: "https://www.opb.org/article/2026/03/16/severe-storms-pummel-parts-of-u-s-with-snow-high-winds-and-risk-of-tornados/" }
 excerpt: "A powerful storm system is bringing a mix of snow, strong winds, and severe weather to large areas of the United States."
 ---
 

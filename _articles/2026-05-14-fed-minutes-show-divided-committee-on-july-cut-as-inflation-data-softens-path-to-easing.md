@@ -6,6 +6,11 @@ lastUpdated: 2026-05-14 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, fed, markets, inflation]
 image: https://images.unsplash.com/photo-1561101904-da649fcbf03f?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "The April 28-29 minutes were released May 20 and showed most officials saw possible rate increases if inflation stayed high."
+fact_check:
+  - { name: "Federal Reserve", title: "Minutes of the Federal Open Market Committee", url: "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260429.htm" }
+  - { name: "Axios", title: "Most Fed officials see rate hikes if inflation stays high, minutes show", url: "https://axios.com/2026/05/20/fed-rates-minutes-warsh" }
 excerpt: "Minutes from the Federal Open Market Committee's April 29-30 meeting, released Thursday afternoon, revealed a sharply divided committee on the trajectory of rate cuts through the summer, with several participants identifying July as the earliest appropriate date for action and others arguing for September or later."
 ---
 

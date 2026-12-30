@@ -6,6 +6,7 @@ lastUpdated: 2026-06-16 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets, fintech]
 image: https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Multinationals are quietly rebuilding their treasury operations to handle a payments landscape that no longer routes everything through the same familiar rails."
 ---
 

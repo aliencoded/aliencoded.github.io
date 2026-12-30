@@ -6,6 +6,11 @@ lastUpdated: 2026-05-16 17:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, weather, disasters, fema]
 image: https://images.unsplash.com/photo-1561470508-fd4df1ed90b2?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Storm Prediction Center data cited by Fox Weather show no U.S. tornado deaths in May 2026."
+fact_check:
+  - { name: "Fox Weather", title: "Spring severe weather season sees fewest number of tornado deaths in 5 years", url: "https://www.foxweather.com/weather-news/tornado-deaths-significantly-lower-so-far-2026-than-previous-few-years" }
+  - { name: "WeatherNation", title: "May 2026 Tornado Recap: Below Average, But Not Without Impact", url: "https://www.weathernationtv.com/news/may-2026-tornado-recap-below-average-but-not-without-impact" }
 excerpt: "Federal disaster-response operations expanded across Oklahoma, Kansas, Texas, and Arkansas Saturday as FEMA added Individual Assistance designations covering twenty-two counties touched by Wednesday's tornado outbreak."
 ---
 

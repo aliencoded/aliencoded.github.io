@@ -6,6 +6,7 @@ lastUpdated: 2026-02-21 16:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, trade, cybersecurity]
 image: https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop
+unverified: analysis
 excerpt: "Allied governments are moving to harmonize export controls on advanced chips and manufacturing tools, narrowing the gaps that have allowed restricted technology to flow through third-country routes."
 ---
 

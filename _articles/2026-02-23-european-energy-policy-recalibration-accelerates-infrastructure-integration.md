@@ -6,6 +6,7 @@ lastUpdated: 2026-02-23 08:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, economics]
 image: https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "Pipeline interconnections and storage expansion projects signal a structural shift in regional energy strategy."
 ---
 

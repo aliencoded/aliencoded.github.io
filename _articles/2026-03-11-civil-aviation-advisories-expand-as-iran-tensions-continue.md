@@ -6,6 +6,11 @@ lastUpdated: 2026-03-11 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, aviation, security, index]
 image: https://images.unsplash.com/photo-1764505878643-35ae6dcc33c2?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "Airspace closures after the war began on February 28 forced mass cancellations as well as rerouting."
+fact_check:
+  - { name: "AirlineRatings", title: "Latest update: Middle East airspace restrictions crisis", url: "https://www.airlineratings.com/articles/latest-update-middle-east-airspace-restrictions-crisis-" }
+  - { name: "AFAR", title: "How the War in the Middle East Is Affecting Flights to Europe, Asia . . . and Almost Everywhere", url: "https://www.afar.com/magazine/how-global-flights-are-being-affected-by-the-middle-east-war" }
 excerpt: "Airlines are increasingly rerouting flights in response to heightened tensions and potential risks over Iran and surrounding airspace."
 ---
 

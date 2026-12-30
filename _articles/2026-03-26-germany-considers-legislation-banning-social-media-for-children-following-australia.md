@@ -6,6 +6,7 @@ lastUpdated: 2026-03-26 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, europe, global, index]
 image: https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop
+unverified: not_found
 excerpt: "Germany announced Thursday that it was actively considering legislation that would ban most children from using social media platforms, following Australia's landmark law and amid renewed transatlantic debate sparked by this week's major jury verdicts against Meta and Google in the United States."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-24 14:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, health, economy]
 image: https://images.unsplash.com/photo-1538108149393-fbbd81895907?q=80&w=1768&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Closures and acquisitions are reshaping rural healthcare delivery, with longer travel distances and narrowing service lines becoming the new baseline."
 ---
 

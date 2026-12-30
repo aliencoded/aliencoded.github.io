@@ -6,6 +6,7 @@ lastUpdated: 2026-06-15 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, economy, demographics, labor]
 image: https://images.unsplash.com/photo-1496823407868-80f47c7453b5?q=80&w=1513&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Fertility declines that once seemed like a distant problem are now shaping the relative economic weight of nations on a horizon short enough for policy to matter."
 ---
 

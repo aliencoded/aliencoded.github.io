@@ -6,6 +6,7 @@ lastUpdated: 2026-05-31 14:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, finance, international-relations]
 image: https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Targeted nations are building alternatives to dominant financial channels, gradually eroding the leverage that has made economic sanctions effective."
 ---
 

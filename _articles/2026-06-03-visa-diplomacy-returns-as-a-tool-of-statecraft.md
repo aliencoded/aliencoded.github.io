@@ -6,6 +6,7 @@ lastUpdated: 2026-06-03 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, international-relations, migration]
 image: https://images.unsplash.com/photo-1518398046578-8cca57782e17?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Governments are using visa rules — easing, tightening, and conditioning them — as instruments of pressure and partnership in their dealings with other states."
 ---
 

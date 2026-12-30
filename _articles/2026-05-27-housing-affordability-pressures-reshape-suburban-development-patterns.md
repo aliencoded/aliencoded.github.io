@@ -6,6 +6,7 @@ lastUpdated: 2026-05-27 08:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, housing, economy]
 image: https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Persistent affordability gaps are pushing builders, local governments, and lenders toward denser product mixes and zoning experiments that would have stalled a decade earlier."
 ---
 

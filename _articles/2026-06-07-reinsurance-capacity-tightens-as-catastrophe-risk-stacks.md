@@ -6,6 +6,13 @@ lastUpdated: 2026-06-07 09:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets]
 image: https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: contradicted
+unverified_note: "Reinsurance prices were falling in 2026, not rising: brokers reported record capital and property catastrophe rate cuts of roughly 12% to 15% in January and larger ones by June."
+fact_check:
+  - { name: "Insurance Business", title: "Reinsurance rates fall further at June renewal", url: "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/reinsurance-rates-fall-further-at-june-renewal-577402.aspx" }
+  - { name: "Insurance Business", title: "Property-cat rates fall up to 25% as reinsurance capital hits record high", url: "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/propertycat-rates-fall-up-to-25-as-reinsurance-capital-hits-record-high-580411.aspx" }
+  - { name: "Business Insurance", title: "Property catastrophe reinsurance pricing falls 15%: Marsh Re", url: "https://www.businessinsurance.com/property-catastrophe-reinsurance-pricing-falls-15-marsh-re/" }
+  - { name: "Insurance Journal", title: "Cedents Find Competitive Market Conditions at Midyear Reinsurance Renewals: Brokers", url: "https://www.insurancejournal.com/news/international/2026/07/02/876137.htm" }
 excerpt: "The reinsurance market is recalibrating around losses that come more often and from more directions, and the costs are working their way down to households and firms."
 ---
 

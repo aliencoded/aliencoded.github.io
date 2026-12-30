@@ -6,6 +6,11 @@ lastUpdated: 2026-05-15 07:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, geopolitics, index, middle-east, international-relations, iran]
 image: https://images.unsplash.com/photo-1580128660010-fd027e1e587a?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Inspection arrangements were still unagreed in late June 2026, and in September the IAEA reported it still lacked access to Iran's bombed sites."
+fact_check:
+  - { name: "Al Jazeera", title: "UN nuclear chief says Iran inspections will happen, Tehran says after deal", url: "https://www.aljazeera.com/news/2026/6/24/un-nuclear-chief-says-iran-inspections-will-happen-tehran-says-after-deal" }
+  - { name: "Al Jazeera", title: "IAEA calls for access to Iran nuclear sites over proliferation concerns", url: "https://www.aljazeera.com/news/2026/9/2/urgent-need-for-access-to-iranian-sites-cautions-un-nuclear-watchdog" }
 excerpt: "The IAEA director-general opened the first round of technical protocol talks in Geneva on Friday, beginning the formal drafting of the inspection regime that will sit beneath the April fifteenth ceasefire framework."
 ---
 

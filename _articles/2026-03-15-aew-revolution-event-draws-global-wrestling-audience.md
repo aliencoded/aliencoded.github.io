@@ -6,6 +6,10 @@ lastUpdated: 2026-03-15 15:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, entertainment, sports, media, index]
 image: https://images.unsplash.com/photo-1504457047772-27faf1c00561?q=80&w=687&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "POST Wrestling", title: "AEW Revolution 2026 Results: MJF retains world title in Texas Death Match against Hangman Page", url: "https://www.postwrestling.com/?p=131499" }
+  - { name: "Sports Illustrated", title: "AEW Revolution 2026 Live Results and Highlights", url: "https://www.si.com/fannation/wrestling/aew/aew-revolution-2026-live-results-and-highlights" }
 excerpt: "All Elite Wrestling’s annual Revolution event attracted fans worldwide with a series of championship matches and high-profile storylines."
 ---
 

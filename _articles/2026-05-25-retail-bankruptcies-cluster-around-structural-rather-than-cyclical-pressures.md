@@ -6,6 +6,7 @@ lastUpdated: 2026-05-25 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, retail, economy, markets]
 image: https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "A wave of retail restructurings is being driven less by consumer weakness than by long-deferred structural mismatches in store footprints, debt loads, and category positioning."
 ---
 

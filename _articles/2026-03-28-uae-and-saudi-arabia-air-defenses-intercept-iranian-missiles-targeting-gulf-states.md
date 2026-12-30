@@ -6,6 +6,10 @@ lastUpdated: 2026-03-28 15:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, index]
 image: https://images.unsplash.com/photo-1586724237569-f3d0c1dee8c6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+fact_check:
+  - { name: "The Tribune", title: "UAE air defences intercept 20 ballistic missiles, 37 UAVs amid Iran attacks", url: "https://www.tribuneindia.com/news/world/uae-air-defences-intercept-20-ballistic-missiles-37-uavs-amid-iran-attacks/" }
+  - { name: "Arab News", title: "Saudi Arabia intercepts missile targeting Riyadh as Iran attacks on Gulf neighbors continue", url: "https://www.arabnews.pk/node/2637919" }
 excerpt: "Saudi Arabia and the United Arab Emirates activated their air defense systems on Saturday to intercept Iranian ballistic missiles and drones targeting major cities and military installations, confirming the Gulf states' integration into a conflict that had already been destabilizing regional oil markets and security planning for nearly a month."
 ---
 

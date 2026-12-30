@@ -6,6 +6,7 @@ lastUpdated: 2026-03-08 12:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, technology, ai, business, index]
 image: https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1770&auto=format&fit=crop
+unverified: analysis
 excerpt: "Major technology companies are increasingly focusing on AI models that run directly on personal devices."
 ---
 

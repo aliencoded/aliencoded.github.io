@@ -6,6 +6,11 @@ lastUpdated: 2026-05-19 13:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, oil, opec]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Brent traded around $110 a barrel on May 19, 2026, not below $87."
+fact_check:
+  - { name: "Dawn", title: "Oil prices ease after Trump says US will end Iran war 'very quickly'", url: "https://www.dawn.com/news/2001667" }
+  - { name: "Trading Economics", title: "Brent Holds Firm on Fresh Trump Threats", url: "https://tradingeconomics.com/commodity/brent-crude-oil/news/552046" }
 excerpt: "Brent crude slipped below $87 per barrel Tuesday afternoon as OPEC-plus pre-meeting drafts circulated with modest cut scenarios rather than the steeper interventions some analysts had projected."
 ---
 

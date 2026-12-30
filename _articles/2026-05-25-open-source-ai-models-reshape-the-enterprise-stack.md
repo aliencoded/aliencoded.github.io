@@ -6,6 +6,7 @@ lastUpdated: 2026-05-25 08:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, open-source]
 image: https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Capable open-weight models are eroding the assumption that frontier AI must be consumed as a hosted API, pushing enterprises toward hybrid deployment patterns."
 ---
 

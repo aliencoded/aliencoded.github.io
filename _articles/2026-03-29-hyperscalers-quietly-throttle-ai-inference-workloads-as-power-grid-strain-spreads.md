@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, energy, infrastructure, business, cloud-computing, index]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "The three largest US cloud providers spent the weekend quietly throttling artificial intelligence inference workloads at data centers in Northern Virginia and Texas, according to leaked internal memos and people familiar with the operations, as utilities warned of mounting grid stress."
 correction:
   date: 2026-12-14

@@ -6,6 +6,7 @@ lastUpdated: 2026-02-22 11:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, asia, international-relations, aviation]
 image: https://images.unsplash.com/photo-1561470508-fd4df1ed90b2?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "An integrated air defense exercise spanning multiple services tested Taipei's command structure under conditions designed to mirror the elevated airspace activity of recent months."
 ---
 

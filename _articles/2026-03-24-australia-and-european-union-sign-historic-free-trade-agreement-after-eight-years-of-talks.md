@@ -6,6 +6,11 @@ lastUpdated: 2026-03-24 15:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, economy, index]
 image: https://images.unsplash.com/photo-1556745757-8d76bdb6984b?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "The deal was announced in Canberra, not Brussels; the official joint statement describes negotiations as concluded, with domestic approval steps still to come."
+fact_check:
+  - { name: "Bloomberg", title: "Europe, Australia Agree to Trade Deal to Boost Ties, Defy US", url: "https://www.bloomberg.com/news/articles/2026-03-24/europe-australia-agree-to-trade-deal-to-boost-ties-defy-us" }
+  - { name: "Euronews", title: "Von der Leyen clinches Australia trade deal", url: "https://www.euronews.com/2026/03/24/von-der-leyen-clinches-australia-trade-deal" }
 excerpt: "Australia and the European Union signed a landmark free trade agreement on March 24 after eight years of negotiations, removing tariffs on hundreds of goods and opening significant new market access for both sides."
 ---
 

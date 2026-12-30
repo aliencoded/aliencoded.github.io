@@ -6,6 +6,11 @@ lastUpdated: 2026-05-14 08:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, inflation, markets, oil]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "April producer prices, released May 13, rose 1.4% on the month and 6.0% on the year."
+fact_check:
+  - { name: "Bloomberg Law", title: "US Producer Prices Rise Most Since 2022 on Energy Costs (3)", url: "https://news.bloomberglaw.com/financial-accounting/us-producer-prices-rise-most-since-2022-on-higher-energy-costs" }
+  - { name: "The Standard", title: "US producer prices post biggest gain in four years in April", url: "https://www.thestandard.com.hk/finance/article/331955/US-producer-prices-post-biggest-gain-in-four-years-in-April" }
 excerpt: "Headline U.S. producer prices rose just 0.1 percent in April and 2.2 percent year over year, the softest readings since early 2024, even as energy-related capital-expenditure caution from Saudi Aramco continued to register through global refining margins."
 ---
 

@@ -6,6 +6,11 @@ lastUpdated: 2026-03-11 11:25:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, diplomacy, geopolitics, international-relations, index]
 image: https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?q=80&w=1770&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "On March 15 Iran's foreign minister said Tehran had never asked for a ceasefire or negotiations, and sources said Trump rebuffed allies' efforts to start talks."
+fact_check:
+  - { name: "Dawn", title: "Iranian foreign minister denies Tehran requesting ceasefire with Washington", url: "https://www.dawn.com/news/1982380/iranian-foreign-minister-denies-tehran-requesting-ceasefire-with-washington" }
+  - { name: "Al-Monitor", title: "Trump rejects efforts to launch Iran ceasefire talks, sources say", url: "https://www.al-monitor.com/index%2ephp/originals/2026/03/trump-rejects-efforts-launch-iran-ceasefire-talks-sources-say" }
 excerpt: "Diplomatic discussions involving Iran continue as international negotiators explore possible pathways to reduce regional tensions."
 ---
 

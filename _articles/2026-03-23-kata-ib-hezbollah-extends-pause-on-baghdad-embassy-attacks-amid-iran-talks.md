@@ -6,6 +6,10 @@ lastUpdated: 2026-03-23 16:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, index]
 image: https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?q=80&w=1200&auto=format&fit=crop
+unverified: event_confirmed
+fact_check:
+  - { name: "Al Arabiya", title: "Iraqi pro-Iran group extends pause in US embassy attacks", url: "https://english.alarabiya.net/News/middle-east/2026/03/23/iraqi-proiran-group-extends-pause-in-us-embassy-attacks" }
+  - { name: "Gulf News", title: "Iraqi pro-Iran group extends pause in US embassy attacks", url: "https://gulfnews.com/world/mena/iraqi-pro-iran-group-extends-pause-in-us-embassy-attacks-1.500483016" }
 excerpt: "The Iraqi militia Kata'ib Hezbollah extended its pause on attacks against the U.S. embassy in Baghdad for five more days. Analysts cautioned that the pause remained fragile and dependent on progress in diplomatic back-channels."
 ---
 

@@ -6,6 +6,12 @@ lastUpdated: 2026-05-20 09:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, index, politics, congress, war-powers]
 image: https://images.unsplash.com/photo-1691435828932-911a7801adfb?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "No overhaul passed Congress. On May 19 the Senate only advanced an Iran war powers resolution 50-47, and on May 21 House Republicans pulled a vote on a similar measure."
+fact_check:
+  - { name: "CBS News", title: "Senate advances resolution to limit Trump's Iran war powers for first time, after 4 Republicans defect", url: "https://www.cbsnews.com/news/senate-iran-war-powers-eighth-vote-trump/" }
+  - { name: "CBS News", title: "House Republicans pull vote on Iran war resolution that appeared to have enough support to pass", url: "https://www.cbsnews.com/news/house-gop-pulls-iran-war-resolution-vote/" }
+  - { name: "Axios", title: "House Republicans scrap vote to rein in Trump's war in Iran", url: "https://www.axios.com/2026/05/21/house-iran-war-powers-vote" }
 excerpt: "The House passed the bipartisan war-powers overhaul Wednesday morning on a 294-138 vote, sending the legislation to the President's desk after the Senate cleared it on a 71-26 vote Tuesday evening."
 ---
 

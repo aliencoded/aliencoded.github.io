@@ -6,6 +6,7 @@ lastUpdated: 2026-05-21 12:50:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, index, arctic, international-relations, trade]
 image: https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Lengthening ice-free seasons are exposing gaps between national jurisdictions, classification rules, and search-and-rescue capacity across Arctic shipping routes."
 ---
 

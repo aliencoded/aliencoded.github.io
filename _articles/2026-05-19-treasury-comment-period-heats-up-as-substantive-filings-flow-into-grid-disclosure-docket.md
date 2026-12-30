@@ -6,6 +6,7 @@ lastUpdated: 2026-05-19 16:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, regulation, energy]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
+unverified: not_found
 excerpt: "The Treasury Department's grid-impact disclosure rulemaking docket received forty-seven substantive comment filings during its first five business days, with state regulators and environmental groups joining the hyperscaler filings."
 ---
 

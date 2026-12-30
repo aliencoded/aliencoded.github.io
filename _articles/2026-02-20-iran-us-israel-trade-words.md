@@ -6,6 +6,10 @@ lastUpdated: 2026-02-20 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, geopolitics, middle-east, international-relations, index, business]
 image: https://images.unsplash.com/photo-1580128660010-fd027e1e587a?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+fact_check:
+  - { name: "Defense News", title: "US military assets flock to Middle East amid Iran standoff", url: "https://www.defensenews.com/pentagon/2026/02/19/us-military-assets-flock-to-middle-east-amid-iran-standoff/" }
+  - { name: "Axios", title: "Trump sends second aircraft carrier to Gulf amid Iran threats", url: "https://www.axios.com/2026/02/13/aircraft-carrier-iran-ford-trump-threats" }
 excerpt: "Tensions between the United States and Iran are rising as military buildups intensify and diplomatic talks struggle to bridge core disagreements, raising fears of potential conflict."
 ---
 

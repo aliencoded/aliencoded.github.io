@@ -6,6 +6,11 @@ lastUpdated: 2026-05-14 07:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, ukraine, international-relations, europe]
 image: https://images.unsplash.com/photo-1561470508-fd4df1ed90b2?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Russia claimed to have captured Pokrovsk on December 1, 2025, which Ukraine disputed; in mid-May 2026 Ukraine reported troops still in the city's north."
+fact_check:
+  - { name: "Al Jazeera", title: "Russia says it captured Pokrovsk, a key logistics hub in eastern Ukraine", url: "https://www.aljazeera.com/amp/news/2025/12/2/russia-says-it-captured-pokrovsk-a-key-logistics-hub-in-eastern-ukraine" }
+  - { name: "Kyiv Independent", title: "Ukrainian troops in northern Pokrovsk almost cut off as Russian drones dominate logistics routes, military says", url: "https://kyivindependent.com/ukrainian-troops-in-northern-pokrovsk-almost-cut-off-as-russian-drones-dominate-logistics-routes-military-says/" }
 excerpt: "Russian forces have begun consolidating positions inside the eastern districts of Pokrovsk as Ukrainian engineering brigades accelerate the construction of a second-tier defensive line running roughly fifteen kilometers west of the captured logistics hub."
 ---
 

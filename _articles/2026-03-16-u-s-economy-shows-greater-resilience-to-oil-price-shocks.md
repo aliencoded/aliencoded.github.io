@@ -6,6 +6,7 @@ lastUpdated: 2026-03-16 12:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, economy, energy, markets, index]
 image: https://images.unsplash.com/photo-1556745757-8d76bdb6984b?q=80&w=687&auto=format&fit=crop
+unverified: analysis
 excerpt: "Economists say the United States is better positioned to handle rising oil prices than in past decades, though the effects are still uneven across households."
 ---
 

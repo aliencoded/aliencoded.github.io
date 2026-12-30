@@ -6,6 +6,11 @@ lastUpdated: 2026-03-10 14:20:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, technology, geopolitics, space, index]
 image: https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1770&auto=format&fit=crop
+unverified: event_confirmed
+unverified_note: "The company was Planet Labs, which on March 10 extended its delay on Middle East imagery to two weeks."
+fact_check:
+  - { name: "Bloomberg", title: "Planet Labs Extends Middle East Satellite Imagery Delay on Iran Risks", url: "https://www.bloomberg.com/news/articles/2026-03-10/planet-labs-extends-middle-east-satellite-imagery-delay-on-iran-risks" }
+  - { name: "AOL", title: "Satellite firm extends Middle East image delay to prevent use by US adversaries", url: "https://www.aol.com/articles/satellite-firm-extends-middle-east-223118443.html" }
 excerpt: "A commercial satellite imagery provider has delayed the release of photographs from the Middle East as regional conflict increases demand for real-time intelligence."
 ---
 

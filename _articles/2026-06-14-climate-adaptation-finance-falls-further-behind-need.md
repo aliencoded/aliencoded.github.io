@@ -6,6 +6,7 @@ lastUpdated: 2026-06-14 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, climate, finance, international-relations]
 image: https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "The funding required to make vulnerable economies more resilient to a warming climate continues to grow faster than the pledges and disbursements meant to address it."
 ---
 

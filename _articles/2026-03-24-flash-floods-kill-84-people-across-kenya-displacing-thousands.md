@@ -6,6 +6,11 @@ lastUpdated: 2026-03-24 14:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, africa, global, disasters, index]
 image: https://images.unsplash.com/photo-1639164631482-0630ec45d600?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "The toll was cumulative from floods during March, not a single day; it was reported above 100 by March 29."
+fact_check:
+  - { name: "Africanews", title: "Flash floods in Kenya have killed at least 81 and displace thousands", url: "https://www.africanews.com/amp/2026/03/23/flash-floods-in-kenya-have-killed-at-least-81-and-displace-thousands/" }
+  - { name: "Yahoo News (AFP)", title: "Torrential rains in Kenya kill 81 in March: officials", url: "https://www.yahoo.com/news/articles/torrential-rains-kenya-kill-81-170800991.html" }
 excerpt: "Flash floods struck multiple regions of Kenya on March 24, killing at least 84 people and displacing thousands of others, as relief agencies worked to reach communities cut off by road damage."
 ---
 

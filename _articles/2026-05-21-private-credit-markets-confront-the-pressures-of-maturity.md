@@ -6,6 +6,7 @@ lastUpdated: 2026-05-21 14:40:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, finance, markets]
 image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1170&auto=format&fit=crop
+unverified: analysis
 excerpt: "As private credit moves beyond its initial growth phase, questions of liquidity, valuation discipline, and borrower performance are reshaping how the market is run."
 ---
 

@@ -6,6 +6,11 @@ lastUpdated: 2026-05-15 11:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, geopolitics, index, middle-east, international-relations, iran, saudi-arabia]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Iranian pilgrims had been arriving in Saudi Arabia since late April; about 30,000 performed the 2026 Hajj."
+fact_check:
+  - { name: "Dawn", title: "Iranian Haj pilgrims arrive in S. Arabia", url: "https://www.dawn.com/news/1995093" }
+  - { name: "Saudi Gazette", title: "Iranian pilgrims begin returning from Saudi Arabia by air", url: "https://saudigazette.com.sa/article/661794/saudi-arabia/iranian-pilgrims-begin-returning-from-saudi-arabia-by-air" }
 excerpt: "The bilateral Hajj processing channel opened May eleventh between Saudi Arabia and Iran completed its first application batch Friday, advancing approximately eight thousand Iranian pilgrim applications toward final visa adjudication."
 ---
 

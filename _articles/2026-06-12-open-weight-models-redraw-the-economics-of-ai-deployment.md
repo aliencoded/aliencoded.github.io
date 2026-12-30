@@ -6,6 +6,7 @@ lastUpdated: 2026-06-12 11:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, open-source, markets]
 image: https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "Freely available model weights are eroding the assumption that frontier capability must be rented from a small number of providers, and the competitive consequences are accelerating."
 ---
 

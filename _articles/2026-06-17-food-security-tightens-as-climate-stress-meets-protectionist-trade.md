@@ -6,6 +6,7 @@ lastUpdated: 2026-06-17 07:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, trade, economy, agriculture]
 image: https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=1200&auto=format&fit=crop
+unverified: analysis
 excerpt: "A combination of weather shocks, fertilizer market disruption, and tighter export rules is straining the assumption that food will reliably move from surplus regions to deficit ones."
 ---
 

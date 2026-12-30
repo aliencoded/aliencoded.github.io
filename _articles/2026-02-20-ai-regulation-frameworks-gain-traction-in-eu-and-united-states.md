@@ -6,6 +6,11 @@ lastUpdated: 2026-02-20 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: contradicted
+unverified_note: "The EU's AI Act was already law, in force since August 1, 2024, not a draft framework released in 2026."
+fact_check:
+  - { name: "European Commission", title: "European Artificial Intelligence Act comes into force", url: "https://digital-strategy.ec.europa.eu/en/news/european-artificial-intelligence-act-comes-force" }
+  - { name: "TechCrunch", title: "The EU's AI Act is now in force", url: "https://techcrunch.com/2024/08/01/the-eus-ai-act-is-now-in-force/?guccounter=1" }
 excerpt: "Draft policies propose tiered oversight of AI systems based on risk, raising questions about innovation, compliance costs, and international competitiveness."
 ---
 <p>

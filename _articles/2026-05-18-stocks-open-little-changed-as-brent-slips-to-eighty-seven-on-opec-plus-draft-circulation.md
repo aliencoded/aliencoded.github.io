@@ -6,6 +6,11 @@ lastUpdated: 2026-05-18 13:45:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, index, markets, oil, equities]
 image: https://images.unsplash.com/photo-1626695436783-d942d5928174?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Oil traded around $110 a barrel or higher on May 18, 2026, not near $87."
+fact_check:
+  - { name: "Dawn", title: "Oil prices ease after Trump says US will end Iran war 'very quickly'", url: "https://www.dawn.com/news/2001667" }
+  - { name: "Trading Economics", title: "Brent Holds Firm on Fresh Trump Threats", url: "https://tradingeconomics.com/commodity/brent-crude-oil/news/552046" }
 excerpt: "U.S. equity benchmarks opened little changed Monday morning as Brent crude slipped below eighty-seven on draft circulation of OPEC-plus production proposals ahead of the June Vienna meeting."
 ---
 

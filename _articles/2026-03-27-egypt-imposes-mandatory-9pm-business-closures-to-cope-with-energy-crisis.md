@@ -6,6 +6,11 @@ lastUpdated: 2026-03-27 15:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, energy, economy, index]
 image: https://images.unsplash.com/photo-1569531955317-390fbbc73f17?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: event_confirmed
+unverified_note: "The measure was announced on March 18 and took effect on March 28 for one month, with later closing on some weekend nights."
+fact_check:
+  - { name: "Gulf News", title: "Cairo introduces earlier closing hours as part of energy-saving plan", url: "https://gulfnews.com/world/mena/egypt-orders-early-closing-hours-for-shops-and-restaurants-to-cut-energy-use-1.500489210" }
+  - { name: "The Washington Times (AP)", title: "Egypt's early closing order jolts Cairo's night life", url: "https://m.washingtontimes.com/news/2026/mar/29/egypts-early-closing-order-jolts-cairos-night-life-war-driven-oil/" }
 excerpt: "Egypt announced mandatory closures of businesses by 9:00 PM on March 27 under emergency energy conservation measures, citing a near-doubling of domestic energy costs driven by the disruption of global oil supply through the Strait of Hormuz."
 ---
 

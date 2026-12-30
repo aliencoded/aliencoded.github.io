@@ -6,6 +6,7 @@ lastUpdated: 2026-06-15 10:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, asia, energy, trade]
 image: https://images.unsplash.com/photo-1535320903710-d993d3d77d29?q=80&w=1600&auto=format&fit=crop
+unverified: analysis
 excerpt: "Jakarta's command over a majority of the world's mined nickel is being converted into a more deliberate industrial policy, and the downstream effects are reaching into the heart of the electric vehicle supply chain."
 ---
 

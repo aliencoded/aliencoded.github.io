@@ -6,6 +6,7 @@ lastUpdated: 2026-06-11 16:05:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, index, ai, data]
 image: https://images.unsplash.com/photo-1620057285999-c0fb5f8161ce?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "As the supply of human-generated training data grows constrained, synthetic data is becoming a meaningful input to AI development, with consequences for cost, quality, and competition."
 ---
 

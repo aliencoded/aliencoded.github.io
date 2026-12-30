@@ -6,6 +6,11 @@ lastUpdated: 2026-05-16 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, geopolitics, index, europe, migration, mediterranean]
 image: https://images.unsplash.com/photo-1670641308198-a466142b6b6f?q=80&w=1600&auto=format&fit=crop
+unverified: contradicted
+unverified_note: "Official figures show 2,895 people arrived in Italy in May 2026, 62% fewer than in May 2025."
+fact_check:
+  - { name: "borderline-europe", title: "May 2026 CMI EN", url: "https://www.borderline-europe.de/sites/default/files/projekte_files/May_2026_CMI_EN.pdf" }
+  - { name: "Kapitalis", title: "Migration | 1 239 morts ou disparus en Méditerranée (5 mois de 2026)", url: "https://kapitalis.com/tunisie/2026/06/05/migration-1-239-morts-ou-disparus-en-mediterranee-5-mois-de-2026/" }
 excerpt: "Italy formally requested activation of the European Union's emergency solidarity mechanism Saturday for the first time since the framework's adoption, citing Lampedusa's processing capacity overrun."
 ---
 

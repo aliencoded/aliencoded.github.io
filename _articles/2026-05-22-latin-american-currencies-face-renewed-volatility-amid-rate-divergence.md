@@ -6,6 +6,7 @@ lastUpdated: 2026-05-22 08:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, index, markets, finance]
 image: https://images.unsplash.com/photo-1559526324-593bc073d938?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+unverified: analysis
 excerpt: "A widening gap between developed-market and Latin American policy rates is producing sharper swings in regional currencies, complicating inflation strategies and capital planning."
 ---
 
