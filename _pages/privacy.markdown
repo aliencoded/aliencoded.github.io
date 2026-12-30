@@ -15,7 +15,7 @@ content-category: privacy
 <h2>Summary</h2>
 
 <p>
-Meta Currents is a static website. We do not collect, store, or sell personal information about our readers. The sections below describe the limited data that is processed when you visit.
+Meta Currents is a static website. We do not ask for, or sell, personal information about our readers. The sections below describe the limited data that is processed when you visit, including by other companies whose services the site uses.
 </p>
 
 <h2>Hosting</h2>
@@ -27,13 +27,19 @@ The site is served by GitHub Pages. Like any website, the hosting provider sees 
 <h2>Cookies</h2>
 
 <p>
-Meta Currents does not set cookies of its own. Some embedded third-party content may set cookies in your browser when you interact with it — for example, sharing an article via Twitter or following an outbound link to a sponsor's site. Those interactions are governed by the third party's privacy policy, not ours.
+Meta Currents does not set cookies of its own. If you switch between light and dark mode, your browser remembers that choice on your device; it is not sent to us. Third-party content may set cookies, for example the YouTube player, sharing an article via Twitter or following an outbound link to a sponsor's site. Those interactions are governed by the third party's privacy policy, not ours.
 </p>
 
 <h2>Analytics</h2>
 
 <p>
-The site does not currently run any web analytics. If that changes, we will list the analytics service here and update this date. Any service we choose will be privacy-respecting and will not require a cookie banner.
+We use Cloudflare Web Analytics to see how many people visit, which pages they read and how fast pages load. A small script from Cloudflare runs on each page and sends this information to Cloudflare. Cloudflare says the script does not use cookies or other browser storage, and does not identify individual visitors. You can read more in <a href="https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/">Cloudflare's documentation</a>. An ad or script blocker will stop it, and the site will still work.
+</p>
+
+<h2>Fonts, pictures and video</h2>
+
+<p>
+Pages load their fonts from Google Fonts and most photos from Unsplash. Video pages load pictures or a video player from YouTube. Your browser contacts these companies directly, so they can see your IP address and basic details about your browser. Their own privacy policies apply.
 </p>
 
 <h2>Contact</h2>
