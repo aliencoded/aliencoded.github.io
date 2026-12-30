@@ -6,6 +6,7 @@ lastUpdated: 2026-04-16 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, ceasefire, iran, index]
 image: https://images.unsplash.com/photo-1761789083759-42c4fcb31b7e?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A Houthi missile intercepted over the southern Red Sea and a rocket launched from a militia base in western Iraq tested the day-old ceasefire on Thursday, but all parties moved swiftly to condemn the strikes and reaffirm the truce."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-06 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, un, index]
 image: https://images.unsplash.com/photo-1626695436783-d942d5928174?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Donor governments meeting in Geneva on Monday pledged $820 million against a $1.4 billion UN appeal for civilians displaced by the Iran war, leaving a 41 percent shortfall that aid chiefs warned would force rationing across four countries within ten days."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-23 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Four overtime games in five nights, a No. 7 seed knocking off the defending East champions, and a wave of star injuries have turned the opening week of the NBA playoffs into one of the most volatile postseasons in years."
 ---
 

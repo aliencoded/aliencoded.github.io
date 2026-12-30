@@ -6,6 +6,7 @@ lastUpdated: 2026-04-29 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Saudi and Emirati envoys joined a new round of post-ceasefire talks in Vienna on Tuesday, pressing Iran to accept expanded IAEA monitoring as a condition for sanctions relief and reconstruction financing."
 ---
 

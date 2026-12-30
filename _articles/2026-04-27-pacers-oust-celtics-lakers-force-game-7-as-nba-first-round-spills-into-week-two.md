@@ -6,6 +6,7 @@ lastUpdated: 2026-04-27 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Indiana eliminated the top-seeded Boston Celtics in five games at TD Garden, the Lakers survived in Phoenix to force a decisive Game 7, and three first-round series will now run into next week, pushing the NBA's conference semifinal schedule back."
 ---
 

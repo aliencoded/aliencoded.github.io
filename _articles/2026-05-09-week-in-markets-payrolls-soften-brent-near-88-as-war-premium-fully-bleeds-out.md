@@ -6,6 +6,7 @@ lastUpdated: 2026-05-09 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A softer April payrolls print, another step lower in crude and a string of forgiving earnings sent Wall Street to within a whisker of its February record, closing a week that effectively erased what was left of the Iran war risk premium."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, asia, labor, may-day, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Hundreds of thousands marched in Paris, Berlin, Rome and across Asian capitals on Friday in International Workers' Day demonstrations that braided traditional labor demands with anger over the cost of the Iran war and unease about an accelerating wave of AI-driven job losses."
 correction:
   date: 2026-12-14

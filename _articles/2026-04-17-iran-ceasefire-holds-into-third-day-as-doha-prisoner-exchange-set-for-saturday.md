@@ -6,6 +6,7 @@ lastUpdated: 2026-04-17 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, ceasefire, diplomacy, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The Iran-Israel ceasefire passed its third full day Friday despite two minor violations, as Qatari mediators announced a prisoner exchange in Doha Saturday that will include the remains of fallen U.S. service members."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-09 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, flooding, brazil, south-america, index]
 image: https://images.unsplash.com/photo-1594760467013-64ac2b80b7d3?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A week of relentless rain across southern Brazil has killed at least 31 people, forced more than 84,000 from their homes and submerged farmland and small towns across the Rio Grande do Sul interior, with the Guaiba River once again rising past historic crest levels in Porto Alegre."
 ---
 

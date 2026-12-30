@@ -6,6 +6,7 @@ lastUpdated: 2026-04-26 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, united-nations, iran-war, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The Security Council on Sunday endorsed the Islamabad ceasefire framework by a 13-0 vote with two abstentions, giving the post-war monitoring effort a legal anchor while exposing the limits of consensus among the great powers."
 ---
 

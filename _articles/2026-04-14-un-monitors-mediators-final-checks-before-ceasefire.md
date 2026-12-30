@@ -6,6 +6,7 @@ lastUpdated: 2026-04-14 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, ceasefire, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Mediators in Islamabad and a U.N. advance team in Muscat worked through the night to finalize observation, deconfliction and verification arrangements before the Iran-Israel ceasefire takes effect at midnight GMT Wednesday."
 ---
 

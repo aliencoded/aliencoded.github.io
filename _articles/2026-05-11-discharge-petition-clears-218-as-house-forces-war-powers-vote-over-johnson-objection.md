@@ -6,6 +6,7 @@ lastUpdated: 2026-05-11 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, midterms, index]
 image: https://images.unsplash.com/photo-1540908390241-82158ab62887?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "House Democrats and a bloc of Republicans pushed the Iran war powers discharge petition past 218 signatures Monday afternoon, triggering the seven-day clock that forces a floor vote no later than May 19 and stripping Speaker Mike Johnson of the scheduling leverage he has used since the Senate cleared the resolution May 1."
 ---
 

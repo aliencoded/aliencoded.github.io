@@ -6,6 +6,7 @@ lastUpdated: 2026-05-02 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, sudan, famine, humanitarian, index]
 image: https://images.unsplash.com/photo-1670641290867-d97debf0e5af?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The IPC formally declared famine in four Sudanese states on Saturday, raising the area under confirmed famine fivefold and prompting U.N. officials to warn that donor attention drifting back from the Iran ceasefire was leaving Sudan's catastrophe critically underfunded."
 ---
 

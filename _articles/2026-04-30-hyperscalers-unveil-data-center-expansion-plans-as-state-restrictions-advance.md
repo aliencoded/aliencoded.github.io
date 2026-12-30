@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, data-centers, energy, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The largest cloud providers detailed multi-billion-dollar data center buildouts, even as new state-level restrictions advanced in Albany and Sacramento."
 correction:
   date: 2026-12-14

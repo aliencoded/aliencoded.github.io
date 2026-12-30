@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, labor, hyperscalers, compensation, index]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Compensation packages for senior AI researchers have surged past $20 million a year at several U.S. hyperscalers, recruiters and pay consultants say, as a record capex cycle reopens a hiring race that had cooled."
 correction:
   date: 2026-12-14

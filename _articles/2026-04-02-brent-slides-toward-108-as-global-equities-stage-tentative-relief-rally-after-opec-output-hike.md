@@ -6,6 +6,7 @@ lastUpdated: 2026-04-02 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, energy, finance, index]
 image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Brent crude fell for a second day toward $108 a barrel and European equities opened firmer on Thursday as traders digested OPEC+'s 1.5 million-barrel output hike, though strategists warned the relief rally remained hostage to the Iran war."
 ---
 

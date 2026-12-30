@@ -6,6 +6,7 @@ lastUpdated: 2026-04-22 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, reconstruction, mine-clearance, index]
 image: https://images.unsplash.com/photo-1594841343391-97ac1b9a950e?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Seven days after the Iran-Israel ceasefire took effect, demining teams are working across border districts in Iran and Iraq as a rising tally of post-conflict casualties from unexploded munitions threatens to slow the return of displaced families."
 ---
 

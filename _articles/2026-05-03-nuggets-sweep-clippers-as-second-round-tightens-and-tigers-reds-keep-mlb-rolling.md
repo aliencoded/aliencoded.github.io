@@ -6,6 +6,7 @@ lastUpdated: 2026-05-03 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, basketball, sports, playoffs, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Denver finished off the Clippers in four games Saturday night while Boston let a 2-0 lead slip to 2-2 in Indianapolis, leaving the NBA's second round split between coasts as Detroit and Cincinnati extended their April leads in baseball."
 ---
 

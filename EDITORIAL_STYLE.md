@@ -111,5 +111,8 @@ It shows at the top of the article and in the log on `/pages/corrections/`.
 ## 7. Before publishing
 
 1. `python3 _scripts/backfill.py validate` passes.
-2. A person has read the article and opened its sources. The ethics page promises this.
-3. Keep the AI note on anything an AI helped draft. Never set `is_llm_generated: false` on it.
+2. A person reads the article and opens its sources whenever possible. The ethics page says we do our best but
+   that not every article is reviewed. Never claim that all of them are.
+3. Older articles marked `unverified:` keep that label until every name, quote and number is confirmed or removed.
+   Finding sources for the main event is not enough. The values are explained in `_includes/unverified-notice.html`.
+4. Keep the AI note on anything an AI helped draft. Never set `is_llm_generated: false` on it.

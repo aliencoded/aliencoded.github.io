@@ -6,6 +6,7 @@ lastUpdated: 2026-04-17 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, ceasefire, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Negotiators in Doha closed final talks Friday on the prisoner exchange that will deliver roughly 40 foreign nationals and the remains of U.S. service members out of Iran on Saturday, in the largest single test of the two-day-old Islamabad ceasefire."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-09 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, middle-east, budget, index]
 image: https://images.unsplash.com/photo-1540908390241-82158ab62887?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The Senate opened floor debate Thursday on the Trump administration's $67.4 billion Iran war supplemental, with a separate war powers resolution from Sens. Kaine, Lee and Murphy on a parallel track that leadership now expects to reach a vote by Friday."
 ---
 

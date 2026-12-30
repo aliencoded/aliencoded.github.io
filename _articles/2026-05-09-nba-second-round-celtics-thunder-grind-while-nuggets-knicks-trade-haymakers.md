@@ -6,6 +6,7 @@ lastUpdated: 2026-05-09 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, playoffs, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Boston tightened its grip on Cleveland and Oklahoma City pulled even with Minnesota on Friday night, as the NBA's conference semifinals settled into the kind of bruising half-court chess that defines deep playoff runs."
 ---
 

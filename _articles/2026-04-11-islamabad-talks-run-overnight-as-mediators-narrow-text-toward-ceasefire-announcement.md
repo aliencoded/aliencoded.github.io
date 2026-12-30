@@ -6,6 +6,7 @@ lastUpdated: 2026-04-11 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, ceasefire, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Pakistani, Saudi and Egyptian mediators worked through the night in Islamabad on a draft joint statement aimed at halting the six-week Iran war, narrowing the text to a handful of unresolved clauses, three officials said Saturday."
 ---
 

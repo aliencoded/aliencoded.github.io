@@ -6,6 +6,7 @@ lastUpdated: 2026-05-05 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Brent crude settled at $92.14 on Monday, its lowest close since February, as a steadier ceasefire and stronger-than-expected first-quarter earnings pushed the S&P 500 back to within striking distance of its pre-war highs."
 ---
 

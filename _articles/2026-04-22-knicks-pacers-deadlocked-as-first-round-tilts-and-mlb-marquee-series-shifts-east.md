@@ -6,6 +6,7 @@ lastUpdated: 2026-04-22 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, basketball, baseball, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The Knicks and Pacers split their first two games at Madison Square Garden as the NBA's first round headed to Indianapolis tied at one apiece, while the Yankees opened a three-game series in Detroit that pairs the American League's two best run differentials."
 ---
 

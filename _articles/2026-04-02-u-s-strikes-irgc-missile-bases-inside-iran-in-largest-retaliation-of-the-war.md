@@ -6,6 +6,7 @@ lastUpdated: 2026-04-02 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, iran, escalation, index]
 image: https://images.unsplash.com/photo-1761789083759-42c4fcb31b7e?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "American warplanes and Tomahawk missiles struck five Islamic Revolutionary Guard Corps missile complexes deep inside Iran overnight, the Pentagon said, in the largest single U.S. operation since fighting began a month ago."
 ---
 

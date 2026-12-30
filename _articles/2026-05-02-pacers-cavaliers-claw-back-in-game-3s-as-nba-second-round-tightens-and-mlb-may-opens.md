@@ -6,6 +6,7 @@ lastUpdated: 2026-05-02 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, mlb, sports, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Indiana and Cleveland trimmed their second-round deficits on home floors Friday night, leaving three of the four NBA semifinals at 2-1 heading into a packed Saturday slate that also brought the first marquee MLB series of May."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-12 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, asean, south-china-sea, philippines, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The Philippines and Vietnam tabled a joint maritime code-of-conduct draft on the opening day of the ASEAN summit, an unusually direct challenge to Beijing as Southeast Asian leaders sought to redirect attention to regional disputes after the Iran war."
 ---
 

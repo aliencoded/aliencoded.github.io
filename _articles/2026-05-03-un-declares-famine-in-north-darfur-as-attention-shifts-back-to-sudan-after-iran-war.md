@@ -6,6 +6,7 @@ lastUpdated: 2026-05-03 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, sudan, humanitarian, index]
 image: https://images.unsplash.com/photo-1670641290867-d97debf0e5af?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The U.N.'s food security body formally declared famine across three localities of North Darfur on Sunday, the first such classification on the African continent in seven years, as donors scramble to redirect attention after months of Iran-war fundraising."
 ---
 

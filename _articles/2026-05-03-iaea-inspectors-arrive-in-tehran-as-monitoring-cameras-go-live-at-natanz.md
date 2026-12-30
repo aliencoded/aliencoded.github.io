@@ -6,6 +6,7 @@ lastUpdated: 2026-05-03 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, diplomacy, iaea, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "An advance team of International Atomic Energy Agency inspectors arrived in Tehran on Sunday and certified the reactivation of surveillance cameras at the Natanz enrichment plant, the first concrete step under the Iran-IAEA accord finalized in Geneva last week."
 ---
 

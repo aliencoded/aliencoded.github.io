@@ -6,6 +6,7 @@ lastUpdated: 2026-05-12 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, sports, playoffs, basketball, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "New York held off a late Indiana surge to take a 3-2 series lead in the Eastern Conference semifinals, with Jalen Brunson scoring 34 and OG Anunoby forcing three turnovers in the final two minutes."
 ---
 

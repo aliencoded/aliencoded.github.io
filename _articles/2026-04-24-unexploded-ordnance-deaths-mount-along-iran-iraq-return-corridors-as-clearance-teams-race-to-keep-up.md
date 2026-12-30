@@ -6,6 +6,7 @@ lastUpdated: 2026-04-24 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, reconstruction, index]
 image: https://images.unsplash.com/photo-1721390017771-78b4c67d9334?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "At least 47 civilians have been killed and more than 130 wounded by unexploded ordnance since the Iran-Israel ceasefire took effect April 15, the U.N. Mine Action Service said Friday, as the pace of refugee returns continued to outrun clearance crews along the Iran-Iraq border belt."
 ---
 

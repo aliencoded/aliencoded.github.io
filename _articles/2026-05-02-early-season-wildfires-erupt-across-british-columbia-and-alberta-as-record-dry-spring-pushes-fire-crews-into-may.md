@@ -6,6 +6,7 @@ lastUpdated: 2026-05-02 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, wildfires, canada, public-health, index]
 image: https://images.unsplash.com/photo-1584820537082-8e19daff36bd?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "More than 110 active wildfires were burning across British Columbia and Alberta on Saturday, with smoke plumes drifting south into Washington, Idaho and Montana, after the driest April on record in the Canadian Prairies set the stage for what officials are calling the earliest serious fire start in a generation."
 ---
 

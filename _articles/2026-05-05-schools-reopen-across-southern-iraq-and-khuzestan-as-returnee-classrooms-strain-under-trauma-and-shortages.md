@@ -6,6 +6,7 @@ lastUpdated: 2026-05-05 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, humanitarian, middle-east, education, post-war-recovery, index]
 image: https://images.unsplash.com/photo-1721390017772-12182f8b685b?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Provincial education ministries in southern Iraq and Iran's Khuzestan province reopened more than 1,800 schools to returning displaced families on Monday, with aid agencies warning that overcrowded rooms, missing teachers and untreated trauma threaten to swamp the rollout."
 ---
 

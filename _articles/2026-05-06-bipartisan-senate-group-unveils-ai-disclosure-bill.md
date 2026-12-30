@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, regulation, congress, energy, index]
 image: https://images.unsplash.com/photo-1691435828932-911a7801adfb?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A bipartisan group of six senators introduced the AI Transparency and Grid Impact Act on Wednesday, pitching mandatory disclosure of frontier training runs and data center load."
 correction:
   date: 2026-12-14

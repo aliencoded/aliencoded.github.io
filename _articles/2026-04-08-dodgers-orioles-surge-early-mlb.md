@@ -6,6 +6,7 @@ lastUpdated: 2026-04-08 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, mlb, baseball, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Six games into the 2026 season, the Dodgers and Orioles share the majors' best record at 5-1, while the Astros and Mets opened with stumbles that have already prompted bullpen reshuffles and pointed questions in clubhouses."
 ---
 

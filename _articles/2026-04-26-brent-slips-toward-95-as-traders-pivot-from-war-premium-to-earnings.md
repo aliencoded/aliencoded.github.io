@@ -6,6 +6,7 @@ lastUpdated: 2026-04-26 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "With the Iran ceasefire holding into its 12th day, oil has unwound most of its March spike and global equities head into a heavy earnings week with a recovered, but skittish, footing."
 ---
 

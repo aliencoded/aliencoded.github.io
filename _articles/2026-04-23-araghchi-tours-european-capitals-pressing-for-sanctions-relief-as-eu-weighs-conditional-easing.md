@@ -6,6 +6,7 @@ lastUpdated: 2026-04-23 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, sanctions, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Iranian Foreign Minister Abbas Araghchi opened a four-capital European tour in Brussels on Thursday, pressing the bloc to begin lifting wartime sanctions as EU foreign ministers prepared a draft framework for conditional, phased easing."
 ---
 

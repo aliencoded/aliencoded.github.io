@@ -6,6 +6,7 @@ lastUpdated: 2026-05-06 09:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Brent slipped within twenty cents of $90 a barrel and U.S. equity futures drifted in tight ranges Wednesday as investors awaited a wave of bellwether earnings, a Bank of England rate decision and Thursday's Fed minutes."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Global equities advanced and crude slipped to a five-week low at Monday's open as investors moved past the Iran war premium and lined up for results from Microsoft, Apple and Nvidia in the busiest stretch of earnings season."
 correction:
   date: 2026-12-14

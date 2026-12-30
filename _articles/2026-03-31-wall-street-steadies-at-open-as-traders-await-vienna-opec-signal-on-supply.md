@@ -6,6 +6,7 @@ lastUpdated: 2026-03-31 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, energy, finance, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "U.S. stocks opened narrowly mixed Tuesday as Brent crude pulled back below $124 a barrel on reports that OPEC+ ministers in Vienna were closing in on a production hike of 1.4 million barrels a day or more."
 ---
 

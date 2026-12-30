@@ -6,6 +6,7 @@ lastUpdated: 2026-04-12 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Foreign ministries from Brussels to Beijing welcomed Sunday's Islamabad ceasefire announcement, but a wave of statements made clear that capitals see the next 72 hours as the real test, with verification, the Houthis and post-war sanctions emerging as immediate flashpoints."
 ---
 

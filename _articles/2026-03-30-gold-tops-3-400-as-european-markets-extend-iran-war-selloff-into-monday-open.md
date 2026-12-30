@@ -6,6 +6,7 @@ lastUpdated: 2026-03-30 09:30:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, energy, finance, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Spot gold surged past $3,400 an ounce and European equities slid more than 2 percent at Monday's open as the Iran war drove a fresh global rotation into safe-haven assets ahead of OPEC+ consultations in Vienna."
 ---
 

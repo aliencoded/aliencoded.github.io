@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, meta, earnings, ai, advertising, index]
 image: https://images.unsplash.com/photo-1691435828932-911a7801adfb?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Meta Platforms raised its full-year capital spending guide by another $9 billion on Wednesday evening, betting that a recovering ad market gives it cover to keep building AI infrastructure at a record pace."
 correction:
   date: 2026-12-14

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-16 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, ceasefire, iran, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A first batch of United Nations monitors took up positions along the Strait of Hormuz on Thursday as mediators in Islamabad and Doha scrambled to contain the earliest violations of the 36-hour-old Iran-Israel ceasefire, including a Houthi missile launch and a rocket fired from Iraq."
 ---
 

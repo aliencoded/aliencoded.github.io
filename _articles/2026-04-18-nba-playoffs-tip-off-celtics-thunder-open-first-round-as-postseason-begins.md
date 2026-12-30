@@ -6,6 +6,7 @@ lastUpdated: 2026-04-18 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The NBA's first round begins Saturday with four Game 1s, top seeds Boston and Oklahoma City opening at home, and a Lakers-Nuggets matchup that survived the play-in chaos as the marquee draw of the opening weekend."
 ---
 

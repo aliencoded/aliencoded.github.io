@@ -6,6 +6,7 @@ lastUpdated: 2026-04-25 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, europe, flooding, danube, index]
 image: https://images.unsplash.com/photo-1594760467013-64ac2b80b7d3?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Surging Danube and Tisza floodwaters drove more than 38,000 people from their homes across Hungary, Slovakia and northern Serbia on Saturday as a week of Alpine snowmelt combined with the heaviest late-April rains in decades to push river gauges to near-record highs."
 ---
 

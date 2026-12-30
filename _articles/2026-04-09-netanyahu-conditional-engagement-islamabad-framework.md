@@ -6,6 +6,7 @@ lastUpdated: 2026-04-09 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, israel, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Israeli Prime Minister Benjamin Netanyahu signaled Thursday that his government would engage 'conditionally and through Washington' with the Islamabad framework, ending an awkward silence and clearing a procedural hurdle that had threatened to stall the mediation."
 ---
 

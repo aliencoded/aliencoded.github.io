@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, safety, regulation, enterprise, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Anthropic on Tuesday released Claude Helios, the first frontier model to ship through the 60-day pre-deployment notification window that five hyperscalers committed to last week, in what executives and regulators alike called an early stress test of the industry's self-policing pact."
 correction:
   date: 2026-12-14

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-01 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Pakistani, Saudi and Egyptian envoys have spent the past 72 hours shuttling between capitals to test whether a narrow opening for Iran talks can be widened, officials in three governments confirmed Wednesday."
 ---
 

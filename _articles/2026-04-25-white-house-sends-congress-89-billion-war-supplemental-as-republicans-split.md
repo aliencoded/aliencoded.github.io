@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, war-costs, midterms, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The Trump administration formally requested $89.4 billion in emergency war-related spending Friday, opening a fight that has split Republicans between hawks who want more and fiscal conservatives demanding offsets before any floor vote."
 correction:
   date: 2026-12-14

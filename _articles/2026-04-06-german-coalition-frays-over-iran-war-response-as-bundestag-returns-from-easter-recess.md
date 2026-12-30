@@ -6,6 +6,7 @@ lastUpdated: 2026-04-06 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, germany, iran-war, refugees, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Germany's governing coalition entered an open dispute on Monday over Berlin's response to the Iran war, with the Social Democrats demanding a cap on military assistance to Israel and a sharp expansion of refugee admissions as the Bundestag returned from its Easter recess."
 ---
 

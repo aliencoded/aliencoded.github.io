@@ -6,6 +6,7 @@ lastUpdated: 2026-05-12 09:05:00 -0500
 author: [MetaCurrents Staff]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
 categories: [articles, business, markets, oil, inflation, index]
+unverified: unchecked
 excerpt: "Brent crude steadied just above $88 a barrel on Tuesday and U.S. equity futures held near record territory as investors looked past a quieter earnings docket toward Wednesday's April inflation print and a closely watched International Energy Agency demand revision."
 ---
 

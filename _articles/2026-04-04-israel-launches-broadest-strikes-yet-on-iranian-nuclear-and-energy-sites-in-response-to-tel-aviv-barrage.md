@@ -6,6 +6,7 @@ lastUpdated: 2026-04-04 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, iran, israel, index]
 image: https://images.unsplash.com/photo-1640693788837-e1903a5fdb95?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Israeli warplanes and standoff munitions hit at least 27 sites across Iran in a sweeping overnight operation that targeted enrichment infrastructure near Natanz, IRGC command nodes and the Bandar Abbas oil-export terminal, officials in Tel Aviv and Tehran said."
 ---
 

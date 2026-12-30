@@ -6,6 +6,7 @@ lastUpdated: 2026-05-07 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, midterms, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A 257-176 House vote established a 10-member bipartisan commission to investigate the conduct of the spring war with Iran, with 39 Republicans crossing the aisle and Speaker Mike Johnson voting present."
 ---
 

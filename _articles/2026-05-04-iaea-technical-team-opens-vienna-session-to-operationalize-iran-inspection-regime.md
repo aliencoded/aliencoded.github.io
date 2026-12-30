@@ -6,6 +6,7 @@ lastUpdated: 2026-05-04 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, iaea, ceasefire, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A joint technical committee convened at IAEA headquarters in Vienna on Monday to write the operating procedures behind the Iran-Israel inspection regime, with the first on-site visit to Natanz tentatively penciled in for May 19."
 ---
 

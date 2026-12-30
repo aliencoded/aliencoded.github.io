@@ -6,6 +6,7 @@ lastUpdated: 2026-05-06 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, health, public-health, middle-east, humanitarian, index]
 image: https://images.unsplash.com/photo-1626695436783-d942d5928174?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Laboratory-confirmed and probable cholera cases along the Iran-Iraq returnee corridor passed 6,000 on Wednesday with at least 71 deaths, the World Health Organization said, as a cross-border vaccination campaign reached the halfway mark of its 1.6 million-dose target."
 ---
 

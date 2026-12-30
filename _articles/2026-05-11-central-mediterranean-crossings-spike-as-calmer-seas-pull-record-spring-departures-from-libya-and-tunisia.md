@@ -6,6 +6,7 @@ lastUpdated: 2026-05-11 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, migration, mediterranean, libya, tunisia, humanitarian, index]
 image: https://images.unsplash.com/photo-1721390017772-12182f8b685b?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Italian and Maltese authorities recorded more than 9,400 central Mediterranean arrivals in the first ten days of May, a four-year high for the period, as calmer seas and easing winds reopened a smuggling corridor that had been throttled for most of the Iran war winter."
 ---
 

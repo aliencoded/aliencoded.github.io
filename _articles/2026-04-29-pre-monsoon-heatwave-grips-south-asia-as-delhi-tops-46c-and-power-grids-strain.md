@@ -6,6 +6,7 @@ lastUpdated: 2026-04-29 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, south-asia, public-health, energy, index]
 image: https://images.unsplash.com/photo-1561470508-fd4df1ed90b2?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A brutal pre-monsoon heatwave pushed temperatures above 46 degrees Celsius across northern India and eastern Pakistan on Wednesday, killing at least 73 people in three days, forcing rolling blackouts in four Indian states and shutting schools from Karachi to Patna."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-12 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, basketball, baseball, playoffs, sports, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Boston punched the first conference-final ticket of the postseason Monday night, sending Cleveland home in five games, while Oklahoma City and Minnesota prepared for a pivotal Game 5 at Paycom Center on Tuesday."
 ---
 

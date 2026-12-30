@@ -6,6 +6,7 @@ lastUpdated: 2026-04-12 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, ceasefire, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Iran and Israel agreed Sunday to halt the six-week war under a ceasefire brokered in Islamabad and set to take effect at 00:00 GMT on April 15, with mediators announcing a four-pillar framework and a 30-day verification window."
 ---
 

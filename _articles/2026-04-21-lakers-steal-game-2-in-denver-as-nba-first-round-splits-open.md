@@ -6,6 +6,7 @@ lastUpdated: 2026-04-21 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, mlb, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "LeBron James and the Los Angeles Lakers stole homecourt from the top-seeded Denver Nuggets on Monday night, evening their first-round series at one game apiece and giving the NBA its most consequential road win of the opening weekend."
 ---
 

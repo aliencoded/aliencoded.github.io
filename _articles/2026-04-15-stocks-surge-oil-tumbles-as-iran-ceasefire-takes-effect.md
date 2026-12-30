@@ -6,6 +6,7 @@ lastUpdated: 2026-04-15 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Global equities staged their sharpest one-day rally in nearly two years and Brent crude shed more than 6% as the Iran-Israel ceasefire formally took effect at midnight GMT, ending six weeks of regional warfare."
 ---
 

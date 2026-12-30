@@ -6,6 +6,7 @@ lastUpdated: 2026-04-30 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, ukraine, russia, eu, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Russian forces drew within three kilometers of Pokrovsk on Thursday as EU ambassadors cleared a long-stalled air-defense tranche for Kyiv, capping six weeks in which Moscow exploited Western preoccupation with the Gulf."
 ---
 

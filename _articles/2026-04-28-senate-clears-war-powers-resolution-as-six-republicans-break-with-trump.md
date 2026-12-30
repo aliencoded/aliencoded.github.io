@@ -6,6 +6,7 @@ lastUpdated: 2026-04-28 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, middle-east, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Senators voted 54-46 Tuesday evening to advance the Kaine-Murphy war powers resolution on Iran, a wider-than-expected bipartisan margin that delivers President Trump the first significant rebuke of his second-term foreign policy and complicates the parallel fight over the $89 billion war supplemental."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-19 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Four more Game 1s tip Sunday, headlined by Oklahoma City's postseason return against Sacramento and a Warriors-Suns nightcap, after the Lakers stole Saturday's marquee opener in Denver and Boston survived a late Bulls push at TD Garden."
 ---
 

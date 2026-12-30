@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Brent crude drifted closer to $95 a barrel on Wednesday as the Iran-Israel ceasefire held into its second week, while Wall Street futures pointed to fresh gains ahead of marquee tech earnings."
 correction:
   date: 2026-12-14

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-17 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, burkina-faso, ecowas, sahel, index]
 image: https://images.unsplash.com/photo-1670641308198-a466142b6b6f?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "West African leaders meeting in Abuja imposed fresh financial restrictions on Ouagadougou and demanded a credible transition timetable, hours after the last French logistics personnel departed northern Burkina Faso."
 ---
 

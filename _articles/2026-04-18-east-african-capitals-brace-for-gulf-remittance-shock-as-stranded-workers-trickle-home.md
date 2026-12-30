@@ -6,6 +6,7 @@ lastUpdated: 2026-04-18 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, east-africa, remittances, gulf, index]
 image: https://images.unsplash.com/photo-1670641290867-d97debf0e5af?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Treasury officials in Nairobi, Addis Ababa and Kampala began modeling a sustained drop in Gulf remittances Saturday as the first repatriation flights brought stranded workers home, threatening current account positions already stretched by the six-week war."
 ---
 

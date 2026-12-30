@@ -6,6 +6,7 @@ lastUpdated: 2026-04-03 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, energy, finance, index]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Brent slipped under $115 a barrel and global equities extended a tentative rebound Friday as traders priced through OPEC+'s 1.5 million-barrel production pledge, even as Hormuz war-risk premiums and Iran-war headlines kept volatility elevated."
 ---
 

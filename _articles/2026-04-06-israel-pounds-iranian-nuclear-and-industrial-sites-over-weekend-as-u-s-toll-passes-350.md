@@ -6,6 +6,7 @@ lastUpdated: 2026-04-06 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, iran, israel, index]
 image: https://images.unsplash.com/photo-1640693788837-e1903a5fdb95?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Israeli warplanes hit a dozen Iranian nuclear, missile and refinery targets over a 60-hour campaign that ended Monday morning, as the cumulative American military death toll in the five-week war crossed 350."
 ---
 

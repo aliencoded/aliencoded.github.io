@@ -6,6 +6,7 @@ lastUpdated: 2026-05-08 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, post-war, diplomacy, index]
 image: https://images.unsplash.com/photo-1761789083759-42c4fcb31b7e?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Supreme Leader Ayatollah Ali Khamenei delivered his first major public address since the April 15 ceasefire on Friday, conditionally blessing the Marseille reconstruction framework while warning that Tehran would treat any U.S. attempt to use disbursements for political leverage as a violation of the truce."
 ---
 

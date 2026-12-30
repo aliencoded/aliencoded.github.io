@@ -6,6 +6,7 @@ lastUpdated: 2026-04-21 09:05:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Global equities edged higher and crude prices slipped to fresh post-ceasefire lows Tuesday as investors entered the busiest week of first-quarter earnings with the Iran ceasefire holding into its seventh day."
 ---
 

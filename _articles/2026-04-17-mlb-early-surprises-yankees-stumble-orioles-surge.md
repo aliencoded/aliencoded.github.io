@@ -6,6 +6,7 @@ lastUpdated: 2026-04-17 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, mlb, baseball, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Two weeks into the Major League Baseball season, the Baltimore Orioles own the American League's best record while the New York Yankees and Los Angeles Dodgers have opened with losing marks, scrambling early playoff projections."
 ---
 

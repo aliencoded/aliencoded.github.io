@@ -6,6 +6,7 @@ lastUpdated: 2026-05-05 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, war-powers, midterms, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "House Republicans split openly Tuesday as Speaker Mike Johnson convened a closed-door conference meeting to corral votes for the $89.4 billion war supplemental and decide whether to schedule a floor vote on the Senate-passed war powers resolution before Memorial Day."
 ---
 

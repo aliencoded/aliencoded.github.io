@@ -6,6 +6,7 @@ lastUpdated: 2026-05-04 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, gulf, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Mediators in Doha closed the first round of framework talks with a chairs' statement Monday that committed Iran to reinstall IAEA cameras at two declared sites within 30 days and set a verification calendar running through August."
 ---
 

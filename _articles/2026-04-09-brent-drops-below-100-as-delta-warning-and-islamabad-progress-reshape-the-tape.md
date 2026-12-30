@@ -6,6 +6,7 @@ lastUpdated: 2026-04-09 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, earnings, index]
 image: https://images.unsplash.com/photo-1678532685208-54acdd41187d?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Crude slipped beneath $100 a barrel for the first time since the Iran war began as Delta cut its outlook and mediators in Islamabad circulated a tighter draft, leaving traders to balance softer growth against a war premium running out of fuel."
 ---
 

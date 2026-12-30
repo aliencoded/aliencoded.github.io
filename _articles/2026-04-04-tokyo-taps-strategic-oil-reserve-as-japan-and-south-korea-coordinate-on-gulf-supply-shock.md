@@ -6,6 +6,7 @@ lastUpdated: 2026-04-04 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, japan, south-korea, energy, iran-war, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Japan ordered the release of 12 million barrels from its national petroleum stockpile on Saturday and opened a joint emergency-supply working group with South Korea, marking the most coordinated response by Northeast Asia's two largest importers since the Iran war began."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-08 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, public-health, south-asia, heatwave, index]
 image: https://images.unsplash.com/photo-1594760467013-64ac2b80b7d3?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A heat dome covering large stretches of northern India and central Pakistan pushed daytime temperatures above 47 degrees Celsius on Friday, with health officials in both countries reporting at least 84 confirmed heat-related deaths since the start of the week and hospitals in Lahore and Lucknow extending emergency triage protocols."
 ---
 

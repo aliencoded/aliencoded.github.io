@@ -6,6 +6,7 @@ lastUpdated: 2026-05-10 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, basketball, sports, playoffs, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Boston outlasted Indiana in a defensive Game 7 at TD Garden and Oklahoma City rode a 44-point night from Shai Gilgeous-Alexander past Minnesota in Paycom Center, completing a conference finals bracket the NBA had not seen in nearly a decade."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-07 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, earnings, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Oil drifted sideways and equities opened mixed Tuesday as traders weighed renewed momentum at the Islamabad mediation track against a heavy slate of bank earnings later in the week and lingering questions about the war's economic toll."
 ---
 

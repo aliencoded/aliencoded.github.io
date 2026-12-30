@@ -35,7 +35,17 @@ Meta Currents is independent. Our coverage is not influenced by sponsors, advert
 <h2 id="ai">How we use AI</h2>
 
 <p>
-We use AI tools to help research, summarize and draft some articles. Every such article is reviewed by a person before publication and is marked "AI-assisted" at the bottom. Articles written entirely by people do not carry that label.
+We use AI tools to help research, summarize and draft some articles. Those articles are marked "AI-assisted" at the bottom. Articles written entirely by people do not carry that label.
+</p>
+
+<p>
+We do our best to have a person review these articles, but not every one is reviewed by a person before it is published. If you find a mistake, please tell us and we will correct it.
+</p>
+
+<h3 id="unverified">Articles marked "Unverified"</h3>
+
+<p>
+In spring 2026 we published AI-written articles without listing their sources. Some of the events, people, quotes and numbers in them may be invented. We are checking them, and those we have not fully confirmed carry an "Unverified" notice that says what we found.
 </p>
 
 <h2>Comments and feedback</h2>

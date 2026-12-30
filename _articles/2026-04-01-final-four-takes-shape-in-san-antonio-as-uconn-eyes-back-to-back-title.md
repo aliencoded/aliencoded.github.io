@@ -6,6 +6,7 @@ lastUpdated: 2026-04-01 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, ncaa, basketball, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "With three days until tipoff at the Alamodome, UConn arrives in San Antonio as the betting favorite, Michigan brings the most efficient offense in the field, Duke leans on freshman scoring, and Tennessee finally breaks a three-decade Final Four drought."
 ---
 

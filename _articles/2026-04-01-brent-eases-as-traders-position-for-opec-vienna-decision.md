@@ -6,6 +6,7 @@ lastUpdated: 2026-04-01 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, opec, middle-east, index]
 image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Crude futures slipped in early trading Wednesday as traders braced for an emergency OPEC+ session in Vienna expected to authorize a sizable production hike, while equity index futures clawed back a sliver of last week's losses."
 ---
 

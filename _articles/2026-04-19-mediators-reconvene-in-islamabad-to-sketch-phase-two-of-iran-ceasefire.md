@@ -6,6 +6,7 @@ lastUpdated: 2026-04-19 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, ceasefire, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Foreign ministers from Pakistan, Saudi Arabia, Egypt, Oman and Qatar opened a second working session in Islamabad on Sunday, tasked with translating the four-day-old Iran-Israel ceasefire into a durable phase-two framework covering sanctions sequencing, naval coordination and monitoring."
 ---
 

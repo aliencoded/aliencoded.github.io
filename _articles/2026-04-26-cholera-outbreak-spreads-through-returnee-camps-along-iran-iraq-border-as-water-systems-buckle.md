@@ -6,6 +6,7 @@ lastUpdated: 2026-04-26 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, health, middle-east, humanitarian, public-health, index]
 image: https://images.unsplash.com/photo-1626695436783-d942d5928174?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Confirmed cholera cases jumped past 1,400 across returnee transit sites in Iran's Ilam province and Iraq's Diyala and Maysan governorates this weekend, the World Health Organization said, as damaged water-treatment plants and overcrowded camps fueled the first large outbreak of the post-ceasefire phase."
 ---
 

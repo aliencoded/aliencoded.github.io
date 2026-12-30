@@ -6,6 +6,7 @@ lastUpdated: 2026-04-05 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, israel, military, index]
 image: https://images.unsplash.com/photo-1640693788837-e1903a5fdb95?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Israeli warplanes struck the Natanz enrichment complex and the Parchin military site in an overnight wave the IDF called its broadest operation of the war, as the U.S. combat death toll climbed toward 330 with two more attacks on bases in Iraq."
 ---
 

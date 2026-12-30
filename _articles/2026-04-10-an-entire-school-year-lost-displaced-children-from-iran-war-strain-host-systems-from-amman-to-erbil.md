@@ -6,6 +6,7 @@ lastUpdated: 2026-04-10 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, education, index]
 image: https://images.unsplash.com/photo-1721390017772-12182f8b685b?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "More than 410,000 school-age children have been pulled out of classrooms across five countries since the Iran war began, UNICEF said Friday, warning that improvised arrangements in host communities were already buckling under the load."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Wall Street futures pointed higher Thursday after Nvidia delivered a clean beat and reiterated its capital plan, capping a megacap earnings stretch that has helped the S&P 500 close in on its February peak."
 correction:
   date: 2026-12-14

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-09 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, ukraine, russia, donetsk, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Russian assault units pushed into Pokrovsk's eastern industrial zone on Friday, prompting Kyiv to announce a phased pullback from the Donetsk logistics hub and exposing how thin Ukraine's defensive depth has worn after a six-week resupply lag."
 ---
 

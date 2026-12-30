@@ -6,6 +6,7 @@ lastUpdated: 2026-04-18 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Qatar-mediated handover in Doha returned roughly 40 detained foreigners and the remains of U.S. service members to Western custody while Iranian and Hezbollah-linked detainees were released, the first major confidence-building step since the April 15 ceasefire."
 ---
 

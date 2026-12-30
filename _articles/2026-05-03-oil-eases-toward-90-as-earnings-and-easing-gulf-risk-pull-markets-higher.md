@@ -6,6 +6,7 @@ lastUpdated: 2026-05-03 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Brent crude has slid below $93 a barrel and U.S. equity futures are pointing higher heading into a heavy week of earnings, as investors take fresh comfort from a holding Gulf ceasefire and softer producer guidance."
 ---
 

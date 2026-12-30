@@ -6,6 +6,7 @@ lastUpdated: 2026-03-30 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, un, index]
 image: https://images.unsplash.com/photo-1721390017772-12182f8b685b?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "UNHCR and WHO issued a joint appeal Monday for $1.4 billion in emergency funding, warning that Lebanese and Jordanian aid systems are buckling under a new wave of displacement from southern Lebanon and western Iraq."
 ---
 

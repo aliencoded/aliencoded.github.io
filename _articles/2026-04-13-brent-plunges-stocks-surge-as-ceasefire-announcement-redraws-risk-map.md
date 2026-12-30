@@ -6,6 +6,7 @@ lastUpdated: 2026-04-13 09:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Asia opened sharply higher and crude tumbled toward $96 as traders priced in Sunday's joint Islamabad statement announcing a ceasefire to take effect Wednesday at midnight GMT."
 ---
 

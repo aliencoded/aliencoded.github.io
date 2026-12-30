@@ -6,6 +6,7 @@ lastUpdated: 2026-05-08 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, monetary-policy, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "U.S. equity futures pushed to a fresh post-ceasefire high Friday morning as a softer April inflation print and an unexpectedly dovish Bank of England statement reinforced the view that the worst of the spring shock is past."
 ---
 

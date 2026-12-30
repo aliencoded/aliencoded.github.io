@@ -6,6 +6,7 @@ lastUpdated: 2026-05-12 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, nuclear, diplomacy, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The UN nuclear watchdog told its Board of Governors that Israeli strikes and emergency inspections have set Iran's enrichment program back by years, while warning that a meaningful quantity of near-weapons-grade uranium remains unaccounted for."
 ---
 

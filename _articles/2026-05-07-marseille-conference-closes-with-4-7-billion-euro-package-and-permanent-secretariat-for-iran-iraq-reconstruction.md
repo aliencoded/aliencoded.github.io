@@ -6,6 +6,7 @@ lastUpdated: 2026-05-07 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, reconstruction, iran-war, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The Marseille reconstruction conference closed Thursday with a 4.7-billion-euro headline package, a permanent secretariat housed in Aix-en-Provence, and a four-track work program that for the first time placed Iranian and Israeli envoys inside the same signed document."
 ---
 

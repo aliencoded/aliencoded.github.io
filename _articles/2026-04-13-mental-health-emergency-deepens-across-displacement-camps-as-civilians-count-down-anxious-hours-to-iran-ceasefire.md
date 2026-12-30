@@ -6,6 +6,7 @@ lastUpdated: 2026-04-13 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, mental-health, displacement, index]
 image: https://images.unsplash.com/photo-1721390017771-78b4c67d9334?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Aid agencies warned Monday that the 72-hour gap between the Islamabad ceasefire announcement and its scheduled Wednesday start was producing a sharp spike in acute anxiety and trauma cases across displacement sites, with last-minute strikes shaking civilians who had begun, briefly, to hope."
 ---
 

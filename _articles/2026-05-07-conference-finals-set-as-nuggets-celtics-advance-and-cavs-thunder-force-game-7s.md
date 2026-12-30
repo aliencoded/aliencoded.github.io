@@ -6,6 +6,7 @@ lastUpdated: 2026-05-07 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, basketball, sports, playoffs, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Denver and Boston punched their tickets to the conference finals this week, while Cleveland and Oklahoma City staved off elimination on the road to force Game 7s and delay the bracket's completion into the weekend."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-20 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, ukraine, russia, eu, index]
 image: https://images.unsplash.com/photo-1530521954074-e64f6810b32d?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "With the Iran-Israel ceasefire holding into its sixth day, European capitals raced to rebuild bandwidth for Ukraine on Monday as Russian forces intensified pressure along a 40-kilometer stretch of the eastern front."
 ---
 

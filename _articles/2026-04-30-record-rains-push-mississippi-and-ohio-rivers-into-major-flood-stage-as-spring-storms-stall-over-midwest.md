@@ -6,6 +6,7 @@ lastUpdated: 2026-04-30 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, weather, united-states, flooding, index]
 image: https://images.unsplash.com/photo-1594760467013-64ac2b80b7d3?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A near-stationary front dumped more than a foot of rain across parts of Missouri, Illinois and Kentucky over four days, sending the Mississippi and Ohio rivers into major flood stage and prompting mandatory evacuations in nine counties."
 ---
 

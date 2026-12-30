@@ -6,6 +6,7 @@ lastUpdated: 2026-05-05 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, ukraine, russia, eu, index]
 image: https://images.unsplash.com/photo-1561101904-da649fcbf03f?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Russian forces declared the eastern Donetsk town of Toretsk fully under their control on Tuesday, prompting Ukraine to commit fresh reserves to neighboring Kostiantynivka and pushing EU foreign ministers to authorize an emergency air-defense package within 72 hours."
 ---
 

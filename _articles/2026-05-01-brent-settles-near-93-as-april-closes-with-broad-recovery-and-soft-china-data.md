@@ -6,6 +6,7 @@ lastUpdated: 2026-05-01 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Wall Street finished April with its best monthly performance since November as Brent crude slid to a fresh post-ceasefire low near $93, even as a softer Chinese factory print and cautious hyperscaler guidance kept Friday's tone in check."
 ---
 

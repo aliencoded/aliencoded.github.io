@@ -6,6 +6,7 @@ lastUpdated: 2026-03-31 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, ncaa, basketball, mlb, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Coaches from Duke, Michigan, Tennessee and UConn faced reporters in San Antonio on Tuesday as the Alamodome opened for closed walkthroughs, while baseball clubs completed final travel ahead of Thursday's Opening Day slate."
 ---
 

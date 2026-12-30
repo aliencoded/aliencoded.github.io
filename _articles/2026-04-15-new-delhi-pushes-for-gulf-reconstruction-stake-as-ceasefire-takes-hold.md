@@ -6,6 +6,7 @@ lastUpdated: 2026-04-15 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, india, diplomacy, reconstruction, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Hours after the Iran-Israel ceasefire took effect, India dispatched senior envoys to four Gulf capitals to press its case for energy contracts, reconstruction work and labor agreements that have favored other regional players."
 ---
 

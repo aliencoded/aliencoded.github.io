@@ -6,6 +6,7 @@ lastUpdated: 2026-04-13 12:00:00 -0500
 author: [MetaCurrents Staff]
 image: https://images.unsplash.com/photo-1649457741403-afc8160a1280?q=80&w=1600&auto=format&fit=crop
 categories: [articles, us, congress, war-powers, middle-east, white-house, index]
+unverified: unchecked
 excerpt: "The White House on Monday urged Senate negotiators to strip a Sept. 30 combat cutoff from the $67.4 billion Iran war supplemental, arguing the weekend's ceasefire announcement had made the deadline both unnecessary and destabilizing as the truce approaches."
 ---
 

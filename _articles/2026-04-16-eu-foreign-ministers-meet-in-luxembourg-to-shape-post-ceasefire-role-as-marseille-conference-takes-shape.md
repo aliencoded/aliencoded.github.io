@@ -6,6 +6,7 @@ lastUpdated: 2026-04-16 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, diplomacy, iran-war, reconstruction, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "European foreign ministers gathered in Luxembourg on Thursday to settle the bloc's posture toward a ceasefire it had no hand in brokering, agreeing on a verification contribution, a refugee framework and a Marseille reconstruction conference set for May."
 ---
 

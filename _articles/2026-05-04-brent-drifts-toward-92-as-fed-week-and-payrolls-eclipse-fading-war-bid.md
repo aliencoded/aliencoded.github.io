@@ -6,6 +6,7 @@ lastUpdated: 2026-05-04 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, fed, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Global equities edged into the new week within striking distance of pre-war highs as Brent crude slipped to a fresh three-month low and traders braced for a Federal Reserve meeting and Friday's April jobs report that will likely set the tone through Memorial Day."
 ---
 

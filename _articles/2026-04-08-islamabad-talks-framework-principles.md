@@ -6,6 +6,7 @@ lastUpdated: 2026-04-08 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Pakistani, Saudi and Egyptian mediators handed Tehran and Washington a draft document outlining 'framework principles' for halting the Iran war, as a second day of substantive talks in Islamabad raised hopes of a conditional ceasefire."
 ---
 

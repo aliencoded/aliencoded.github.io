@@ -6,6 +6,7 @@ lastUpdated: 2026-04-07 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, israel, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Iran's foreign minister told mediators in Islamabad on Tuesday that Tehran could accept a conditional halt to strikes if a phased verification mechanism is agreed, the first explicit movement from the Iranian side since the war began."
 ---
 

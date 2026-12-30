@@ -6,6 +6,7 @@ lastUpdated: 2026-04-13 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, ceasefire, index]
 image: https://images.unsplash.com/photo-1761789083759-42c4fcb31b7e?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A burst of last-minute attacks rattled the Iran-Israel ceasefire framework Monday, even as mediators in Islamabad insisted the Wednesday halt remains on track and both governments publicly reaffirmed the timetable."
 ---
 

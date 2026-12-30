@@ -6,6 +6,7 @@ lastUpdated: 2026-04-12 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Four Eastern Conference seedings and three Western Conference slots remain undecided heading into the NBA's final Sunday slate, with the league's play-in tournament opening Tuesday in Indianapolis and Los Angeles."
 ---
 

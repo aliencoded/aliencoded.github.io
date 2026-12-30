@@ -6,6 +6,7 @@ lastUpdated: 2026-04-06 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Pakistan, Saudi Arabia and Egypt jointly released a four-page set of framework principles in Islamabad on Monday, asking Iran and Israel to respond within ten days as the war entered its sixth week."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-02 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, iran, displacement, index]
 image: https://images.unsplash.com/photo-1721390017771-78b4c67d9334?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Iranian Red Crescent figures released Thursday put internal displacement at roughly 1.1 million people, with neighborhoods around Isfahan and Bushehr emptying as Israeli strikes on nuclear-adjacent industrial sites continue."
 ---
 

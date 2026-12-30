@@ -6,6 +6,7 @@ lastUpdated: 2026-05-12 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, war-powers, midterms, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Senate Appropriations reported the $94.1 billion war supplemental to the floor on a 23-5 vote Tuesday after a bruising hearing in which Veterans Affairs Secretary Patrick Hagan acknowledged a backlog of more than 11,000 unresolved post-deployment claims from the Iran campaign."
 ---
 

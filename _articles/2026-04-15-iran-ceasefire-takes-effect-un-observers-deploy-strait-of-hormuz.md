@@ -6,6 +6,7 @@ lastUpdated: 2026-04-15 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, ceasefire, diplomacy, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A six-week war between Iran and an Israeli-American coalition paused at 00:00 GMT Wednesday under terms brokered in Islamabad, with U.N. observers deploying along the Strait of Hormuz as the first day held without major incident."
 ---
 

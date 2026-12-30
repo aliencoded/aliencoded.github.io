@@ -6,6 +6,7 @@ lastUpdated: 2026-04-18 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, refugees, humanitarian, reconstruction, index]
 image: https://images.unsplash.com/photo-1721390017772-12182f8b685b?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Three days after the ceasefire took effect, the first organized convoys of displaced families began moving back toward Iranian border provinces and southern Iraq, even as aid agencies cautioned that returns were running ahead of conditions on the ground."
 ---
 

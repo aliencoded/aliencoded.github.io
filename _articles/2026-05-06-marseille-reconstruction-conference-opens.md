@@ -6,6 +6,7 @@ lastUpdated: 2026-05-06 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, reconstruction, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Delegates from more than 60 nations gathered at Marseille's Palais du Pharo on Wednesday to launch a two-day donor conference aimed at raising $84 billion for Iran, Iraq and Yemen reconstruction, with European hosts pressing Gulf states for the bulk of the commitments."
 ---
 

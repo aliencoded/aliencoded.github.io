@@ -6,6 +6,7 @@ lastUpdated: 2026-04-28 15:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, apple, earnings, ai, supply-chain, index]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Apple beat fiscal second-quarter estimates on services strength and record India production even as Greater China iPhone revenue slid for a sixth straight quarter, and Tim Cook used the call to outline the company's first detailed defense of its hybrid on-device AI strategy."
 ---
 

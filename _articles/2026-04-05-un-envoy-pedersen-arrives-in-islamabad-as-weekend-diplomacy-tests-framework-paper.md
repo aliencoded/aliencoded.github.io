@@ -6,6 +6,7 @@ lastUpdated: 2026-04-05 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "U.N. regional envoy Geir Pedersen landed in Islamabad on Sunday for consultations with Pakistani, Saudi and Egyptian mediators as the weekend's diplomacy turned to whether a short framework paper could hold across capitals."
 ---
 

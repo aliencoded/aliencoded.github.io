@@ -6,6 +6,7 @@ lastUpdated: 2026-05-04 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, burkina-faso, ecowas, sahel, index]
 image: https://images.unsplash.com/photo-1670641308198-a466142b6b6f?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "West African leaders gave Ouagadougou's junta six weeks to publish a binding electoral calendar, the bloc's sharpest move yet against the Sahel breakaway states amid worsening insurgent violence."
 ---
 

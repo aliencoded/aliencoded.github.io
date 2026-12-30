@@ -6,6 +6,7 @@ lastUpdated: 2026-04-24 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Lower seeds stole two of the first four games in the opening round of the NBA playoffs this week, while early MLB standings reshuffled expectations across both leagues after a frantic three weeks of regular-season play."
 ---
 

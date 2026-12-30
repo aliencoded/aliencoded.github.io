@@ -6,6 +6,7 @@ lastUpdated: 2026-04-09 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, north-korea, security, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Pyongyang launched three medium-range ballistic missiles eastward from a coastal site early Thursday, the first daylight test in nearly two years and a provocation that allied officials read as an attempt to exploit Washington's preoccupation with the Iran war."
 ---
 

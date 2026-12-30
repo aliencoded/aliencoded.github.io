@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, earnings, hyperscalers, capex, index]
 image: https://images.unsplash.com/photo-1680992044138-ce4864c2b962?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Microsoft, Alphabet and Meta Platforms collectively guided to more than $215 billion in 2026 data-center capital spending this week, raising their pre-war commitments."
 correction:
   date: 2026-12-14

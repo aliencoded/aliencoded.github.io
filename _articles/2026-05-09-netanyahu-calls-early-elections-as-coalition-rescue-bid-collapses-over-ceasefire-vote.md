@@ -6,6 +6,7 @@ lastUpdated: 2026-05-09 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, israel, post-war, elections, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Prime Minister Benjamin Netanyahu announced early Israeli elections in a Saturday night address from Jerusalem after a two-week effort to draw the National Unity bloc into a wartime cabinet collapsed over the Islamabad framework and a looming Knesset confidence vote."
 ---
 

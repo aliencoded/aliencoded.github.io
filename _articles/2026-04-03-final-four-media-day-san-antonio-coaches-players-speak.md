@@ -6,6 +6,7 @@ lastUpdated: 2026-04-03 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, ncaa, basketball, sports, final-four, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Coaches and players from UConn, Tennessee, Michigan and Duke took the podium in San Antonio on Friday, with the Huskies' senior backcourt projecting calm and the three challengers all leaning on the word everyone hates to hear: underdog."
 ---
 

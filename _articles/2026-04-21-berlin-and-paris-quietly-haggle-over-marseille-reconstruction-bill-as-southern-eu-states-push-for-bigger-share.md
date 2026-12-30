@@ -6,6 +6,7 @@ lastUpdated: 2026-04-21 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, eu, reconstruction, iran-war, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "European negotiators have begun pre-Marseille bargaining over how to divide a reconstruction package now expected to exceed three billion euros, with Italy, Greece and Spain pressing for a fairer accounting of war costs already borne."
 ---
 

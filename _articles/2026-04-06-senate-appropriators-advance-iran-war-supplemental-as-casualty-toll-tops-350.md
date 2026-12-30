@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, middle-east, budget, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Senate appropriators moved the $67.4 billion Iran war supplemental out of committee Monday on a 19-9 vote, even as the U.S. service-member death toll passed 350 and lawmakers in both parties pressed for a binding vote on war authority."
 correction:
   date: 2026-12-14

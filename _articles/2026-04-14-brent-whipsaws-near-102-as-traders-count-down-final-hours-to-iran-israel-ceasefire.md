@@ -6,6 +6,7 @@ lastUpdated: 2026-04-14 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, earnings, index]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Crude oscillated in a four-dollar band and global equities traded mixed Tuesday as traders weighed the overnight ballistic salvo from Iran and an Israeli strike on a Khorasan enrichment site against a ceasefire clock now inside its final 15 hours."
 ---
 

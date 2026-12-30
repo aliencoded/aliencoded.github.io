@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, california, regulation, energy, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A California Senate committee advanced SB 1142 on a 9-4 vote Friday, imposing an 18-month pause on new hyperscale AI data centers."
 correction:
   date: 2026-12-14

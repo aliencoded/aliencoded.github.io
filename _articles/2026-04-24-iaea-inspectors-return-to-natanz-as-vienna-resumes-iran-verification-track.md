@@ -6,6 +6,7 @@ lastUpdated: 2026-04-24 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, nuclear, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "International atomic inspectors set foot inside Iran's bombed Natanz complex Friday for the first time since the war began, as Vienna talks restarted a verification track that diplomats called the most fragile pillar of the nine-day-old ceasefire."
 ---
 

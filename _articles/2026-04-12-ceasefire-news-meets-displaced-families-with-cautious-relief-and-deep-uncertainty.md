@@ -6,6 +6,7 @@ lastUpdated: 2026-04-12 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, displacement, index]
 image: https://images.unsplash.com/photo-1721390017772-12182f8b685b?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Word of the Islamabad ceasefire reached displacement camps from Erbil to the Bekaa within minutes Sunday, but aid workers said relief among the more than four million people uprooted by six weeks of war was tempered by fear of a fragile pause and a long road home."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-16 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, mlb, baseball, sports, nba, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Detroit's surprise opening fortnight stretched to 11-3 on Wednesday, holding pace with the Yankees and Padres at the top of the majors. In the NBA, the West's last two play-in seeds remained unsettled with two games left in the regular season."
 ---
 

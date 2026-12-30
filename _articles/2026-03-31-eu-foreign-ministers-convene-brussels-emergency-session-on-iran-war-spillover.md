@@ -6,6 +6,7 @@ lastUpdated: 2026-03-31 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, diplomacy, energy, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "European Union foreign ministers gathered in Brussels for an emergency session on the Iran war's economic and humanitarian spillover, agreeing on a coordinated evacuation framework and a fresh package of energy contingency measures for the bloc's most exposed members."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-03-30 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, qatar, humanitarian-corridors, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Qatar formally joined the Turkey-mediated Islamabad talks Monday as an observer, presenting a draft proposal for humanitarian corridors and a parallel prisoner-issues track as China endorsed the framework from Beijing."
 ---
 

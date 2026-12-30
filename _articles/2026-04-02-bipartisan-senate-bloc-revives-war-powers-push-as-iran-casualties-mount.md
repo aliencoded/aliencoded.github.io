@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, middle-east, index]
 image: https://images.unsplash.com/photo-1540908390241-82158ab62887?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A bipartisan group of senators introduced a War Powers resolution Thursday seeking to limit the president's authority to expand U.S. military operations in the Iran conflict, citing mounting American casualties and the absence of a formal authorization."
 correction:
   date: 2026-12-14

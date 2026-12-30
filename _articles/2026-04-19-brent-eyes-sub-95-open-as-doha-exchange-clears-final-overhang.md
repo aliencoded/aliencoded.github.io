@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Crude futures and global equity contracts pointed to a calm Asian session open Sunday evening after Saturday's prisoner exchange in Doha removed what traders had treated as the last meaningful headline risk in the Iran-Israel ceasefire."
 correction:
   date: 2026-12-14

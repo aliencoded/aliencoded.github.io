@@ -6,6 +6,7 @@ lastUpdated: 2026-04-30 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, playoffs, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Denver and Boston each grabbed 2-0 series leads on Wednesday night as the NBA's conference semifinals opened, while Oklahoma City and Cleveland salvaged splits to head home tied with their higher-seeded opponents."
 ---
 

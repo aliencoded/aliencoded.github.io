@@ -6,6 +6,7 @@ lastUpdated: 2026-04-15 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, white-house, congress, iran-war, middle-east, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Hours after the Iran-Israel ceasefire took effect at midnight GMT, President Trump claimed a foreign-policy victory in an East Room address while House Democrats filed a privileged resolution demanding an independent commission on the six-week war."
 ---
 

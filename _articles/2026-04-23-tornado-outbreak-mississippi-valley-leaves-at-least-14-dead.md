@@ -6,6 +6,7 @@ lastUpdated: 2026-04-23 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, weather, severe-storms, index]
 image: https://images.unsplash.com/photo-1561470508-fd4df1ed90b2?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A sprawling line of supercells tore through eastern Arkansas and western Tennessee overnight, killing at least 14 people and reducing parts of two small towns to debris fields, emergency officials said Thursday."
 ---
 

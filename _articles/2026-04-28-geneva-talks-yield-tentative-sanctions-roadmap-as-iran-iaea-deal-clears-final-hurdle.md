@@ -6,6 +6,7 @@ lastUpdated: 2026-04-28 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, iran, sanctions, diplomacy, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Negotiators in Geneva on Monday produced a draft framework for phased sanctions relief tied to Iranian compliance with inspections, while Tehran and the IAEA finalized terms for the agency's return to nuclear sites untouched by Israeli strikes."
 ---
 

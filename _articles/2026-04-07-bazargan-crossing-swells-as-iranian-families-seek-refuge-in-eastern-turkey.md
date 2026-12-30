@@ -6,6 +6,7 @@ lastUpdated: 2026-04-07 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, turkey, index]
 image: https://images.unsplash.com/photo-1626695436783-d942d5928174?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Turkey said Tuesday that nearly 38,000 Iranians had entered through the Bazargan border post since the war began, with eastern provinces opening overflow shelters as medical evacuees and pensioners arrive alongside families from the industrial belt."
 ---
 

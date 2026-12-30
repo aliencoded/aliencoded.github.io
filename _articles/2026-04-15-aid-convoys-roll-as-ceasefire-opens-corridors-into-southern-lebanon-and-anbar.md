@@ -6,6 +6,7 @@ lastUpdated: 2026-04-15 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, aid-corridors, index]
 image: https://images.unsplash.com/photo-1626695436783-d942d5928174?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The first U.N.-coordinated aid convoys crossed into southern Lebanon and western Iraq within hours of the Iran ceasefire taking effect Wednesday, as agencies raced to stabilize more than four million displaced people and to assess return corridors that have been closed for weeks."
 ---
 

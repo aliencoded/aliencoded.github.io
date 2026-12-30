@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, white-house, congress, middle-east, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Hours after negotiators in Islamabad announced a ceasefire to end the six-week Iran war, the Sunday talk-show circuit became a battleground over credit, casualties and what comes next for U.S. policy in the Gulf."
 correction:
   date: 2026-12-14

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-25 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, ceasefire, reconstruction, diplomacy, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Ten days into the Iran-Israel ceasefire, United Nations monitors reported the truce was largely holding even as preliminary damage estimates topped $180 billion across four countries and negotiators in Doha pushed for a more durable framework."
 ---
 

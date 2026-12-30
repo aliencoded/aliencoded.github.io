@@ -59,6 +59,8 @@ layout: default
   </aside>
   {% endif %}
 
+  {% if page.unverified %}{% include unverified-notice.html %}{% endif %}
+
   {% if page.image %}
     <div class="image-watermark">
       <img class="post-image" src="{{ page.image | relative_url }}" alt="" loading="eager">

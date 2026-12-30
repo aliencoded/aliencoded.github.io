@@ -6,6 +6,7 @@ lastUpdated: 2026-03-30 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, military, iraq, escalation, index]
 image: https://images.unsplash.com/photo-1728320696422-74eff3ea0a21?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A predawn barrage of Iranian ballistic missiles and drones struck Ain al-Asad airbase in western Iraq on Monday, killing at least nine American service members and wounding more than 40 in what U.S. officials called the deadliest single attack of the month-old war."
 ---
 

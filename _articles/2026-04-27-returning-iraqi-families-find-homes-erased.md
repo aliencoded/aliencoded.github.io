@@ -6,6 +6,7 @@ lastUpdated: 2026-04-27 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, reconstruction, index]
 image: https://images.unsplash.com/photo-1721390017772-12182f8b685b?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Twelve days after the ceasefire took hold, returning Iraqi and Iranian families are confronting flattened neighborhoods and overwhelmed aid corridors, as UN agencies warn that the post-war humanitarian bill is rising faster than donor pledges."
 ---
 

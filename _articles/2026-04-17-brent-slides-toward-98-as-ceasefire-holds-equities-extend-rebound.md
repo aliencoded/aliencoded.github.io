@@ -6,6 +6,7 @@ lastUpdated: 2026-04-17 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Crude prices fell for a third straight session and U.S. equity futures pointed higher Friday as traders concluded the Iran-Israel ceasefire was likely to hold, despite scattered violations earlier in the week."
 ---
 

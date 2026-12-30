@@ -6,6 +6,7 @@ lastUpdated: 2026-05-10 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, weather, bangladesh, south-asia, index]
 image: https://images.unsplash.com/photo-1561470508-fd4df1ed90b2?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A powerful pre-monsoon cyclone roared ashore in southern Bangladesh on Sunday with sustained winds above 195 kilometers per hour, after an unprecedented evacuation of more than two million people from the Khulna and Barisal coastal belts shielded the country from what forecasters had warned could be the deadliest storm of the decade."
 ---
 

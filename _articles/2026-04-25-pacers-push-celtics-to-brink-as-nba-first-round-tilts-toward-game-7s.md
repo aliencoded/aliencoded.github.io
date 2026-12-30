@@ -6,6 +6,7 @@ lastUpdated: 2026-04-25 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Indiana moved within one win of bouncing the East's top seed, Phoenix took a 3-2 lead over the Lakers, and four first-round series are heading back to higher seeds for win-or-go-home games, leaving the NBA bracket more unsettled than at any point in a decade."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-23 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, eu, iran-war, reconstruction, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "European foreign ministers meeting in Luxembourg agreed Thursday to contribute up to 60 naval personnel to the UN observer mission in the Strait of Hormuz and to anchor a 2.4 billion euro initial reconstruction package for Iraq and Yemen."
 ---
 

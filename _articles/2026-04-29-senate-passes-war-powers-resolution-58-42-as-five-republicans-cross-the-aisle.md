@@ -6,6 +6,7 @@ lastUpdated: 2026-04-29 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, war-powers, middle-east, index]
 image: https://images.unsplash.com/photo-1649457741403-afc8160a1280?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The Senate voted 58-42 late Tuesday to adopt the Kaine-Murphy war powers resolution rebuking the executive conduct of the six-week Iran war, with five Republicans joining nearly every Democrat in the chamber's first formal verdict on the conflict."
 ---
 

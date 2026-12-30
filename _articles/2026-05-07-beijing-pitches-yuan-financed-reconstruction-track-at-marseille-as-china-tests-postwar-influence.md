@@ -6,6 +6,7 @@ lastUpdated: 2026-05-07 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, china, reconstruction, diplomacy, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "China's vice premier used the Marseille donor conference to unveil a $12 billion yuan-denominated lending facility for Iran and Iraq, a quiet but unmistakable bid to anchor Beijing in a reconstruction architecture being designed largely by European and Gulf capitals."
 ---
 

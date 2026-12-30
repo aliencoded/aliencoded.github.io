@@ -6,6 +6,7 @@ lastUpdated: 2026-04-09 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "With five nights left in the NBA regular season, five seedings across both conferences remain mathematically live, setting up a final stretch that could send the Lakers into a 5-versus-4 showdown with Denver and push the Magic into the East's top six for the first time since 2010."
 ---
 

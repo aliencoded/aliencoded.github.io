@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, earnings, oil, index]
 image: https://images.unsplash.com/photo-1612198273689-b437f53152ca?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "U.S. equity futures wobbled into the cash open Thursday as a mixed batch of overnight earnings underscored that corporate guidance, not the receding Iran-Israel war, has become the dominant input for spring positioning."
 correction:
   date: 2026-12-14

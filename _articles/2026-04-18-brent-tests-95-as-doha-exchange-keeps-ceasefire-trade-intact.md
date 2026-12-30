@@ -6,6 +6,7 @@ lastUpdated: 2026-04-18 09:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Brent crude slid toward $95 a barrel and European bourses opened firmer Saturday as traders priced in a smooth start to the Doha prisoner exchange, the most concrete test yet of the four-day-old Iran ceasefire."
 ---
 

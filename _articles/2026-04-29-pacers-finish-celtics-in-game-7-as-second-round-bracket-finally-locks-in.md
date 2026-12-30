@@ -6,6 +6,7 @@ lastUpdated: 2026-04-29 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Indiana eliminated the defending Eastern Conference champion Celtics in Boston, the league's most chaotic first round in a decade ended after eight days of overtime and Game 7s, and the second-round bracket was set hours before tipoff."
 ---
 

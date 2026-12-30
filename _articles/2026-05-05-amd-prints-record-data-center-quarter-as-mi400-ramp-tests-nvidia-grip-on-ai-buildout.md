@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, earnings, semiconductors, index]
 image: https://images.unsplash.com/photo-1770210217380-d78a69acdc77?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Advanced Micro Devices posted record data-center revenue and lifted full-year guidance after the close Tuesday, citing MI400 accelerator shipments to three of the four largest U.S. cloud providers and a backlog stretching into the back half of 2027."
 correction:
   date: 2026-12-14

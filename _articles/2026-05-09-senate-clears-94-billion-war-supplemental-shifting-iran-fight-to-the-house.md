@@ -6,6 +6,7 @@ lastUpdated: 2026-05-09 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, midterms, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The Senate cleared a $94.6 billion Iran war supplemental late Friday by 67-33, sending to a divided House a package that bundles munitions replenishment with the certification language the White House has spent two weeks trying to strip."
 ---
 

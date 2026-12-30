@@ -6,6 +6,7 @@ lastUpdated: 2026-05-02 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, midterms, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Speaker Mike Johnson gathered his leadership team in the Capitol on Saturday to map a path through three converging Iran-war votes, with the most actively discussed option a single rule pairing the Senate-passed war powers resolution, the Holloway commission and the $89.4 billion supplemental."
 ---
 

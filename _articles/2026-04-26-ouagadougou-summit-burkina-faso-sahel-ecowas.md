@@ -6,6 +6,7 @@ lastUpdated: 2026-04-26 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, sahel, ecowas, index]
 image: https://images.unsplash.com/photo-1670641308198-a466142b6b6f?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Captain Ibrahim Traore convened the leaders of Mali and Niger in Ouagadougou on Sunday to formalize a new Sahel security pact, in a move that further isolates the three juntas from ECOWAS and Paris."
 ---
 

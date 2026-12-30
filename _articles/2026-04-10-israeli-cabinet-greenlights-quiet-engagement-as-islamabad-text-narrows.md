@@ -6,6 +6,7 @@ lastUpdated: 2026-04-10 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, israel, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Israel's security cabinet authorized indirect engagement with the Islamabad mediation track on Friday, clearing the way for U.S. negotiators to relay Israeli positions on verification as the draft text on a conditional halt to the Iran war moved into final language."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-04-29 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, india, iran, energy, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "New Delhi cleared a long-stalled $370 million package for the Chabahar port and signed letters of intent on Iranian crude offtakes, in the clearest sign yet that India intends to use the post-war moment to deepen its commercial footprint in the Gulf."
 ---
 

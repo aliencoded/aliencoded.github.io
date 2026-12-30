@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, semiconductors, supply-chain, asia, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Asian chip and memory suppliers reported a sharp firming of hyperscaler order activity in the forty-eight hours after the Iran ceasefire took effect."
 correction:
   date: 2026-12-14

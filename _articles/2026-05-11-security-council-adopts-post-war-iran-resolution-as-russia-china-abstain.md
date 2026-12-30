@@ -6,6 +6,7 @@ lastUpdated: 2026-05-11 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, united-nations, diplomacy, iran, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The UN Security Council on Monday adopted a resolution codifying the Islamabad ceasefire framework and authorizing the Hormuz observer mission for an initial twelve months, with Russia and China abstaining rather than vetoing."
 ---
 

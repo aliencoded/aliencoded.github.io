@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Crude tested the $100 line on Friday as both Tehran and Washington filed written responses to the Islamabad framework, and global equities pushed toward erasing the war's drawdown despite a Houthi tanker strike overnight."
 correction:
   date: 2026-12-14

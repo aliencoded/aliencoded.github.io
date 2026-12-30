@@ -6,6 +6,7 @@ lastUpdated: 2026-04-04 09:15:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1602056820935-316884c035f8?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Crude continued its retreat from late-March highs as the OPEC+ production hike fed into physical markets, even as fresh strikes in the Gulf kept a war premium baked into the tape."
 ---
 

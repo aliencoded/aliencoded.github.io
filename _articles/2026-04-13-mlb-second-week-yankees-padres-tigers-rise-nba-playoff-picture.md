@@ -6,6 +6,7 @@ lastUpdated: 2026-04-13 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, mlb, baseball, sports, nba, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Two weeks into the 2026 season, the Yankees and Padres own the majors' best records while the Tigers continue a surprise run. The NBA regular season heads into its final week with playoff seeding still unsettled."
 ---
 

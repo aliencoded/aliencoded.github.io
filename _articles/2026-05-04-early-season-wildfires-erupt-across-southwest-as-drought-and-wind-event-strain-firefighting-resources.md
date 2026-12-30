@@ -6,6 +6,7 @@ lastUpdated: 2026-05-04 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, weather, wildfires, united-states, index]
 image: https://images.unsplash.com/photo-1584820537082-8e19daff36bd?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A cluster of fast-moving wildfires fueled by a record-dry winter and a multi-day downslope wind event has burned more than 180,000 acres across Arizona, New Mexico and southern Colorado, forcing evacuations in 14 communities and stretching federal firefighting crews barely a month into the western fire calendar."
 ---
 

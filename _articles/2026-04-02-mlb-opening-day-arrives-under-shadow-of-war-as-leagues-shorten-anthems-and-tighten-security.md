@@ -6,6 +6,7 @@ lastUpdated: 2026-04-02 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, mlb, sports, baseball, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Major League Baseball opened its 2026 season Thursday with sold-out crowds in 15 cities, a leaguewide moment of silence for U.S. service members killed in the Middle East, and visibly heavier security at every gate."
 ---
 

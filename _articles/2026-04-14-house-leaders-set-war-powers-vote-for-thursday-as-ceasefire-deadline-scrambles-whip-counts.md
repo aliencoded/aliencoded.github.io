@@ -6,6 +6,7 @@ lastUpdated: 2026-04-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, middle-east, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "House leaders scheduled a Thursday floor vote on the Senate-passed Iran war powers resolution, setting up an extraordinary clash with the White House just hours after the Islamabad ceasefire is due to take effect."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, ai, ai-moratorium, tech-policy, congress, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The White House circulated its own AI framework while New York and California lawmakers fast-tracked state-level pauses on frontier training."
 correction:
   date: 2026-12-14

@@ -6,6 +6,7 @@ lastUpdated: 2026-03-30 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, ncaa, basketball, mlb, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Duke, Michigan, UConn and Tennessee began arriving in San Antonio on Monday for the NCAA Final Four, while baseball clubs broke spring camp ahead of Thursday's Opening Day, setting up one of the year's busiest sports weeks."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-08 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, index]
 image: https://images.unsplash.com/photo-1649457741403-afc8160a1280?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A bipartisan Senate group unveiled legislation Thursday to tighten the executive branch's authority to wage extended military operations, framing the Iran conflict as the clearest argument for reform since the 2001 AUMF."
 ---
 

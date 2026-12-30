@@ -6,6 +6,7 @@ lastUpdated: 2026-04-30 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, war-costs, supplemental, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The Senate Appropriations Committee opened markup of a $94.1 billion Iran war supplemental Thursday morning, bolting on roughly $4.7 billion in mental health funding and a Senate-confirmed inspector general for reconstruction over administration objections."
 ---
 

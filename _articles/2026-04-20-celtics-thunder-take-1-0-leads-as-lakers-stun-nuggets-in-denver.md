@@ -6,6 +6,7 @@ lastUpdated: 2026-04-20 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Six of the NBA's eight first-round series split their openers over the weekend, but the headline came from Denver, where the eighth-seeded Lakers stole Game 1 from the Nuggets and shifted the West's opening narrative heading into Monday's Game 2 slate."
 ---
 

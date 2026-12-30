@@ -6,6 +6,7 @@ lastUpdated: 2026-04-28 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, basketball, sports, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Indiana eliminated the East's top seed at TD Garden on Monday night, Phoenix forced a Game 7 in Los Angeles against LeBron James and the Lakers, and Detroit's surge to 18-7 cemented an MLB April standings table few analysts saw coming."
 ---
 

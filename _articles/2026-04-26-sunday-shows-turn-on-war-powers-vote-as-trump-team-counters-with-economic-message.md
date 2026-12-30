@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, white-house, war-powers, middle-east, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "With a Senate war powers vote set for the coming week, the Sunday political shows became the first big stress test of how Washington intends to litigate the Iran war after the shooting stopped."
 correction:
   date: 2026-12-14

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-09 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, gulf, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Iranian Deputy Foreign Minister Majid Takht-Ravanchi landed in Riyadh on Saturday for two days of talks on maritime and border confidence-building measures, the first publicly announced bilateral visit by an Iranian official to the kingdom since the April 15 ceasefire."
 ---
 

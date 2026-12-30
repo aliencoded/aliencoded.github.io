@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, earnings, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Equities posted their strongest week since the Iran war began and Brent shed another $4 as Islamabad inched toward text, leaving Sunday's Asia open as the next major test of a rapidly thinning war-risk premium."
 correction:
   date: 2026-12-14

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-01 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, white-house, midterms, index]
 image: https://images.unsplash.com/photo-1540908390241-82158ab62887?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The Senate passed the Kaine-Lee war powers resolution 58-42 on Friday and advanced an $89.4 billion war supplemental past a procedural hurdle, leaving Speaker Mike Johnson to manage two politically combustible votes before the Memorial Day recess."
 ---
 

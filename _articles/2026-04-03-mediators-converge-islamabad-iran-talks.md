@@ -6,6 +6,7 @@ lastUpdated: 2026-04-03 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Senior envoys from Pakistan, Saudi Arabia and Egypt opened coordinated meetings in Islamabad on Friday in an effort to draw Iran and Israel into structured talks, as the regional war entered its second month."
 ---
 

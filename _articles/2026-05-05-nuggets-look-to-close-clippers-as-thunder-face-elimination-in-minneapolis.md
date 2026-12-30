@@ -6,6 +6,7 @@ lastUpdated: 2026-05-05 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, playoffs, mlb, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Denver hosts the Clippers on Tuesday night with a Western Conference finals berth in reach, while the Thunder travel to Minneapolis facing elimination and the Cavaliers and Bucks set up a winner-take-all Game 7 in Cleveland."
 ---
 

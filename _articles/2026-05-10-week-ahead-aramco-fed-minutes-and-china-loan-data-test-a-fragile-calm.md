@@ -6,6 +6,7 @@ lastUpdated: 2026-05-10 09:10:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1766218329569-53c9270bb305?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Investors enter a make-or-break stretch this week, with Saudi Aramco earnings, the April Fed minutes and fresh Chinese credit data all landing as markets sit within a whisker of erasing the entire wartime drawdown."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, semiconductors, earnings, supply-chain, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Forecasters are walking up second-half estimates for NVIDIA after a flurry of late-quarter orders from cloud providers eager to demonstrate momentum before Microsoft and Alphabet report this week."
 correction:
   date: 2026-12-14

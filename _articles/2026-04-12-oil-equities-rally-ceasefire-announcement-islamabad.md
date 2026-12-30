@@ -6,6 +6,7 @@ lastUpdated: 2026-04-12 09:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, middle-east, index]
 image: https://images.unsplash.com/photo-1651341050677-24dba59ce0fd?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Brent crude tumbled more than 8% in early Asian trade and U.S. equity futures jumped after negotiators in Islamabad announced a ceasefire to take effect April 15, the largest single-session repricing of war risk in six weeks."
 ---
 

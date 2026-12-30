@@ -6,6 +6,7 @@ lastUpdated: 2026-04-14 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, refugees, ceasefire, index]
 image: https://images.unsplash.com/photo-1721390017771-78b4c67d9334?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Hundreds of aid trucks idled at crossings into Iran, Iraq and southern Lebanon on Tuesday as international agencies raced to pre-position supplies for the first hours after the Islamabad ceasefire takes effect at midnight Wednesday."
 ---
 

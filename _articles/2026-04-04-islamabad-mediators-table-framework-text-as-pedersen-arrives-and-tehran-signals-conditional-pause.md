@@ -6,6 +6,7 @@ lastUpdated: 2026-04-04 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Pakistani, Saudi and Egyptian mediators on Saturday formally tabled a five-page framework text in Islamabad and welcomed the UN regional envoy, as Iran's foreign minister signaled openness to a conditional pause in strikes."
 ---
 

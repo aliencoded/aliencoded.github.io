@@ -6,6 +6,7 @@ lastUpdated: 2026-05-07 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, reconstruction, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Iran's Supreme National Security Council voted Thursday to accept the Marseille reconstruction framework in principle, while Saudi and Iranian deputy foreign ministers held an unannounced meeting on the conference sidelines, marking the first publicly acknowledged direct contact between Riyadh and Tehran since the ceasefire."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-06 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, taiwan, china, indo-pacific, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "China's military encircled Taiwan with 71 warplanes and two carrier groups Wednesday in the largest Strait exercise in two years, a show of force Pacific officials read as a deliberate probe of allied bandwidth still absorbed by the Iran war's aftermath."
 ---
 

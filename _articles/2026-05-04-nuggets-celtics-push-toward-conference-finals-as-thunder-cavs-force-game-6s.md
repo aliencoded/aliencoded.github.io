@@ -6,6 +6,7 @@ lastUpdated: 2026-05-04 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, basketball, sports, playoffs, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Denver and Boston moved within one win of their conference finals over the weekend, while Oklahoma City and Cleveland survived elimination scares to stretch their semifinals to a sixth game."
 ---
 

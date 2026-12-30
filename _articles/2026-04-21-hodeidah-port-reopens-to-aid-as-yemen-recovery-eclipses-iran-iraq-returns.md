@@ -6,6 +6,7 @@ lastUpdated: 2026-04-21 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, yemen, refugees, index]
 image: https://images.unsplash.com/photo-1721390017771-78b4c67d9334?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The first relief vessel cleared Hodeidah's outer roadstead Tuesday morning as the U.N. confirmed Yemen's coastal displacement now rivals the entire Iran-Iraq corridor in scale, six weeks after strikes hollowed out a logistics network that took years to build."
 ---
 

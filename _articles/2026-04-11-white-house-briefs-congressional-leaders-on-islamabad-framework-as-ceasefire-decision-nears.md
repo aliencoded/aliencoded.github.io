@@ -7,6 +7,7 @@ author: [MetaCurrents Staff]
 sourceProvider: MetaCurrents Staff
 categories: [articles, us, congress, white-house, iran-war, middle-east, index]
 image: https://images.unsplash.com/photo-1649457741403-afc8160a1280?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Senior administration officials walked the Gang of Eight through the draft Islamabad framework Saturday, telling lawmakers a ceasefire announcement could come within days as war powers critics on Capitol Hill demanded a binding role in any final terms."
 correction:
   date: 2026-12-14

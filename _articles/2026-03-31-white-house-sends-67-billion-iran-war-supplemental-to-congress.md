@@ -6,6 +6,7 @@ lastUpdated: 2026-03-31 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, middle-east, budget, index]
 image: https://images.unsplash.com/photo-1690848012121-4752eaffbf98?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The Trump administration formally transmitted a $67.4 billion emergency supplemental request to Capitol Hill on Tuesday to fund the ongoing Iran war, setting up a politically explosive vote that will collide with the still-unresolved DHS shutdown and a pending House war powers resolution."
 ---
 

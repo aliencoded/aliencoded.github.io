@@ -6,6 +6,7 @@ lastUpdated: 2026-04-26 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, sports, basketball, index]
 image: https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "The first weekend of the NBA postseason delivered a pair of road wins by lower seeds, the strongest playoff television numbers since 2023 and the return of full-capacity crowds following six weeks of wartime restrictions."
 ---
 

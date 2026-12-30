@@ -6,6 +6,7 @@ lastUpdated: 2026-04-03 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, middle-east, humanitarian, iran, health, index]
 image: https://images.unsplash.com/photo-1721390017771-78b4c67d9334?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Iranian hospitals have begun rationing dialysis sessions and pediatric cancer drugs as rolling blackouts and a fifth week of Israeli strikes push the civilian medical system toward what aid groups described Friday as a cascading failure."
 ---
 

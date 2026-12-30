@@ -6,6 +6,7 @@ lastUpdated: 2026-04-22 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, diplomacy, middle-east, iran, iaea, ceasefire, index]
 image: https://images.unsplash.com/photo-1758138258458-64ee0fbdef4c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "International Atomic Energy Agency Director-General Rafael Grossi arrived in Tehran on Wednesday at the head of a fourteen-member inspection team, the agency's first visit to Iran since the ceasefire and its first to nuclear sites struck during six weeks of war."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-01 10:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, ceasefire, diplomacy, iran-war, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Qatari and Pakistani mediators announced a 90-day extension of the Iran-Israel ceasefire on Friday after negotiators broke a two-week deadlock over inspection protocols at three nuclear sites, locking in the longest projected pause in fighting since the war began."
 ---
 

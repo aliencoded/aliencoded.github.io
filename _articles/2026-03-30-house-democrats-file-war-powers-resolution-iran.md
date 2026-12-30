@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, war-powers, middle-east, index]
 image: https://images.unsplash.com/photo-1649457741403-afc8160a1280?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A bloc of House Democrats introduced a privileged war powers resolution Monday demanding a vote within 15 calendar days to end U.S. combat operations against Iran, citing more than 300 American service members wounded since the war's onset."
 correction:
   date: 2026-12-14

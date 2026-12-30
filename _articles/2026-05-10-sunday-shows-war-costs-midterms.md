@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, congress, midterms, white-house, index]
 image: https://images.unsplash.com/photo-1659995880953-f01cb1b3b6d5?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Lawmakers used the Sunday talk circuit to litigate the war's price tag, with both parties testing midterm themes nearly four weeks after the Iran ceasefire took hold."
 correction:
   date: 2026-12-14

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-08 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, europe, ukraine, russia, nato, index]
 image: https://images.unsplash.com/photo-1530521954074-e64f6810b32d?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "European defense ministers meeting at Ramstein pledged a six-month surge of Patriot interceptors, IRIS-T batteries and artillery shells as Russian forces closed to within four kilometers of Pokrovsk's outer defenses."
 ---
 

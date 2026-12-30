@@ -6,6 +6,7 @@ lastUpdated: 2026-05-08 14:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, us, nba, mlb, basketball, sports, playoffs, index]
 image: https://images.unsplash.com/photo-1519766304817-4f37bda74a26?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Indiana shoved Boston to a deciding Game 7 in Indianapolis on Thursday night while Oklahoma City staved off elimination in Minneapolis, leaving two of the NBA's second-round series tied 3-3 with conference final dates already on the calendar."
 ---
 

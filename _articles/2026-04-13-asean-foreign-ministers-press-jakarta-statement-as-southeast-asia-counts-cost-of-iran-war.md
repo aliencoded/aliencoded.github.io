@@ -6,6 +6,7 @@ lastUpdated: 2026-04-13 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, asia, asean, southeast-asia, diplomacy, index]
 image: https://images.unsplash.com/photo-1583654979589-aa7a6053a0d6?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Southeast Asian foreign ministers issued a joint Jakarta statement Monday welcoming the Islamabad ceasefire and pledging coordinated logistics for the return of an estimated 1.4 million regional workers stranded across the Gulf."
 ---
 

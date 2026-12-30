@@ -6,6 +6,7 @@ lastUpdated: 2026-04-28 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, iran, oman, index]
 image: https://images.unsplash.com/photo-1759310610775-b298f34f73aa?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Senior US and Iranian envoys arrived in Muscat on Tuesday for two days of indirect preparatory talks, the highest-level American engagement with Tehran since the April 15 ceasefire took effect."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-05-12 13:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, climate, weather, public-health, south-asia, index]
 image: https://images.unsplash.com/photo-1594760467013-64ac2b80b7d3?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "A stalled upper-level ridge has driven temperatures past 49 C across Pakistan, northwest India and the lower Gulf, with hospitals in three countries reporting more than 1,900 heat-related admissions in 72 hours and Iraqi returnee districts ordering daytime work bans."
 ---
 

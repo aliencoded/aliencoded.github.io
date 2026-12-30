@@ -6,6 +6,7 @@ lastUpdated: 2026-04-27 11:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, geopolitics, middle-east, diplomacy, sanctions, index]
 image: https://images.unsplash.com/photo-1776248783518-400b6d0da64c?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Deputy foreign ministers from eight states reconvened in Muscat on Monday for the first formal round of post-resolution talks, with sanctions sequencing and a second prisoner exchange leading an agenda that diplomats called the hardest yet."
 ---
 

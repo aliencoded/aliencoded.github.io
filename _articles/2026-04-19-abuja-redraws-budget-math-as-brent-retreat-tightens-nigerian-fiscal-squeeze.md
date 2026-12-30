@@ -6,6 +6,7 @@ lastUpdated: 2026-04-19 16:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, global, africa, nigeria, markets, oil, index]
 image: https://images.unsplash.com/photo-1670641290867-d97debf0e5af?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Nigeria's finance ministry began revising its 2026 spending plan over the weekend after Brent crude slid toward $95 a barrel in the wake of the Iran ceasefire, exposing a benchmark price set far above current levels."
 ---
 

@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, business, markets, oil, earnings, index]
 image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Brent crude closed below $90 a barrel for the first time since February as steady ceasefire compliance and strong first-quarter earnings drove the S&P 500 within a percentage point of erasing its wartime losses."
 correction:
   date: 2026-12-14

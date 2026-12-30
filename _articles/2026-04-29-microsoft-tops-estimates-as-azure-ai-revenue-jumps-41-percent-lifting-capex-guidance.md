@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, earnings, hyperscalers, cloud, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Redmond beat on the top and bottom line and raised full-year data center spending to $96 billion, easing investor fears that state pushback would slow AI buildouts."
 correction:
   date: 2026-12-14

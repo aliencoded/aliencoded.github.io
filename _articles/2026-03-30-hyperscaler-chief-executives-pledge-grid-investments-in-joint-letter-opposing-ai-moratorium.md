@@ -6,6 +6,7 @@ lastUpdated: 2026-12-14 12:00:00 -0500
 author: [MetaCurrents Staff]
 categories: [articles, tech, ai, business, energy, infrastructure, index]
 image: https://images.unsplash.com/photo-1680992046626-418f7e910589?q=80&w=1600&auto=format&fit=crop
+unverified: unchecked
 excerpt: "Chief executives of seven major US cloud and AI companies sent a joint letter to Congress Monday opposing the Sanders-Ocasio-Cortez data center moratorium and pledging $42 billion in private grid investment over five years."
 correction:
   date: 2026-12-14
