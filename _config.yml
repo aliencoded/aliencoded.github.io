@@ -101,3 +101,5 @@ sass:
 future: true
 
 verbose: true
+# Dates are Eastern. Without this the build computer uses UTC, and evening stories show the next day.
+timezone: America/New_York
