@@ -49,6 +49,15 @@ jobs:
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
+      - name: Make link-preview pictures for drawn maps and charts
+        # Uses the Chrome already on the runner. If this fails, those pages keep the logo as their preview.
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          npm install --no-save --no-package-lock --prefix "$RUNNER_TEMP/preview" playwright-core@1.66.1
+          NODE_PATH="$RUNNER_TEMP/preview/node_modules" node _scripts/make-preview-images.js _site
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - name: Upload artifact
         # Automatically uploads an artifact from the './_site' directory by default
         uses: actions/upload-pages-artifact@v3
