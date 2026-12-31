@@ -101,6 +101,8 @@ a.nav-group__toggle {
   @media (hover: hover) {
     .nav-group:hover .nav-group__menu { display: block; }
     .nav-group:hover .nav-group__toggle { border-bottom-color: $mc-accent; }
+    // A menu opened with a click or the keyboard wins until the mouse moves to another one
+    .site-nav:has(.is-open) .nav-group:not(.is-open) .nav-group__menu { display: none; }
   }
 }
 

@@ -65,7 +65,7 @@ collections:
   people:
     output: true
   videos:
-    output: true
+    output: false   # cards on /pages/youtube/ link straight to YouTube
 
 # jekyll-feed: source the main /feed.xml from the `articles` collection
 # (the site does not use `_posts`). The empty `posts` feed is parked at

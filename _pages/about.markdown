@@ -6,6 +6,7 @@ pageOrder: 20
 nav: true
 navGroup: utility
 content-category: about
+header_cast: true
 ---
 
 
@@ -39,13 +40,7 @@ Whether you’re exploring international affairs, domestic policy, or social tre
   </div>
 
   <div class="contributor-card">
-    <img src="/assets/images/notpatrick.png" alt="Jane Doe" class="contributor-photo">
-    <h3>Rick</h3>
-    <p>Senior Wombologian.  Rick is known for bold insights and confident misinterpretations, he ensures our content remains both informative and deeply questionable.</p>
-  </div>
-
-  <div class="contributor-card">
-    <img src="/assets/images/anon.png" alt="Jane Doe" class="contributor-photo">
+    <img src="/assets/images/anon.png" alt="" class="contributor-photo">
     <h3>Future Contributor</h3>
     <p>Contact us if you believe in our mission</p>
   </div>
@@ -53,3 +48,4 @@ Whether you’re exploring international affairs, domestic policy, or social tre
   
 </div>
 
+{% include cast.html %}

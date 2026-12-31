@@ -661,15 +661,12 @@
   .search-result:hover { background: rgba(255, 255, 255, 0.04); }
 
   // Cards
-  .card {
-    background: rgba(255, 255, 255, 0.04);
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
-  }
-  .card:hover { box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6); }
+  .card img { background-color: #1a2332; }
+  .sponsor-card { background-color: #1a2332; border-color: rgba(255, 255, 255, 0.1); }
   .card h2 { color: #e8eef5; }
   .card p { color: rgba(232, 238, 245, 0.7); }
   .card-meta { color: rgba(232, 238, 245, 0.55); }
-  .cards-container { --grid-divider: rgba(255, 255, 255, 0.08); }
+  .card:hover h2 { color: $mc-pale; }
 
   // Hero
   .hero-card__title { color: #e8eef5; }
@@ -717,7 +714,6 @@
 
 .card-meta {
   display: flex;
-  justify-content: flex-end;
   align-items: baseline;
   gap: 6px;
 }

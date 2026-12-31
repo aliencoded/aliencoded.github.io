@@ -4,15 +4,9 @@ wide: true
 ---
 <!-- layout of the home  and All Articles -->
 
-{%- if page.title -%}
-  <header class="page-header">
-    <!--remove headers from appearing on page-->
-    <!-- <h1 class="page-title">{{ page.title | escape }}</h1> -->
-  </header>
-{%- endif -%}
-
-
-<h2 class="post-list-heading">{{ page.list_title | default: "" }}</h2>
+<header class="page-header">
+  <h1 class="page-title">{{ page.title | escape }}</h1>
+</header>
 
 <!-- insert content from the actual page def-->
    {{ content }}  

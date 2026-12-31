@@ -1,51 +1,84 @@
 ---
 layout: default
+wide: true
+header_cast: true
 ---
 
-<div class="wrapper">
-  <h1>{{ page.title | default: "All Videos" }}</h1>
+{%- comment -%}
+  The Videos page: a sideways-scrolling row of Shorts, then full episodes. Each file in `_videos/` is one
+  video and links straight to YouTube, newest first. `long: true` puts it under Full episodes.
+  Pictures are the video's own opening, in assets/images/videos/<video_id>.webp.
+{%- endcomment -%}
 
-  <div class="video-grid">
-    {% assign videos = site.videos | sort: "date" | reverse %}
-    {% for video in videos %}
-      <div class="video-card">
-        <a href="{{ video.url | relative_url }}">
-          <!-- Use YouTube thumbnail instead of iframe -->
-          <img src="https://img.youtube.com/vi/{{ video.video_id }}/hqdefault.jpg" alt="{{ video.title }}">
-        </a>
-        <h2><a href="{{ video.url | relative_url }}">{{ video.title }}</a></h2>
-        <p>{{ video.excerpt | strip_html | truncate: 100 }}</p>
-        <p><a class="video-card__youtube" href="https://www.youtube.com/watch?v={{ video.video_id }}" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
-      </div>
-    {% endfor %}
+{%- assign videos = site.videos | sort: "date" | reverse -%}
+{%- assign episodes = videos | where: "long", true -%}
+{%- assign shorts = videos | where_exp: "v", "v.long != true" -%}
+
+<div class="video-head">
+  <div>
+    <h1 class="page-title">{{ page.title | default: "Videos" }}</h1>
+    <p>Satirical news with Rick Kartoshka, who understands none of it. <a href="{{ '/pages/about/#cast' | relative_url }}">Meet the cast</a></p>
   </div>
+  <a class="video-channel" href="https://www.youtube.com/@MetacurrentsOfficial" target="_blank" rel="noopener noreferrer">Our YouTube channel ↗</a>
 </div>
 
-<style>
-.video-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 1.5rem;
-}
-.video-card img {
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
-  transition: filter 0.25s ease;
-}
-.video-card a:hover img {
-  filter: brightness(0.75);
-}
-.video-card h2 {
-  font-size: 1.2rem;
-  margin: 0.5rem 0 0.2rem;
-}
-.video-card p {
-  font-size: 0.9rem;
-  color: #555;
-}
-.video-card a {
-  text-decoration: none;
-  color: inherit;
-}
-</style>
+<section class="video-section" aria-labelledby="shorts-heading">
+  <div class="video-section__head">
+    <h2 id="shorts-heading">Shorts</h2>
+    <div class="video-arrows" hidden>
+      <button type="button" data-step="-1" aria-label="Previous Shorts">←</button>
+      <button type="button" data-step="1" aria-label="More Shorts">→</button>
+    </div>
+  </div>
+  <div class="video-row" tabindex="0" role="group" aria-label="Shorts, scrolls sideways">
+    {% for video in shorts %}
+      <a class="video-card" href="https://www.youtube.com/shorts/{{ video.video_id }}" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/assets/images/videos/' | append: video.video_id | append: '.webp' | relative_url }}" alt="" width="540" height="960"{% if forloop.index > 6 %} loading="lazy"{% endif %}>
+        <h3>{{ video.title | escape }}</h3>
+        <p><time datetime="{{ video.date | date_to_xmlschema }}">{{ video.date | date: "%b %-d, %Y" }}</time></p>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="video-section" aria-labelledby="episodes-heading">
+  <div class="video-section__head"><h2 id="episodes-heading">Full episodes</h2></div>
+  {% if episodes.size > 0 %}
+  <div class="video-grid">
+    {% for video in episodes %}
+      <a class="video-card video-card--long" href="https://www.youtube.com/watch?v={{ video.video_id }}" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/assets/images/videos/' | append: video.video_id | append: '.webp' | relative_url }}" alt="" width="1280" height="720" loading="lazy">
+        <h3>{{ video.title | escape }}</h3>
+        <p><time datetime="{{ video.date | date_to_xmlschema }}">{{ video.date | date: "%b %-d, %Y" }}</time></p>
+      </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="video-soon">Longer news videos are coming soon.</p>
+  {% endif %}
+</section>
+
+<p class="video-note">These videos are satire. The voices are AI.</p>
+
+<script>
+// Arrow buttons for the Shorts row. Swiping, trackpads and the keyboard work without them.
+(function () {
+  const row = document.querySelector('.video-row'), arrows = document.querySelector('.video-arrows');
+  const [back, next] = arrows.querySelectorAll('button');
+  function update() {
+    const end = row.scrollWidth - row.clientWidth;
+    arrows.hidden = end < 4;
+    back.disabled = row.scrollLeft < 4;
+    next.disabled = row.scrollLeft > end - 4;
+  }
+  arrows.addEventListener('click', function (e) {
+    const button = e.target.closest('button');
+    if (!button) return;
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    row.scrollBy({ left: button.dataset.step * row.clientWidth * 0.8, behavior: calm ? 'auto' : 'smooth' });
+  });
+  row.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>

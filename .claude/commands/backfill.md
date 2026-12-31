@@ -26,8 +26,8 @@ recent** missing days. Default to **3 articles per day**. Do not commit or push.
 7. Use images that fit the story and have not been used within two weeks of its date. Start with
    `_data/image_bank.yml`. If nothing fits, find a free Unsplash photo, look at it, and add it there.
    Confirm each returns HTTP 200.
-8. Only one article may have `featured: true`: the strongest story on the newest day. Remove
-   it from the old one, and only if the new one is more recent.
+8. The newest article by `date` always leads the home page. On the newest day, give the strongest
+   story the latest time. Don't write `featured:`, which no longer does anything.
 9. Run `python3 _scripts/backfill.py validate` and fix every failure.
 10. Report a table of date, headline, section and meter result or "not applicable", plus any
     day or story you skipped and why. Remind the user to read each one before publishing.

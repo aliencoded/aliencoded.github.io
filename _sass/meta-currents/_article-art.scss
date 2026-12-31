@@ -92,8 +92,6 @@
 @media (max-width: 600px) { .art-country { display: none; } }
 
 // Same sizes and hover effects as photos
-.wrapper--wide .card .article-art { @media (min-width: 900px) { height: 170px; } }
-.card:hover .article-art { filter: brightness(0.9); }
 .hero-card__image .article-art {
   height: auto;
   aspect-ratio: 16 / 9;

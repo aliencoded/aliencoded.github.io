@@ -22,6 +22,13 @@
     });
   });
 
+  // CSS opens whichever menu the mouse is over, so close one that was opened by a click
+  // as soon as the mouse reaches another item in the row.
+  document.querySelector('.site-nav').addEventListener('mousemove', function (e) {
+    const item = e.target.closest('.nav-group, .nav-single, a.nav-group__toggle');
+    if (item) closeAll(item);
+  });
+
   document.addEventListener('click', function (e) {
     if (!e.target.closest('.nav-group')) closeAll();
   });

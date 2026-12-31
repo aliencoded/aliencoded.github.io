@@ -45,9 +45,9 @@ The SCSS in `_sass/meta-currents/_variables.scss` uses modern Dart Sass module s
 | `articles` | `_articles/` | News articles — the primary content type (~100 files) | `post-layout` |
 | `pages` | `_pages/` | Top-level site pages (sections, about, sponsors). Output to `/pages/:title/`. | `page-card-grid-layout` or `page-layout` |
 | `people` | `_people/` | Biographical pages rendered as event timelines | `person` |
-| `videos` | `_videos/` | YouTube video pages with embed | `video` |
+| `videos` | `_videos/` | One file per YouTube Short (`title`, `video_id`, `date`). Listed on the Videos page, no page of its own | none |
 
-All four have `output: true`. Note `site.posts` is unused — `_posts/` and `_drafts/` contain legacy stubs.
+All but `videos` have `output: true`. Note `site.posts` is unused — `_posts/` and `_drafts/` contain legacy stubs.
 
 ### Routing model
 
@@ -84,14 +84,13 @@ There's also inconsistent casing/punctuation in the corpus (`Asia` vs `asia`, `M
 | Layout | Used by | What it does |
 |---|---|---|
 | `default` | wraps everything | Header (logo + dropdown menus, then utility row with clock, search and theme toggle), footer; loads `assets/js/clock.js` and `assets/js/load-more.js` |
-| `home` | root `index.markdown` | Hero card on top (featured or newest article) + paged grid of the rest |
+| `home` | root `index.markdown` | Hero card on top (the newest article) + paged grid of the rest |
 | `page-card-grid-layout` | section pages | Card grid filtered by `content-category`, wrapped in load-more |
 | `people-card-grid-layout` | people page | Card grid over `site.people`, sorted by date desc |
 | `page-layout` | about, sponsors | Plain content page |
 | `post-layout` | individual articles | Title, date + time-ago, author, category badges, hero image with watermark, content, optional LLM-generated note (suppress with `is_llm_generated: false` in front matter) |
 | `person` | individual people | Renders `events:` array from front matter as a vertical timeline |
-| `video-list` | `_pages/youtube.md` | Grid of all videos with YouTube thumbnails |
-| `video` | individual videos | YouTube embed + description + tags |
+| `video-list` | `_pages/youtube.md` | A sideways-scrolling row of Shorts, then full episodes, all linking to @MetacurrentsOfficial on YouTube. For each new video add a file to `_videos/` and its opening frame as `assets/images/videos/<video_id>.webp`. `long: true` marks a full episode |
 | `home-layout` | nothing | Old minima-style home — dead, do not use |
 
 ### Left/right coverage and media bias
@@ -120,23 +119,23 @@ Rules for scoring are in `ISSUE_SCORING.md`. **Read it before adding or changing
 
 `/backfill` writes articles from real reporting. `_scripts/backfill.py` finds gaps, fetches each day's events from Wikipedia's Current Events portal into `_backfill/` (gitignored), checks panel coverage with GDELT, and validates drafts. `_scripts/backfill_brief.md` is retired because it told agents to invent news.
 
+### Satire cast
+
+The invented characters from our videos are in `_data/cast.yml` and appear on the About page through `_includes/cast.html`. Show them as puppets in their cartoon clothes, never as realistic portraits (the owner's request, December 30, 2026). The header pictures come from the `SiteCast` still in `currents-studio`. Keep the line saying they are invented and AI-made. `header_cast: true` on a page or layout shows their heads in the header (`_includes/header-cast.html`): home, Videos, About and Satire only, never on articles, where a laughing face could sit above a tragedy.
+
 ### Hero card
 
-`_includes/hero-card.html` renders a featured article in a two-column layout (image left, content right; stacked on mobile). The `home` layout picks the hero with this precedence:
-1. First article that has `featured: true` in front matter (sorted by date desc among featured).
-2. Otherwise, the most recent article overall.
-
-To promote an article to the hero slot, add `featured: true` to its front matter. The hero is excluded from the "Latest" grid below it so it doesn't appear twice.
+`_includes/hero-card.html` renders the lead article in a two-column layout (image left, content right; stacked on mobile). The `home` layout always uses the newest article by `date` (time included), skipping retracted ones. This was the owner's choice on December 30, 2026: a pinned article had stayed on top for two weeks. `featured: true` no longer does anything, so don't add it. If several articles share a day, give the lead story the latest time. The hero is excluded from the "Latest" grid below it so it doesn't appear twice.
 
 ### Drawn pictures (`art:`)
 
 An article with no fitting photo can set `art:` instead of `image:`. `assets/js/article-art.js` then draws a map, seat chart, bars, timeline or key number in the reader's browser; nothing is saved. The settings are listed in `_includes/article-art.html`, and every number must come from the article. Colors are in `_sass/meta-currents/_article-art.scss`.
 
-Social networks do not run scripts, so `_scripts/make-preview-images.js` is meant to run after the Jekyll build in the deploy workflow (the step is ready in `_scripts/jekyll-workflow-with-previews.yml`; copy it over `.github/workflows/jekyll.yml` if that has not been done). It photographs each drawing into `_site/assets/previews/` and points that page's `og:image` at it. If it fails, those pages keep the logo as their preview.
+Social networks do not run scripts, so `_scripts/make-preview-images.js` runs after the Jekyll build in the deploy workflow (`.github/workflows/jekyll.yml`). It photographs each drawing into `_site/assets/previews/` and points that page's `og:image` at it. If it fails, those pages keep the logo as their preview.
 
 ### Card hover effect
 
-Card images darken on hover via `filter: brightness(0.75)` with a 0.25s ease transition. Applied to `.card img` (article cards on home + section pages), `.hero-card__image img` (composed with the existing 1.02× scale zoom), and `.video-card img` (inline-styled in `_layouts/video-list.html`). Only the image dims — text, excerpts, and meta are untouched, and the effect never applies to images inside the article body (`post-layout.html` images aren't in a `.card` ancestor). To dial the intensity, adjust the single `0.75` value in three places: two in `_sass/meta-currents/_cards-custom.scss` and one in `_layouts/video-list.html`.
+Pictures darken slightly on hover (`filter: brightness()`): `.card img` and `.hero-card__image img` in `_sass/meta-currents/_cards-custom.scss`, and `.video-card img` in `_videos.scss`. Pictures inside an article body never do.
 
 ### Load-more pattern
 
@@ -182,7 +181,7 @@ Adaptive client-side search.
 - `_base.scss` / `_layout.scss` / `_syntax-highlighting.scss` — inherited from minima, renamed namespace.
 - Custom additions: `_cards-custom.scss`, `_search.scss`, `_site-logo.scss`, `_sponsors.scss`, `_people-timeline.scss`, `_youtube.scss`.
 
-`$content-width: 800px` constrains `.wrapper`. Layouts or pages with `wide: true` in front matter get `.wrapper--wide` (`$wide-width: 1720px`), as do the header and footer. Wide card grids use 3 columns from 900px, 4 from 1200px and 5 from 1600px. Every second column is lowered by `$card-stagger`, set per column count so cards never overlap.
+`$content-width: 800px` constrains `.wrapper`. Layouts or pages with `wide: true` in front matter get `.wrapper--wide` (`$wide-width: 1720px`), as do the header and footer. Card grids are even, never staggered (the owner's request, December 30, 2026): columns are at least 270px wide, pictures are 16:9, and headlines and excerpts are cut to 4 and 2 lines so rows line up.
 
 ### Logo & branding
 
@@ -192,7 +191,7 @@ An attempt to trace the icon into inline SVG was abandoned — the wave geometry
 
 ### Embeds & third-party
 
-- `_includes/youtube.html` — privacy-flag YouTube iframe (used by `video` layout and reusable in articles).
+- `_includes/youtube.html` — privacy-flag YouTube iframe (reusable in articles).
 - `_includes/stock-ticker.html`, `stock-widget.html` — TradingView mini-widgets (QQQ, SPY, BTC).
 - `assets/js/clock.js` — live NY-time clock in the header.
 - `_includes/google-analytics.html`, `disqus_comments.html` — only fire when `JEKYLL_ENV=production` AND the corresponding key is set in `_config.yml` (neither is configured yet).

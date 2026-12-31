@@ -1,0 +1,9 @@
+{%- comment -%}
+  The satire cast peeking over the header line, on wide screens. Decoration only, so screen readers skip it.
+  Shown only where a page or layout sets `header_cast: true`, never on articles: a laughing face
+  must not sit above a serious story.
+{%- endcomment -%}
+<div class="header-cast" aria-hidden="true">
+  {% assign heads = "rick-shocked,desmond-sideeye,sabrina-proud,sandora-laughing" | split: "," %}
+  {% for head in heads %}<img src="{{ '/assets/images/cast/' | append: head | append: '.webp' | relative_url }}" alt="" loading="lazy">{% endfor %}
+</div>

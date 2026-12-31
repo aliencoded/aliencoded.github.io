@@ -1,20 +1,16 @@
 ---
 layout: default
 wide: true
+header_cast: true
 ---
 
 {%- comment -%}
   Home page: hero article on top, then the rest of the articles in a paged grid.
-  Hero source: first article with `featured: true` in front matter, otherwise the newest article.
+  Hero source: always the newest article by date. There is no way to pin an older one.
 {%- endcomment -%}
 
-{%- assign featured = site.articles | where: "featured", true | sort: "date" | reverse -%}
 {%- assign sorted = site.articles | where_exp: "a", "a.retracted != true" | sort: "date" | reverse -%}
-{%- if featured.size > 0 -%}
-  {%- assign hero = featured.first -%}
-{%- else -%}
-  {%- assign hero = sorted.first -%}
-{%- endif -%}
+{%- assign hero = sorted.first -%}
 
 {% if hero %}
   {% include hero-card.html post=hero %}

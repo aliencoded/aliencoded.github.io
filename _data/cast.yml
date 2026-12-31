@@ -1,0 +1,18 @@
+# The invented cast of our satirical videos, shown on the About page (_includes/cast.html).
+# Only made-up characters go here, never caricatures of real people. Pictures: assets/images/cast/<id>.webp
+- id: rick
+  name: "Rick Kartoshka"
+  role: "Anchor"
+  about: "Reads the news every night and understands none of it. Slow, sweet and easily amazed, he takes every word literally."
+- id: sandora
+  name: "Sandora Donguri"
+  role: "Field correspondent"
+  about: "Out in the field with the facts. She does the homework, then has to explain it to Rick."
+- id: desmond
+  name: "Desmond Collard"
+  role: "Co-anchor"
+  about: "The sharp one at the desk. Relaxed, unimpressed, and always ready to tell Rick the truth."
+- id: sabrina
+  name: "Sabrina Rhubarb"
+  role: "Co-anchor"
+  about: "Perfect hair, perfect makeup, and a gift for turning any story back to herself."

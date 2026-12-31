@@ -1,4 +1,5 @@
 <header class="site-header" role="banner">
+  {% if page.header_cast or layout.header_cast %}{% include header-cast.html %}{% endif %}
 
   <div class="wrapper wrapper--wide site-header__row">
     {%- include logo.html -%}

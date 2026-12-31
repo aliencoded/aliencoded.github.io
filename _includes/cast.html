@@ -1,0 +1,15 @@
+{%- comment -%} The satire cast, from _data/cast.yml. The line about AI must stay: these faces look real. {%- endcomment -%}
+<section class="cast" id="cast">
+  <h2>Meet the cast</h2>
+  <p>The stars of our <a href="{{ '/pages/youtube/' | relative_url }}">satirical news videos</a>. They are invented characters, not real people or members of our staff. Their looks and voices are made with AI.</p>
+  <div class="cast__grid">
+    {% for person in site.data.cast %}
+    <div class="cast__card">
+      <img src="{{ '/assets/images/cast/' | append: person.id | append: '.webp' | relative_url }}" alt="{{ person.name | escape }}, an AI-made character" width="640" height="640" loading="lazy">
+      <h3>{{ person.name | escape }}</h3>
+      <p class="cast__role">{{ person.role | escape }}</p>
+      <p>{{ person.about | escape }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
