@@ -121,7 +121,7 @@ Rules for scoring are in `ISSUE_SCORING.md`. **Read it before adding or changing
 
 ### Satire cast
 
-The invented characters from our videos are in `_data/cast.yml` and appear on the About page through `_includes/cast.html`. Show them as puppets in their cartoon clothes, never as realistic portraits (the owner's request, December 30, 2026). The header pictures come from the `SiteCast` still in `currents-studio`. Keep the line saying they are invented and AI-made. `header_cast: true` on a page or layout shows their heads in the header (`_includes/header-cast.html`): home, Videos, About and Satire only, never on articles, where a laughing face could sit above a tragedy.
+The invented characters from our videos are in `_data/cast.yml` and appear on the About page through `_includes/cast.html`. Show them as puppets in their cartoon clothes, never as realistic portraits (the owner's request, December 30, 2026). `_scripts/make-header-cast.py` makes the header pictures from puppet parts in `metacurrents-studio`: hands go over the header line, bodies stay behind it. All four show on wide screens, then Rick and Sandora (under 1160px), then Rick (under 860px), and on phones Rick dangles off the line by one hand, over the top of the page (the owner's request, December 31, 2026). Keep the line saying they are invented and AI-made. `header_cast: true` on a page or layout shows their heads in the header (`_includes/header-cast.html`): home, Videos, About and Satire only, never on articles, where a laughing face could sit above a tragedy.
 
 ### Hero card
 

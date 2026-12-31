@@ -1,9 +1,14 @@
 {%- comment -%}
-  The satire cast peeking over the header line, on wide screens. Decoration only, so screen readers skip it.
+  The satire cast behind the header line, with their hands over it. Four people on wide screens, then Rick and Sandora,
+  then Rick alone, and on phones Rick dangling off the line by one hand, over the top of the page. Decoration only, so screen readers skip it.
   Shown only where a page or layout sets `header_cast: true`, never on articles: a laughing face
-  must not sit above a serious story.
+  must not sit above a serious story. Pictures: _scripts/make-header-cast.py. Styles: _sass/meta-currents/_cast.scss.
 {%- endcomment -%}
 <div class="header-cast" aria-hidden="true">
-  {% assign heads = "rick-shocked,desmond-sideeye,sabrina-proud,sandora-laughing" | split: "," %}
-  {% for head in heads %}<img src="{{ '/assets/images/cast/' | append: head | append: '.webp' | relative_url }}" alt="" loading="lazy">{% endfor %}
+  {% assign cast = "rick,desmond,sabrina,sandora" | split: "," %}
+  {% for who in cast %}{% assign file = '/assets/images/cast/header-' | append: who %}<div class="header-cast__one header-cast__one--{{ who }}">
+    <div class="header-cast__body"><img src="{{ file | append: '.webp' | relative_url }}" alt="" loading="lazy"></div>
+    <img class="header-cast__hands" src="{{ file | append: '-hands.webp' | relative_url }}" alt="" loading="lazy">
+  </div>{% endfor %}
+  <div class="header-cast__dangling"><img src="{{ '/assets/images/cast/header-rick-dangling.webp' | relative_url }}" alt="" loading="lazy"></div>
 </div>

@@ -1,29 +1,121 @@
-/* The satire cast: peeking over the header line, and the cards on the About page */
+/* The satire cast: standing behind the header line, and the cards on the About page */
+
+// The pictures are 260px tall and the line crosses them at 230px, so what is below that hangs over the line.
+$cast-height: 120px;
+$cast-over: $cast-height * 0.1154;
 
 .header-cast {
-  display: none;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  max-width: $wide-width;
+  margin: 0 auto;
+  padding: 0 30px;
+  pointer-events: none;
 
-  // Only where there is empty space on both sides of the centred menu
-  @media (min-width: 1160px) {
+  img { display: block; height: $cast-height; width: auto; max-width: none; }
+}
+
+.header-cast__one {
+  position: relative;
+  align-self: flex-end;
+  height: $cast-height - $cast-over;
+}
+
+// Hides the body below the line, and while it pops up from behind it
+.header-cast__body {
+  height: 100%;
+  overflow: hidden;
+
+  img { animation: cast-pop-up 0.6s cubic-bezier(0.3, 1.4, 0.5, 1) both; }
+}
+
+.header-cast__hands {
+  position: absolute;
+  top: 0;
+  left: 0;
+  animation: cast-grab 0.2s ease-out both;
+}
+
+.header-cast__one--desmond { margin-left: 12px; margin-right: auto; }
+.header-cast__one--sabrina { margin-right: 12px; }
+
+// One after the other: first the hands take hold of the line, then the head comes up
+@each $who, $wait in (rick: 0.1s, sandora: 0.2s, desmond: 0.35s, sabrina: 0.45s) {
+  .header-cast__one--#{$who} {
+    .header-cast__hands { animation-delay: $wait; }
+    .header-cast__body img { animation-delay: $wait + 0.2s; }
+  }
+}
+
+.header-cast__dangling { display: none; }
+
+// Not enough room beside the centred menu for four: Rick on the left, Sandora on the right
+@media (max-width: 1159px) {
+  .header-cast__one--desmond,
+  .header-cast__one--sabrina { display: none; }
+  .header-cast__one--rick { margin-right: auto; }
+}
+
+// Rick alone. The logo and menu move over a little to make room for him.
+@media (max-width: 859px) {
+  .header-cast { padding: 0 8px; }
+  .header-cast__one--sandora { display: none; }
+}
+
+@media (min-width: 601px) and (max-width: 859px) {
+  .header-cast ~ .site-header__row,
+  .header-cast ~ .site-header__utility { padding-left: 105px; }
+}
+
+// Phones: Rick dangles off the header line by one hand, over the top of the page, about to fall (the owner's request).
+// The picture is 150 x 212 on screen. The line crosses his fist 12px from its top and 63px from its left.
+@include media-query($on-palm) {
+  .header-cast { padding: 0; }
+  .header-cast__one--rick { display: none; }
+
+  .header-cast__dangling {
+    display: block;
     position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: flex-end;
-    max-width: $wide-width;
-    margin: 0 auto;
-    padding: 0 30px;
-    pointer-events: none;
+    top: calc(100% - 11px);
+    right: 4px;
+
+    img {
+      width: 150px;
+      height: 212px;
+      transform-origin: 63px 12px;
+      animation: cast-dangle 3.2s ease-in-out both;
+    }
   }
 
-  img { display: block; height: 92px; width: auto; }
-  img:nth-child(2) { margin-left: 6px; margin-right: auto; }
-  img:nth-child(3) { margin-right: 6px; }
-
-  @media (min-width: 1400px) {
-    img { height: 106px; }
-    img:nth-child(2) { margin-left: 20px; }
-    img:nth-child(3) { margin-right: 20px; }
+  // Pages that open with words: they flow around him, so he never hides any. On pages of cards he hangs over the first picture.
+  .site-header:has(.header-cast) + .page-content:not(:has(.cards-with-loadmore)) > .wrapper::before {
+    content: "";
+    float: right;
+    width: 142px;
+    height: 176px;
   }
+
+  .site-header:has(.header-cast) + .page-content .about-logo { width: min(170px, 100% - 150px); margin-left: 0; } // beside him
+
+  // Out of the way of the open menu
+  .site-header:has(.nav-trigger:checked) .header-cast { display: none; }
+}
+
+@keyframes cast-pop-up { from { transform: translateY(100%); } }
+@keyframes cast-grab { from { opacity: 0; transform: translateY(8px); } }
+// Swings from his hand, a little less each time
+@keyframes cast-dangle {
+  0% { transform: rotate(-20deg); }
+  20% { transform: rotate(13deg); }
+  40% { transform: rotate(-9deg); }
+  60% { transform: rotate(6deg); }
+  80% { transform: rotate(-3deg); }
+  100% { transform: rotate(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header-cast img { animation: none !important; }
 }
 
 .cast { margin: $spacing-unit * 1.5 0; }
